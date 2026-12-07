@@ -59,5 +59,14 @@ sed -i "s/^Description:       .*$/Description:       A premium, conversion-focus
 grep -q "'PREMIUM_SHOP_DEFAULT_PRESET', 'gaming'" "$TMP/premium-shop-gaming/functions.php"
 rm -f "$DIST/premium-shop-gaming.zip"
 (cd "$TMP" && zip -qr "$DIST/premium-shop-gaming.zip" premium-shop-gaming -x '*.DS_Store' -x '*/node_modules/*')
+
+echo "→ Spiele-DE edition (gaming edition for spiele-de.shop: own logo, icon and e-mail)"
+cp -r "$TMP/premium-shop-gaming" "$TMP/premium-shop-spiele"
+sed -i "s/define( 'PREMIUM_SHOP_BRAND', 'neoplay' );/define( 'PREMIUM_SHOP_BRAND', 'spiele' );/" "$TMP/premium-shop-spiele/functions.php"
+sed -i "s/^Theme Name:        Premium Shop Gaming$/Theme Name:        Premium Shop Spiele-DE/; s/gaming \\& tech shops (NeoPlay)/gaming \\& tech shops (Spiele-DE)/" "$TMP/premium-shop-spiele/style.css"
+grep -q "'PREMIUM_SHOP_BRAND', 'spiele'" "$TMP/premium-shop-spiele/functions.php"
+grep -q "Premium Shop Spiele-DE" "$TMP/premium-shop-spiele/style.css"
+rm -f "$DIST/premium-shop-spiele.zip"
+(cd "$TMP" && zip -qr "$DIST/premium-shop-spiele.zip" premium-shop-spiele -x '*.DS_Store' -x '*/node_modules/*')
 rm -r "$TMP"
-ls -lh "$DIST/premium-shop-gaming.zip"
+ls -lh "$DIST/premium-shop-gaming.zip" "$DIST/premium-shop-spiele.zip"

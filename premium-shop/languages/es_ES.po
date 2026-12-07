@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Premium Shop 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-09 20:17+0000\n"
-"PO-Revision-Date: 2026-11-09 20:17+0000\n"
+"POT-Creation-Date: 2026-12-07 03:33+0000\n"
+"PO-Revision-Date: 2026-12-07 03:33+0000\n"
 "Last-Translator: Premium Shop Studio\n"
 "Language-Team: Premium Shop Studio\n"
 "Language: es_ES\n"
@@ -2345,15 +2345,15 @@ msgstr "Idea de regalo"
 msgid "Accessories"
 msgstr "Accesorios"
 
-#: inc/gaming/gaming.php:496
+#: inc/gaming/gaming.php:519
 msgid "Shop style & FAQ"
 msgstr "Estilo de la tienda y FAQ"
 
-#: inc/gaming/gaming.php:497
+#: inc/gaming/gaming.php:520
 msgid "Style of the shop, holiday season mode and questions & answers."
 msgstr "Estilo de la tienda, modo navideño y preguntas frecuentes."
 
-#: inc/gaming/gaming.php:505
+#: inc/gaming/gaming.php:528
 msgid "Empty = built-in FAQ, translated automatically."
 msgstr "Vacío = FAQ integrada, traducida automáticamente."
 

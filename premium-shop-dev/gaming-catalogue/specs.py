@@ -109,7 +109,7 @@ SPECS = {
     'GM-JBL-FLIP-RD': ('JBL', 0.8, (22, 11, 10), [('colour', RED)] + FLIP),
     'GM-JBL-GO': ('JBL', 0.3, (13, 11, 6), [('colour', RED), ('connectivity', 'Bluetooth 5.3'), ('battery', L('Bis zu 7 Stunden', 'Jusqu’à 7 heures', 'Up to 7 hours', 'Hasta 7 horas')),
                   ('protection', 'IP67'), ('in_box', L('Lautsprecher, USB-C-Kabel', 'Enceinte, câble USB-C', 'Speaker, USB-C cable', 'Altavoz, cable USB-C'))]),
-    'GM-HEADSET': ('NeoPlay Select', 0.6, (23, 20, 10), [('platform', 'PlayStation 5, Nintendo Switch, PC'), ('colour', BLACK),
+    'GM-HEADSET': ('Retroverse Select', 0.6, (23, 20, 10), [('platform', 'PlayStation 5, Nintendo Switch, PC'), ('colour', BLACK),
                    ('connectivity', L('2,4 GHz kabellos, Bluetooth, 3,5-mm-Klinke', 'Sans fil 2,4 GHz, Bluetooth, jack 3,5 mm', '2.4 GHz wireless, Bluetooth, 3.5 mm jack', 'Inalámbrico 2,4 GHz, Bluetooth, jack 3,5 mm')),
                    ('battery', L('Bis zu 30 Stunden', 'Jusqu’à 30 heures', 'Up to 30 hours', 'Hasta 30 horas')),
                    ('in_box', L('Headset, abnehmbares Mikrofon, USB-Dongle, USB-C-Kabel', 'Casque, micro amovible, dongle USB, câble USB-C', 'Headset, detachable microphone, USB dongle, USB-C cable', 'Auriculares, micrófono extraíble, dongle USB, cable USB-C'))]),

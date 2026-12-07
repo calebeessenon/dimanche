@@ -48,7 +48,7 @@ function premium_shop_gaming_overrides() {
 			// NeoPlay is run by Retroverse AG.
 			'contact_address'         => "Käsereistrasse 2\n4543 Deitingen, Schweiz",
 			'contact_phone'           => '+4175731714',
-			'contact_email'           => 'kontakt@neoplay.ch',
+			'contact_email'           => premium_shop_gaming_brand()['email'],
 			'company_name'            => 'Retroverse AG',
 			'company_uid'             => 'CHE-305.783.003',
 			// Firewood tools off.
@@ -452,7 +452,30 @@ function premium_shop_gaming_category_strings() {
 }
 
 /**
- * NeoPlay logo (white, for the dark header and footer) while no logo is
+ * Shop brand of the gaming edition (set when the theme package is built):
+ * contact e-mail, built-in logo and browser icon.
+ *
+ * @return array
+ */
+function premium_shop_gaming_brand() {
+	$brands = array(
+		'neoplay' => array(
+			'email' => 'kontakt@neoplay.ch',
+			'logo'  => 'neoplay-logo-blanc.svg',
+			'icon'  => 'neoplay-icone',
+		),
+		'spiele'  => array(
+			'email' => 'kontakt@spiele-de.shop',
+			'logo'  => 'spiele-logo-blanc.svg',
+			'icon'  => 'spiele-icone',
+		),
+	);
+	$brand = defined( 'PREMIUM_SHOP_BRAND' ) && isset( $brands[ PREMIUM_SHOP_BRAND ] ) ? PREMIUM_SHOP_BRAND : 'neoplay';
+	return (array) apply_filters( 'premium_shop_gaming_brand', $brands[ $brand ], $brand );
+}
+
+/**
+ * Shop logo (white, for the dark header and footer) while no logo is
  * chosen in Customizer → Site Identity.
  *
  * @param string $url Logo URL.
@@ -462,22 +485,22 @@ function premium_shop_gaming_builtin_logo( $url ) {
 	if ( 'gaming' !== premium_shop_preset() ) {
 		return $url;
 	}
-	return PREMIUM_SHOP_URI . '/assets/images/gaming/neoplay-logo-blanc.svg';
+	return PREMIUM_SHOP_URI . '/assets/images/gaming/' . premium_shop_gaming_brand()['logo'];
 }
 add_filter( 'premium_shop_builtin_logo', 'premium_shop_gaming_builtin_logo' );
 
 /**
- * NeoPlay browser icon while no site icon is chosen in Customizer → Site
+ * Shop browser icon while no site icon is chosen in Customizer → Site
  * Identity.
  */
 function premium_shop_gaming_favicon() {
 	if ( 'gaming' !== premium_shop_preset() || has_site_icon() ) {
 		return;
 	}
-	$base = PREMIUM_SHOP_URI . '/assets/images/gaming/';
-	echo '<link rel="icon" href="' . esc_url( $base . 'neoplay-icone.svg' ) . '" type="image/svg+xml">' . "\n";
-	echo '<link rel="icon" href="' . esc_url( $base . 'neoplay-icone-32.png' ) . '" sizes="32x32" type="image/png">' . "\n";
-	echo '<link rel="apple-touch-icon" href="' . esc_url( $base . 'neoplay-icone-180.png' ) . '">' . "\n";
+	$base = PREMIUM_SHOP_URI . '/assets/images/gaming/' . premium_shop_gaming_brand()['icon'];
+	echo '<link rel="icon" href="' . esc_url( $base . '.svg' ) . '" type="image/svg+xml">' . "\n";
+	echo '<link rel="icon" href="' . esc_url( $base . '-32.png' ) . '" sizes="32x32" type="image/png">' . "\n";
+	echo '<link rel="apple-touch-icon" href="' . esc_url( $base . '-180.png' ) . '">' . "\n";
 }
 add_action( 'wp_head', 'premium_shop_gaming_favicon', 5 );
 
