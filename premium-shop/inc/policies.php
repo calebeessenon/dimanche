@@ -56,6 +56,12 @@ function premium_shop_policy_lang() {
 function premium_shop_policy_label( $key, $lang = '' ) {
 	$lang  = '' !== $lang ? $lang : premium_shop_policy_lang();
 	$texts = array(
+		'withdrawal_title' => array( 'de' => 'Widerrufsbelehrung', 'fr' => 'Droit de rétractation', 'en' => 'Right of withdrawal', 'es' => 'Derecho de desistimiento' ),
+		'rep'            => array( 'de' => 'Vertreten durch:', 'fr' => 'Représentée par :', 'en' => 'Represented by:', 'es' => 'Representada por:' ),
+		'vat'            => array( 'de' => 'Umsatzsteuer-Identifikationsnummer', 'fr' => 'Numéro de TVA', 'en' => 'VAT identification number', 'es' => 'Número de IVA' ),
+		'register'       => array( 'de' => 'Eingetragen im Handelsregister', 'fr' => 'Inscrite au registre du commerce', 'en' => 'Registered in the commercial register', 'es' => 'Inscrita en el registro mercantil' ),
+		'price_note'     => array( 'de' => 'inkl. MwSt., zzgl. %s', 'fr' => 'TVA incluse, hors %s', 'en' => 'incl. VAT, plus %s', 'es' => 'IVA incluido, más %s' ),
+		'shipping_costs' => array( 'de' => 'Versandkosten', 'fr' => 'frais de livraison', 'en' => 'shipping', 'es' => 'gastos de envío' ),
 		'imprint_title'  => array( 'de' => 'Impressum', 'fr' => 'Mentions légales', 'en' => 'Legal notice', 'es' => 'Aviso legal' ),
 		'sales_title'    => array( 'de' => 'AGB', 'fr' => 'Conditions générales de vente', 'en' => 'Terms and conditions of sale', 'es' => 'Condiciones generales de venta' ),
 		'returns_title'  => array( 'de' => 'Rückgabe & Erstattung', 'fr' => 'Retours & remboursements', 'en' => 'Returns & refunds', 'es' => 'Devoluciones y reembolsos' ),
@@ -158,6 +164,10 @@ function premium_shop_policy_fees_table( $lang ) {
 function premium_shop_policy_html( $doc, $lang = '' ) {
 	$lang = '' !== $lang ? $lang : premium_shop_policy_lang();
 	$file = PREMIUM_SHOP_DIR . '/inc/policies/' . sanitize_key( $doc ) . '-' . $lang . '.html';
+	if ( 'de' === premium_shop_policy_law() ) {
+		$eu = PREMIUM_SHOP_DIR . '/inc/policies/' . sanitize_key( $doc ) . '-eu-' . $lang . '.html';
+		$file = is_readable( $eu ) ? $eu : $file;
+	}
 	if ( ! is_readable( $file ) ) {
 		return '';
 	}
@@ -171,7 +181,10 @@ function premium_shop_policy_html( $doc, $lang = '' ) {
 	$phone   = trim( (string) premium_shop_option( 'contact_phone' ) );
 	$tel     = '' !== $phone ? '<a href="tel:' . esc_attr( preg_replace( '/[^\d+]/', '', $phone ) ) . '">' . esc_html( $phone ) . '</a>' : '';
 	$lines   = array_values( array_filter( array_map( 'trim', preg_split( '/\R/', (string) premium_shop_option( 'contact_address' ) ) ) ) );
-	$uid     = trim( (string) premium_shop_option( 'company_uid' ) );
+	$uid      = trim( (string) premium_shop_option( 'company_uid' ) );
+	$rep      = trim( (string) premium_shop_option( 'company_rep' ) );
+	$vat      = trim( (string) premium_shop_option( 'company_vat' ) );
+	$register = trim( (string) premium_shop_option( 'company_register' ) );
 	$city    = '';
 	$city_ln = (string) end( $lines );
 	if ( '' !== $city_ln ) {
@@ -192,6 +205,11 @@ function premium_shop_policy_html( $doc, $lang = '' ) {
 			'{email}'       => esc_html( $email ),
 			'{phone_text}'  => '' !== $tel ? sprintf( premium_shop_policy_label( 'phone', $lang ), $tel ) : '',
 			'{phone_line}'  => '' !== $tel ? '<br>' . esc_html( premium_shop_policy_label( 'phone_label', $lang ) ) . ( 'fr' === $lang ? ' : ' : ': ' ) . $tel : '',
+			'{withdrawal_url}' => esc_url( premium_shop_page_url_by_slugs( array( 'widerrufsbelehrung' ) ) ? premium_shop_page_url_by_slugs( array( 'widerrufsbelehrung' ) ) : home_url( '/' ) ),
+			'{rep_block}'   => '' !== $rep ? '<p>' . esc_html( premium_shop_policy_label( 'rep', $lang ) . ' ' . $rep ) . '</p>' : '',
+			'{vat_block}'   => '' !== $vat ? '<h2>' . esc_html( premium_shop_policy_label( 'vat', $lang ) ) . '</h2><p>' . esc_html( $vat ) . '</p>' : '',
+			'{register_text}' => esc_html( '' !== $register ? $register : premium_shop_policy_label( 'register', $lang ) ),
+			'{responsible}' => esc_html( '' !== $rep ? $rep : $company ),
 			'{returns_url}' => esc_url( premium_shop_returns_url() ? premium_shop_returns_url() : home_url( '/' ) ),
 			'{fees}'        => 'delivery' === $doc ? premium_shop_policy_fees_table( $lang ) : '',
 			'{shop_name}'   => esc_html( get_bloginfo( 'name' ) ),
@@ -514,6 +532,9 @@ function premium_shop_company_pages_install() {
 		'impressum' => array( 'imprint_title', '[ps_legal_notice]' ),
 		'agb'       => array( 'sales_title', '[ps_terms_of_sale]' ),
 	);
+	if ( 'de' === premium_shop_policy_law() ) {
+		$pages['widerrufsbelehrung'] = array( 'withdrawal_title', '[ps_withdrawal]' );
+	}
 	$placeholders = array();
 	foreach ( array( 'de_DE', 'fr_FR', 'en_US', 'es_ES' ) as $locale ) {
 		$text = function_exists( 'premium_shop_translate_in' ) ? premium_shop_translate_in( 'Please complete this page with your legally required company information before publishing.', $locale ) : '';
@@ -657,3 +678,63 @@ function premium_shop_contact_email_update() {
 	}
 }
 add_action( 'premium_shop_upgrade_2_3_17', 'premium_shop_contact_email_update' );
+
+/**
+ * Consumer law the shop follows: 'ch' (Swiss shop) or 'de' (shop for
+ * customers in Germany: withdrawal right, prices incl. VAT, § 5 DDG notice).
+ *
+ * @return string
+ */
+function premium_shop_policy_law() {
+	$law = function_exists( 'premium_shop_gaming_brand' ) && premium_shop_policies_active() ? (string) premium_shop_gaming_brand()['law'] : 'ch';
+	return (string) apply_filters( 'premium_shop_policy_law', $law );
+}
+
+/**
+ * [ps_withdrawal] Withdrawal information and model withdrawal form.
+ *
+ * @return string
+ */
+function premium_shop_withdrawal_shortcode() {
+	return premium_shop_policy_html( 'withdrawal' );
+}
+add_shortcode( 'ps_withdrawal', 'premium_shop_withdrawal_shortcode' );
+
+/**
+ * German shop: "incl. VAT, plus shipping" under every price (price
+ * indication rules), with a link to the shipping page.
+ *
+ * @param string     $html    Price HTML.
+ * @param WC_Product $product Product.
+ * @return string
+ */
+function premium_shop_price_vat_note( $html, $product ) {
+	if ( '' === $html || is_admin() || 'de' !== premium_shop_policy_law() || ! $product instanceof WC_Product ) {
+		return $html;
+	}
+	if ( ! $product->needs_shipping() ) {
+		return $html . ' <small class="ps-price-note">' . esc_html( trim( strtok( premium_shop_policy_label( 'price_note' ), ',' ) ) ) . '</small>';
+	}
+	$url  = premium_shop_shipping_url();
+	$ship = esc_html( premium_shop_policy_label( 'shipping_costs' ) );
+	$ship = $url ? '<a href="' . esc_url( $url ) . '">' . $ship . '</a>' : $ship;
+	return $html . ' <small class="ps-price-note">' . sprintf( esc_html( premium_shop_policy_label( 'price_note' ) ), $ship ) . '</small>';
+}
+add_filter( 'woocommerce_get_price_html', 'premium_shop_price_vat_note', 50, 2 );
+
+/**
+ * German shop: the terms of sale page is WooCommerce's terms page (checkbox
+ * at checkout) and the withdrawal page is linked in the legal footer.
+ */
+function premium_shop_law_setup() {
+	if ( 'de' !== premium_shop_policy_law() ) {
+		return;
+	}
+	premium_shop_company_pages_install();
+	$agb = get_page_by_path( 'agb', OBJECT, 'page' );
+	if ( $agb && 'publish' === $agb->post_status && ! (int) get_option( 'woocommerce_terms_page_id' ) ) {
+		update_option( 'woocommerce_terms_page_id', (int) $agb->ID );
+	}
+}
+add_action( 'after_switch_theme', 'premium_shop_law_setup', 30 );
+add_action( 'premium_shop_upgrade_2_3_21', 'premium_shop_law_setup' );

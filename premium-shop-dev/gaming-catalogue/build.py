@@ -77,6 +77,44 @@ with open(path, 'w', newline='', encoding='utf-8') as f:
         w.writerow(row + meta)
 print('csv', path, len(PRODUCTS))
 
+# 1b. Same catalogue for spiele-de.shop (customers in Germany): euro amounts,
+# German-region gift cards and their euro pictures. Prices keep their values.
+EUR_RE = [(re.compile(r'CHF\s?(\d+)'), r'\1 €'), (re.compile(r'(\d+)\s?CHF'), r'\1 €')]
+REGION = [('Region Schweiz', 'Region Deutschland'), ('région Suisse', 'région Allemagne'), ('set to Switzerland', 'set to Germany'),
+          ('the Switzerland region', 'the Germany region'), ('región Suiza', 'región Alemania'),
+          ('<td>Schweiz</td>', '<td>Deutschland</td>'), ('<td>Suisse</td>', '<td>Allemagne</td>'),
+          ('<td>Switzerland</td>', '<td>Germany</td>'), ('<td>Suiza</td>', '<td>Alemania</td>')]
+EUR_IMAGES = {'giftcard-blue.jpg', 'giftcard-red.jpg'}
+
+
+def to_eur(cell, column):
+    cell = str(cell)
+    if column == 'Images':
+        out = []
+        for name in cell.split(', '):
+            stem = name[:-4]
+            if name in EUR_IMAGES or stem.startswith(('gm-gc-psn50-', 'gm-gc-eshop50-')):
+                name = stem + '-eur.jpg'
+            out.append(name)
+        return ', '.join(out)
+    for rx, rep in EUR_RE:
+        cell = rx.sub(rep, cell)
+    for a, b in REGION:
+        cell = cell.replace(a, b)
+    if column.endswith('value(s)') and cell == 'Schweiz':
+        cell = 'Deutschland'
+    return cell
+
+
+eur_path = os.path.join(DIST, 'spiele-produits-import.csv')
+with open(path, newline='', encoding='utf-8') as src, open(eur_path, 'w', newline='', encoding='utf-8') as f:
+    rows = list(csv.reader(src))
+    w = csv.writer(f)
+    w.writerow(rows[0])
+    for row in rows[1:]:
+        w.writerow([to_eur(c, rows[0][i]) for i, c in enumerate(row)])
+print('csv', eur_path, len(rows) - 1)
+
 
 # 2. PHP data for the theme's sample catalogue.
 def php(v, ind=1):

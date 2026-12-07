@@ -5,7 +5,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.5
 WC tested up to: 11.2
-Stable tag: 2.3.20
+Stable tag: 2.3.21
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,18 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 "[:de]Text[:fr]Texte[:es]Texto[:en]Text" in the field.
 
 == Changelog ==
+
+= 2.3.21 =
+* Spiele-DE edition (spiele-de.shop) follows German consumer law: legal
+  notice according to § 5 DDG (representative, commercial register, VAT ID
+  fields in the Customizer), terms of sale under German law, statutory
+  withdrawal information with the model withdrawal form (new page
+  "Widerrufsbelehrung"), returns page mentioning the 14-day withdrawal right,
+  "incl. VAT, plus shipping" next to every price, terms page used for the
+  checkout checkbox, German payment methods in the footer and texts.
+* Euro catalogue for spiele-de.shop (spiele-produits-import.csv): euro gift
+  cards (pictures included) for German accounts.
+* Holiday campaign text shows amounts in the shop currency.
 
 = 2.3.20 =
 * New package premium-shop-spiele.zip: the gaming edition for the

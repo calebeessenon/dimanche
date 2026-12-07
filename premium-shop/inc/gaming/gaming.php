@@ -17,6 +17,7 @@ defined( 'ABSPATH' ) || exit;
 function premium_shop_gaming_overrides() {
 	return apply_filters(
 		'premium_shop_gaming_overrides',
+		array_merge(
 		array(
 			'color_primary'           => '#7c5cff',
 			'color_accent'            => '#00d4ff',
@@ -57,6 +58,8 @@ function premium_shop_gaming_overrides() {
 			'fw_delivery_check'       => false,
 			'fw_truck_field'          => false,
 			'fw_calc_product'         => false,
+		),
+		(array) premium_shop_gaming_brand()['overrides']
 		)
 	);
 }
@@ -74,7 +77,7 @@ function premium_shop_gaming_fallbacks() {
 			array(
 				__( 'Original products with manufacturer warranty', 'premium-shop' ),
 				__( 'Ordered before 3 pm, shipped the same day', 'premium-shop' ),
-				__( 'Pay with TWINT, card or invoice', 'premium-shop' ),
+				premium_shop_gaming_de() ? __( 'Pay with PayPal, card or Klarna', 'premium-shop' ) : __( 'Pay with TWINT, card or invoice', 'premium-shop' ),
 			)
 		),
 		'hero_eyebrow'         => __( 'Consoles · graphics cards · accessories', 'premium-shop' ),
@@ -83,7 +86,7 @@ function premium_shop_gaming_fallbacks() {
 		'hero_button_text'     => __( 'Shop now', 'premium-shop' ),
 		'hero_button2_text'    => __( 'Current deals', 'premium-shop' ),
 		'title_categories'     => __( 'Shop by platform', 'premium-shop' ),
-		'company_about'        => __( 'Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery in Switzerland.', 'premium-shop' ),
+		'company_about'        => premium_shop_gaming_de() ? __( 'Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery to Germany.', 'premium-shop' ) : __( 'Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery in Switzerland.', 'premium-shop' ),
 		'title_bestsellers'    => __( 'Bestsellers', 'premium-shop' ),
 		'title_new'            => __( 'New arrivals', 'premium-shop' ),
 		'title_sale'           => __( 'Deals', 'premium-shop' ),
@@ -121,10 +124,10 @@ function premium_shop_gaming_faq( $items ) {
 		array( __( 'Are your products original?', 'premium-shop' ), __( 'Yes. All consoles, graphics cards and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty.', 'premium-shop' ) ),
 		array( __( 'How fast do you deliver?', 'premium-shop' ), __( 'Orders placed before 3 pm on business days leave our warehouse the same day. Delivery usually takes 1–3 business days, with tracking.', 'premium-shop' ) ),
 		array( __( 'Which graphics card suits my PC?', 'premium-shop' ), __( 'Check the length of the card, your power supply (wattage and connectors) and your screen resolution. Send us your configuration — we gladly recommend the right model.', 'premium-shop' ) ),
-		array( __( 'Can I return a product?', 'premium-shop' ), __( 'You can return unused products in their original packaging within 14 days. Defective products are repaired or replaced under warranty.', 'premium-shop' ) ),
-		array( __( 'Which payment methods do you accept?', 'premium-shop' ), __( 'TWINT, credit and debit cards, PayPal, Apple Pay, Google Pay and bank transfer — all payments are encrypted.', 'premium-shop' ) ),
+		array( __( 'Can I return a product?', 'premium-shop' ), ( premium_shop_gaming_de() ? __( 'Yes: you have a 14-day right of withdrawal from receipt and the return shipping is free. Defective products are repaired or replaced under the statutory warranty.', 'premium-shop' ) : __( 'You can return unused products in their original packaging within 14 days. Defective products are repaired or replaced under warranty.', 'premium-shop' ) ) ),
+		array( __( 'Which payment methods do you accept?', 'premium-shop' ), ( premium_shop_gaming_de() ? __( 'PayPal, Klarna, credit and debit cards, Apple Pay, Google Pay and bank transfer — all payments are encrypted.', 'premium-shop' ) : __( 'TWINT, credit and debit cards, PayPal, Apple Pay, Google Pay and bank transfer — all payments are encrypted.', 'premium-shop' ) ) ),
 		array( __( 'Which console should I give a child?', 'premium-shop' ), __( 'For children and families, Nintendo Switch 2 or Switch Lite are ideal: robust, easy to use and with parental controls. Teenagers usually prefer the PlayStation 5 Slim. Not sure? Write to us — we gladly advise you.', 'premium-shop' ) ),
-		array( __( 'Can I give a gift card?', 'premium-shop' ), __( 'Yes: PlayStation Store and Nintendo eShop gift cards are the perfect last-minute present — the recipient chooses their own games. They work with accounts set to Switzerland.', 'premium-shop' ) ),
+		array( __( 'Can I give a gift card?', 'premium-shop' ), ( premium_shop_gaming_de() ? __( 'Yes: PlayStation Store and Nintendo eShop gift cards are the perfect last-minute present — the recipient chooses their own games. They work with accounts set to Germany.', 'premium-shop' ) : __( 'Yes: PlayStation Store and Nintendo eShop gift cards are the perfect last-minute present — the recipient chooses their own games. They work with accounts set to Switzerland.', 'premium-shop' ) ) ),
 		array( __( 'Can you wrap my order as a gift?', 'premium-shop' ), __( 'Add a note to your order with your gift message: we include it free of charge, and the invoice is not put in the parcel on request.', 'premium-shop' ) ),
 		array( __( 'Do consoles work with games from other regions?', 'premium-shop' ), __( 'Current Nintendo and PlayStation consoles play games from all regions. Online services and some content may depend on your account region.', 'premium-shop' ) ),
 	);
@@ -359,7 +362,8 @@ function premium_shop_gaming_festive_texts() {
 		'title_new'            => __( 'New for the holidays', 'premium-shop' ),
 		'campaign_eyebrow'     => __( 'End-of-year sale', 'premium-shop' ),
 		'campaign_title'       => __( 'PS5 Slim at its holiday price', 'premium-shop' ),
-		'campaign_text'        => __( 'The most wanted gift of the year: save up to CHF 50 on the PlayStation 5 Slim and up to CHF 30 on JBL speakers, while stocks last.', 'premium-shop' ),
+		/* translators: 1: amount saved on the PlayStation 5 Slim, 2: amount saved on JBL speakers. */
+		'campaign_text'        => sprintf( __( 'The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on JBL speakers, while stocks last.', 'premium-shop' ), premium_shop_plain_price( 50 ), premium_shop_plain_price( 30 ) ),
 		'campaign_button_text' => __( 'Unwrap the deals', 'premium-shop' ),
 		'benefit_1_title'      => __( 'Delivered before Christmas', 'premium-shop' ),
 		'benefit_1_text'       => __( 'Order by 20 December', 'premium-shop' ),
@@ -460,14 +464,23 @@ function premium_shop_gaming_category_strings() {
 function premium_shop_gaming_brand() {
 	$brands = array(
 		'neoplay' => array(
-			'email' => 'kontakt@neoplay.ch',
-			'logo'  => 'neoplay-logo-blanc.svg',
-			'icon'  => 'neoplay-icone',
+			'email'     => 'kontakt@neoplay.ch',
+			'logo'      => 'neoplay-logo-blanc.svg',
+			'icon'      => 'neoplay-icone',
+			'law'       => 'ch',
+			'overrides' => array(),
 		),
 		'spiele'  => array(
-			'email' => 'kontakt@spiele-de.shop',
-			'logo'  => 'spiele-logo-blanc.svg',
-			'icon'  => 'spiele-icone',
+			'email'     => 'kontakt@spiele-de.shop',
+			'logo'      => 'spiele-logo-blanc.svg',
+			'icon'      => 'spiele-icone',
+			// Shop for customers in Germany: German consumer law (withdrawal
+			// right, prices incl. VAT, Impressum according to § 5 DDG).
+			'law'       => 'de',
+			'overrides' => array(
+				'footer_payments'  => 'paypal,klarna,visa,mastercard,applepay,googlepay,sepa',
+				'company_register' => 'Handelsregister des Kantons Solothurn (Schweiz)',
+			),
 		),
 	);
 	$brand = defined( 'PREMIUM_SHOP_BRAND' ) && isset( $brands[ PREMIUM_SHOP_BRAND ] ) ? PREMIUM_SHOP_BRAND : 'neoplay';
@@ -708,3 +721,12 @@ function premium_shop_gaming_attr_values( $html, $attribute, $values ) {
 	return wpautop( esc_html( implode( ', ', array_map( 'premium_shop_gaming_attr_text', $values ) ) ) );
 }
 add_filter( 'woocommerce_attribute', 'premium_shop_gaming_attr_values', 20, 3 );
+
+/**
+ * Whether this gaming shop sells to customers in Germany (spiele-de.shop).
+ *
+ * @return bool
+ */
+function premium_shop_gaming_de() {
+	return 'de' === ( function_exists( 'premium_shop_policy_law' ) ? premium_shop_policy_law() : 'ch' );
+}
