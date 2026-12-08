@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Premium Shop 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 08:12+0000\n"
-"PO-Revision-Date: 2026-12-08 08:12+0000\n"
+"POT-Creation-Date: 2026-12-08 20:47+0000\n"
+"PO-Revision-Date: 2026-12-08 20:47+0000\n"
 "Last-Translator: Premium Shop Studio\n"
 "Language-Team: Premium Shop Studio\n"
 "MIME-Version: 1.0\n"
@@ -3214,56 +3214,56 @@ msgstr ""
 msgid "New"
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:404 inc/woocommerce/product-translations.php:554
+#: inc/woocommerce/product-translations.php:406 inc/woocommerce/product-translations.php:556
 msgid "Translations"
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:422
+#: inc/woocommerce/product-translations.php:424
 msgid "A translation plugin (WPML, Polylang, TranslatePress) is active or the language switcher is turned off: translate your products with the plugin."
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:424
+#: inc/woocommerce/product-translations.php:426
 msgid "Text shown to visitors who chose this language at the top of the page. Leave a field empty to show the main product text."
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:432 inc/woocommerce/wc-fallback-strings.php:109
+#: inc/woocommerce/product-translations.php:434 inc/woocommerce/wc-fallback-strings.php:109
 msgid "Product name"
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:439
+#: inc/woocommerce/product-translations.php:441
 msgid "Short description"
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:447 inc/woocommerce/wc-fallback-strings.php:49
+#: inc/woocommerce/product-translations.php:449 inc/woocommerce/wc-fallback-strings.php:49
 msgid "Description"
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:451
+#: inc/woocommerce/product-translations.php:453
 msgid "HTML allowed (paragraphs, lists, tables…)."
 msgstr ""
 
 #. translators:%s: language name.
-#: inc/woocommerce/product-translations.php:496
+#: inc/woocommerce/product-translations.php:498
 msgid "Name — %s"
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:506
+#: inc/woocommerce/product-translations.php:508
 msgid "Name shown to visitors who chose this language. Leave empty to show the main name."
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:566
+#: inc/woocommerce/product-translations.php:568
 msgid "Text shown to visitors who chose this language at the top of the page. Leave a field empty to show the main text."
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:566
+#: inc/woocommerce/product-translations.php:568
 msgid "HTML and blocks are allowed."
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:576 inc/customizer/config.php:231 inc/customizer/config.php:249 inc/customizer/config.php:317
+#: inc/woocommerce/product-translations.php:578 inc/customizer/config.php:231 inc/customizer/config.php:249 inc/customizer/config.php:317
 msgid "Title"
 msgstr ""
 
-#: inc/woocommerce/product-translations.php:583 inc/customizer/config.php:95 inc/customizer/config.php:250 inc/customizer/config.php:318
+#: inc/woocommerce/product-translations.php:585 inc/customizer/config.php:95 inc/customizer/config.php:250 inc/customizer/config.php:318
 msgid "Text"
 msgstr ""
 

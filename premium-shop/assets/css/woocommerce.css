@@ -480,6 +480,25 @@ ul.products.is-list .ps-card__title {
 	color: var(--ps-text-muted);
 }
 
+/* Legal price note (German law: "inkl. MwSt., zzgl. Versandkosten"): small
+   line under the price, also for long translations ("IVA incluido, más
+   gastos de envío"), instead of the price's size. */
+.ps-price-note {
+	display: block;
+	margin-top: .15rem;
+	font-family: var(--ps-font-body, inherit);
+	font-size: .8125rem;
+	font-weight: 400;
+	line-height: 1.4;
+	letter-spacing: 0;
+	color: var(--ps-text-muted);
+}
+
+.ps-price-note a {
+	color: inherit;
+	text-decoration: underline;
+}
+
 .star-rating {
 	position: relative;
 	display: inline-block;

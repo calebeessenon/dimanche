@@ -9,7 +9,7 @@ defined( 'ABSPATH' ) || exit;
 
 return array(
 	'css/main.css' => 'main.852c25eb52.min.css',
-	'css/woocommerce.css' => 'woocommerce.275ec28e5b.min.css',
+	'css/woocommerce.css' => 'woocommerce.9c711dd747.min.css',
 	'css/gaming.css' => 'gaming.7a9089fb9c.min.css',
 	'js/theme.js' => 'theme.9c98cd05de.min.js',
 	'js/shop.js' => 'shop.416097b9c7.min.js',
