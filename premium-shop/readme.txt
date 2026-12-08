@@ -94,9 +94,12 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 * Customizer buttons (hero, holiday campaign, announcement, brands): an
   address typed without "https://" ("shop") pointed to a non-existent site
   (http://shop); it is now a page of the site.
-* Brand pages (/Marke/sony/) work in every language: in French, English and
-  Spanish the brand links read /marque/, /brand/ or /marca/ and led to "page
-  not found".
+* Brand pages work in every language: WooCommerce translated the address
+  base per visitor language (/Marke/, /marque/, /brand/, /marca/) while the
+  site only knew one of them, so brand links led to "page not found" in the
+  other languages. The base is now fixed (/marke/ for the German-law
+  edition, /brand/ otherwise, or the one set under Settings › Permalinks);
+  old translated brand links redirect to the brand page.
 * "Discover the shop" (404 page, empty cart) and the shop links fall back to
   the product archive when the shop page is missing, trashed or a draft.
 * Language switcher: correct links on a site installed in a subfolder.
