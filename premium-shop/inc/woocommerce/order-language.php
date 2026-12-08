@@ -694,7 +694,7 @@ add_filter( 'render_block', 'premium_shop_translate_wc_block_texts', 20, 2 );
  * @return string
  */
 function premium_shop_email_item_name( $name, $item = null ) {
-	if ( empty( $GLOBALS['premium_shop_switched_language'] ) || ! $item instanceof WC_Order_Item_Product ) {
+	if ( ! premium_shop_order_texts_follow_language() || ! $item instanceof WC_Order_Item_Product ) {
 		return $name;
 	}
 	$product = $item->get_product();
@@ -717,12 +717,76 @@ add_filter( 'woocommerce_order_item_name', 'premium_shop_email_item_name', 20, 2
  * @return string
  */
 function premium_shop_email_payment_title( $title ) {
-	if ( empty( $GLOBALS['premium_shop_switched_language'] ) || ! is_string( $title ) || '' === $title ) {
+	if ( ! premium_shop_order_texts_follow_language() || ! is_string( $title ) || '' === $title ) {
 		return $title;
 	}
 	return premium_shop_translate_setting_label( $title );
 }
 add_filter( 'woocommerce_order_get_payment_method_title', 'premium_shop_email_payment_title', 20 );
+
+/**
+ * Should texts saved on an order in the checkout language (product names,
+ * payment method, shipping method, tax label) be shown in the language of the
+ * current output? Yes for e-mails and invoices switched to a language, and for
+ * the shop pages (order received, My account) — a French order viewed in
+ * Spanish shows Spanish names. The order screens of the dashboard keep what
+ * was saved.
+ *
+ * @return bool
+ */
+function premium_shop_order_texts_follow_language() {
+	if ( ! empty( $GLOBALS['premium_shop_switched_language'] ) ) {
+		return true;
+	}
+	if ( ! function_exists( 'premium_shop_builtin_applies' ) || ! premium_shop_builtin_applies() ) {
+		return false;
+	}
+	if ( is_admin() && ! wp_doing_ajax() ) {
+		return false;
+	}
+	return false === strpos( (string) wp_get_referer(), '/wp-admin/' );
+}
+
+/**
+ * Tax label ("MwSt." / "TVA" / "VAT") and shipping method name saved on the
+ * order in the checkout language: shown in the e-mail's, invoice's or page's
+ * language (the shop's German "new order" e-mail of a French order read
+ * "inkl. 201,33 € TVA").
+ *
+ * @param string        $value Label or name.
+ * @param WC_Order_Item $item  Order item.
+ * @return string
+ */
+function premium_shop_order_item_label_language( $value, $item = null ) {
+	if ( ! is_string( $value ) || '' === $value || ! ( $item instanceof WC_Order_Item_Tax || $item instanceof WC_Order_Item_Shipping ) || ! premium_shop_order_texts_follow_language() ) {
+		return $value;
+	}
+	return premium_shop_translate_setting_label( $value );
+}
+add_filter( 'woocommerce_order_item_get_label', 'premium_shop_order_item_label_language', 20, 2 );
+add_filter( 'woocommerce_order_item_get_name', 'premium_shop_order_item_label_language', 20, 2 );
+add_filter( 'woocommerce_order_item_get_method_title', 'premium_shop_order_item_label_language', 20, 2 );
+
+/**
+ * Tax totals of an order (e-mails, invoices, order received): labels in the
+ * output language.
+ *
+ * @param array $totals Tax totals.
+ * @return array
+ */
+function premium_shop_order_tax_totals_language( $totals ) {
+	if ( ! is_array( $totals ) || ! premium_shop_order_texts_follow_language() ) {
+		return $totals;
+	}
+	foreach ( $totals as $code => $total ) {
+		if ( is_object( $total ) && isset( $total->label ) && is_string( $total->label ) ) {
+			$totals[ $code ]        = clone $total;
+			$totals[ $code ]->label = premium_shop_translate_setting_label( $total->label );
+		}
+	}
+	return $totals;
+}
+add_filter( 'woocommerce_order_get_tax_totals', 'premium_shop_order_tax_totals_language', 20 );
 
 /**
  * WooCommerce texts in the visitor's language even when WooCommerce's

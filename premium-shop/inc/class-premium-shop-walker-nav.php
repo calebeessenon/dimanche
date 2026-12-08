@@ -177,6 +177,26 @@ add_action( 'created_product_cat', 'premium_shop_flush_mega_cache' );
 add_action( 'edited_product_cat', 'premium_shop_flush_mega_cache' );
 add_action( 'delete_product_cat', 'premium_shop_flush_mega_cache' );
 add_action( 'customize_save_after', 'premium_shop_flush_mega_cache' );
+add_action( 'premium_shop_upgrade_2_3_23', 'premium_shop_flush_mega_cache' );
+
+/**
+ * Flush the mega menu cache when a category name translation (or its image)
+ * changes: the panel of each language is cached as HTML, and translations
+ * added by an import or by the theme update were only shown up to six hours
+ * later (French visitors saw "Speicherkarte" instead of "Cartes mémoire").
+ *
+ * @param int    $meta_id   Meta ID.
+ * @param int    $object_id Term ID.
+ * @param string $meta_key  Meta key.
+ */
+function premium_shop_flush_mega_cache_meta( $meta_id, $object_id, $meta_key ) {
+	if ( 0 === strpos( (string) $meta_key, '_ps_name_' ) || 'thumbnail_id' === $meta_key || 'order' === $meta_key ) {
+		premium_shop_flush_mega_cache();
+	}
+}
+add_action( 'added_term_meta', 'premium_shop_flush_mega_cache_meta', 10, 3 );
+add_action( 'updated_term_meta', 'premium_shop_flush_mega_cache_meta', 10, 3 );
+add_action( 'deleted_term_meta', 'premium_shop_flush_mega_cache_meta', 10, 3 );
 
 /**
  * Remove duplicate IDs when the menu is printed a second time (mobile drawer).

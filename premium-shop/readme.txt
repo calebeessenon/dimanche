@@ -5,7 +5,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.5
 WC tested up to: 11.2
-Stable tag: 2.3.22
+Stable tag: 2.3.23
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,26 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 "[:de]Text[:fr]Texte[:es]Texto[:en]Text" in the field.
 
 == Changelog ==
+
+= 2.3.23 =
+* One language everywhere: a visitor who chose French, English or Spanish
+  now sees that language on the whole shop, in the e-mails and on the PDF
+  invoices and packing slips.
+* Orders: the product names, the shipping method, the payment method and
+  the tax label ("MwSt.", "TVA", "VAT", "IVA") saved on an order in the
+  checkout language are shown in the language of the e-mail, the invoice or
+  the page (order received, My account). The shop's German "new order"
+  e-mail of a French order read "inkl. … TVA"; a French order viewed in
+  Spanish showed French product names.
+* Categories menu (mega menu): category name translations added by an
+  import or by the theme update are shown at once; the menu was cached up
+  to six hours in the old language ("Speicherkarte" on French pages).
+* Shop address (footer, contact page, legal notice, withdrawal form): the
+  country is written in the visitor's language ("Schweiz" → "Suisse",
+  "Switzerland", "Suiza").
+* Gaming categories of the Merchant catalogue (Speicherkarte, Ladeständer,
+  Lenkrad-Zubehör…) and their product attributes are translated; the
+  translations are added to existing categories by the update.
 
 = 2.3.22 =
 * Links to the shop that keep working. The menus created by the setup

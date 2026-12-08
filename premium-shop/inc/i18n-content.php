@@ -822,3 +822,43 @@ function premium_shop_i18n_default_category( $term, $taxonomy ) {
 	return $term;
 }
 add_filter( 'get_term', 'premium_shop_i18n_default_category', 20, 2 );
+
+/**
+ * Country names in the shop address (Customizer "Address": footer, contact
+ * page, legal notice, withdrawal form…) in the visitor's language:
+ * "4543 Deitingen, Schweiz" reads "…, Suisse" on a French page.
+ *
+ * @param string $address Address as saved.
+ * @return string
+ */
+function premium_shop_i18n_address( $address ) {
+	if ( ! is_string( $address ) || '' === trim( $address ) || ( is_admin() && ! wp_doing_ajax() ) || is_customize_preview() ) {
+		return $address;
+	}
+	$lang = premium_shop_i18n_target();
+	$lang = '' !== $lang ? $lang : premium_shop_default_language();
+	$countries = array(
+		array( 'de' => 'Schweiz', 'fr' => 'Suisse', 'en' => 'Switzerland', 'es' => 'Suiza' ),
+		array( 'de' => 'Deutschland', 'fr' => 'Allemagne', 'en' => 'Germany', 'es' => 'Alemania' ),
+		array( 'de' => 'Österreich', 'fr' => 'Autriche', 'en' => 'Austria', 'es' => 'Austria' ),
+		array( 'de' => 'Liechtenstein', 'fr' => 'Liechtenstein', 'en' => 'Liechtenstein', 'es' => 'Liechtenstein' ),
+		array( 'de' => 'Luxemburg', 'fr' => 'Luxembourg', 'en' => 'Luxembourg', 'es' => 'Luxemburgo' ),
+		array( 'de' => 'Frankreich', 'fr' => 'France', 'en' => 'France', 'es' => 'Francia' ),
+		array( 'de' => 'Belgien', 'fr' => 'Belgique', 'en' => 'Belgium', 'es' => 'Bélgica' ),
+		array( 'de' => 'Niederlande', 'fr' => 'Pays-Bas', 'en' => 'Netherlands', 'es' => 'Países Bajos' ),
+		array( 'de' => 'Italien', 'fr' => 'Italie', 'en' => 'Italy', 'es' => 'Italia' ),
+		array( 'de' => 'Spanien', 'fr' => 'Espagne', 'en' => 'Spain', 'es' => 'España' ),
+	);
+	foreach ( $countries as $names ) {
+		if ( ! isset( $names[ $lang ] ) ) {
+			continue;
+		}
+		foreach ( $names as $name ) {
+			if ( $name !== $names[ $lang ] ) {
+				$address = preg_replace( '/(^|[\s,])' . preg_quote( $name, '/' ) . '(?=\s*$|\s*\R)/um', '$1' . $names[ $lang ], $address );
+			}
+		}
+	}
+	return $address;
+}
+add_filter( 'theme_mod_ps_contact_address', 'premium_shop_i18n_address', 20 );

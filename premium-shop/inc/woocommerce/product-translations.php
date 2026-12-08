@@ -387,6 +387,8 @@ function premium_shop_pt_seed_terms() {
 	}
 }
 add_action( 'premium_shop_upgrade_1_3', 'premium_shop_pt_seed_terms' );
+// 2.3.23: gaming categories of the Merchant catalogue (Speicherkarte, Ladeständer…) are known too.
+add_action( 'premium_shop_upgrade_2_3_23', 'premium_shop_pt_seed_terms' );
 add_action( 'created_product_cat', 'premium_shop_pt_seed_term' );
 
 /* --------------------------------------------------------------------------
