@@ -185,7 +185,7 @@ Un nouveau visiteur arrive sur l'accueil et est **redirigé vers sa langue** (`?
   - Ils sont traduits automatiquement **seulement** s'il s'agit des textes par défaut de WooCommerce ou du thème.
   - Pour un texte personnel, écrire les 4 versions avec la syntaxe `[:de]Text[:fr]Texte[:en]Text[:es]Texto`, acceptée par le thème dans ces champs.
 - **Format des nombres** : réglage unique de la boutique (« 1.999,00 € ») dans toutes les langues.
-- **Contenu de la bannière** : « Offres des fêtes : jusqu'à −20 % sur les consoles et **cartes graphiques** » et « Idées cadeaux » (« enceintes JBL ») sont des textes par défaut du thème gaming. Ils sont bien traduits, mais le catalogue Spiele-DE n'a ni cartes graphiques ni JBL. À adapter dans le Personnaliser si souhaité.
+- **Contenu de la bannière** : corrigé après l'audit (commit 58cc2c2, mêmes paquets 2.3.23). Les textes par défaut de l'accueil gaming (bannière, hero, campagne, idées cadeaux, FAQ, « à propos ») parlaient de **cartes graphiques** et d'**enceintes JBL**, absentes du catalogue. Ils parlent maintenant de consoles, jeux et accessoires, dans les 4 langues. Si un de ces textes a été modifié à la main dans le Personnaliser, c'est le texte saisi qui reste affiché.
 - **Site en ligne** : le réseau de ce conteneur refuse spiele-de.shop (proxy 403). Aucun contrôle GET n'a donc pu être fait ici. Aucune requête POST ni commande n'a été envoyée.
 
 ## 7. Check-list de mise en production sur spiele-de.shop
