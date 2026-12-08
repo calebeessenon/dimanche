@@ -102,6 +102,9 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
   old translated brand links redirect to the brand page.
 * "Discover the shop" (404 page, empty cart) and the shop links fall back to
   the product archive when the shop page is missing, trashed or a draft.
+* Spiele-DE (German law): the checkout built with blocks now has a
+  required checkbox for the terms (AGB) and privacy policy, in every
+  language; it only showed a sentence before.
 * Language switcher: correct links on a site installed in a subfolder.
 * Home page slides refreshed when categories or products are deleted.
 

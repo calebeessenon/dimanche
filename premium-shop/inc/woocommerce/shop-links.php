@@ -242,3 +242,25 @@ function premium_shop_mark_menu_system_links() {
 	}
 }
 add_action( 'premium_shop_upgrade_2_3_22', 'premium_shop_mark_menu_system_links' );
+
+/**
+ * German-law edition (Spiele-DE): the checkout built with blocks asks the
+ * customer to tick the terms (AGB) and privacy policy, as the classic
+ * checkout does with the terms page set by the theme. WooCommerce's block
+ * only showed a sentence ("By proceeding with your purchase you agree…")
+ * unless the option was switched on by hand in the page editor.
+ *
+ * @param string $html  Block markup.
+ * @param array  $block Block.
+ * @return string
+ */
+function premium_shop_checkout_terms_checkbox( $html, $block ) {
+	if ( empty( $block['blockName'] ) || 'woocommerce/checkout-terms-block' !== $block['blockName'] || false !== strpos( $html, 'data-checkbox' ) ) {
+		return $html;
+	}
+	if ( ! function_exists( 'premium_shop_policy_law' ) || 'de' !== premium_shop_policy_law() || ! apply_filters( 'premium_shop_checkout_terms_checkbox', true ) ) {
+		return $html;
+	}
+	return preg_replace( '/<div\b/', '<div data-checkbox="true"', $html, 1 );
+}
+add_filter( 'render_block', 'premium_shop_checkout_terms_checkbox', 10, 2 );

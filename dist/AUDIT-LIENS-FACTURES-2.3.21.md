@@ -4,7 +4,7 @@ Date : 8 décembre 2026 · Branche : `ccr-761b2ee0-8az5vc`
 
 **Problèmes signalés** : « le lien vers la boutique est cassé quelque part » sur le site en ligne. Demandes : vérifier tous les liens, que tout fonctionne et que chaque client reçoive sa facture PDF dans la langue de son navigateur.
 
-**Résultat** : 4 défauts de liens trouvés et corrigés dans le thème (version **2.3.22**), 1 défaut de données corrigé dans le catalogue CSV. Après correction : **0 lien cassé** sur les deux éditions, dans les 4 langues. Les factures PDF sont dans la langue du navigateur dans tous les scénarios testés, y compris derrière un cache de pages.
+**Résultat** : 4 défauts de liens trouvés et corrigés dans le thème (version **2.3.22**), 1 défaut de données corrigé dans le catalogue CSV, et la case AGB ajoutée au checkout en blocs de Spiele-DE (D5). Après correction : **0 lien cassé** sur les deux éditions, dans les 4 langues. Les factures PDF sont dans la langue du navigateur dans tous les scénarios testés, y compris derrière un cache de pages.
 
 ## 1. Environnement reproduit
 
@@ -132,6 +132,16 @@ Le parcours du site **tel qu'installé** (sans ces manipulations) ne montrait au
 - **Sélecteur de langue** (`inc/i18n.php`) : sur un WordPress installé dans un sous-dossier, le dossier était répété dans l'URL (`/sous-dossier/sous-dossier/boutique/?lang=fr`), ce qui donnait une 404. L'URL est maintenant construite à partir de l'origine du site et de l'URL demandée.
 - **Diaporama de l'accueil et vignettes de catégories** : les caches sont vidés aussi quand une catégorie ou un produit est supprimé définitivement. Aucun lien cassé n'avait été constaté (le code ignorait déjà les catégories disparues), mais les données restaient périmées jusqu'à une heure.
 
+### D5 — Spiele-DE : pas de case à cocher AGB au checkout en blocs
+
+- **Constat** : la page `/commander/` créée par WooCommerce utilise le checkout en blocs. Son bloc « Conditions générales » n'affichait qu'une phrase (« Wenn du den Einkauf fortsetzt, stimmst du unseren AGB … zu »), sans case à cocher. Le réglage AGB du thème (`woocommerce_terms_page_id`, 2.3.21) n'agit que sur le checkout classique.
+- **Correction** (`inc/woocommerce/shop-links.php`) : en mode droit allemand, le bloc est affiché avec l'option « case à cocher obligatoire ». Une option activée à la main dans l'éditeur est respectée. L'édition NeoPlay (droit suisse) n'est pas modifiée.
+- **Vérifié** sur Spiele-DE en DE, FR, EN et ES :
+  - case présente avec le texte traduit (« Du musst unseren Allgemeine Geschäftsbedingungen und unserer Datenschutzerklärung zustimmen… ») ;
+  - liens `/agb/` et `/datenschutzerklaerung/` en 200 ;
+  - commande **bloquée** sans la case ;
+  - commande passée normalement quand elle est cochée (commande FR, facture « Facture » jointe).
+
 ### Ce qui n'était pas cassé après suppression de la démo
 
 - **Menus** : aucune catégorie de démonstration n'y figurait. WordPress supprime de toute façon les éléments de menu d'une catégorie supprimée.
@@ -163,7 +173,7 @@ Le parcours du site **tel qu'installé** (sans ces manipulations) ne montrait au
 | **2.3.22**, cookies | 319 / 2 128 / 0 | 319 / 2 128 / 0 | 319 / 2 125 / 0 | 319 / 2 129 / 0 |
 | **2.3.22**, via les liens du sélecteur de langue | 80 / 844 / 0 | 80 / 842 / 0 | 80 / 841 / 0 | 80 / 841 / 0 |
 | **2.3.22**, client connecté | 80 / 819 / 0 | 80 / 811 / 0 | 80 / 812 / 0 | 80 / 818 / 0 |
-| **2.3.22 final** (après fusion), cookies | *en cours* | *en cours* | *en cours* | *en cours* |
+| **2.3.22 final** (après fusion), cookies, 120 pages | 120 / 1 128 / 0 | 120 / 1 130 / 0 | 120 / 1 131 / 0 | 120 / 1 129 / 0 |
 
 - **Les 25 liens cassés de 2.3.21 en FR, EN et ES** : défaut D2 (pages de marque). Sur les pages de marque, le sélecteur de langue pointait aussi vers ces pages, d'où les 25 liens.
 - **Sur toutes les pages** :
@@ -180,7 +190,11 @@ Même scénario (installation fr_FR, assistant, suppression de la démo, import 
 |---|---|---|---|---|
 | cookies — pages / liens vérifiés / cassés | 321 / 2 135 / 0 | 321 / 2 137 / 0 | 321 / 2 136 / 0 | 321 / 2 135 / 0 |
 | via les liens du sélecteur de langue | 60 / 659 / 0 | 60 / 662 / 0 | 60 / 663 / 0 | 60 / 658 / 0 |
-| client connecté | *en cours* | *en cours* | *en cours* | *en cours* |
+| client connecté | 60 / 667 / 0 | 60 / 667 / 0 | 60 / 670 / 0 | 60 / 662 / 0 |
+
+**Catalogue Spiele-DE** : `dist/spiele-de-produits-import.csv` (variante en orthographe allemande, ß, poussée en parallèle sur la branche) a été importé en mise à jour sur le site Spiele-DE : 80 mis à jour, 0 échec, aucune colonne non reconnue. Attributs corrects après la correction D1 (ex. Xbox Series S : « Roboter-Weiß », « 1440p (Quad HD), bis 120 BpS » en une seule valeur).
+
+**Pages légales de Spiele-DE** : Impressum, AGB, Widerrufsbelehrung, Datenschutzerklärung, Versand & Zahlung, Rückgabe & Erstattung, Nutzungsbedingungen. Toutes sont publiées par l'assistant, présentes dans le menu « Footer – Rechtliches » et en 200 dans les 4 langues.
 
 ## 4. Factures PDF dans la langue du navigateur
 
@@ -276,7 +290,11 @@ Première page des factures, rendue avec `pdftoppm` :
    - renseigner l'adresse et le logo de la boutique : ils n'apparaissent pas sur les captures, faute de réglage dans ce test.
    - Avec le virement bancaire, la commande reste « En attente » : la facture part quand la commande passe « En cours ». Pour l'envoyer dès la commande, cocher aussi « Commande en attente ».
 6. **Packs de langue** : Tableau de bord › Mises à jour › Traductions doit être à jour pour WooCommerce et PDF Invoices en fr_FR, es_ES et de_DE. Sans le pack d'une langue, la facture de cette langue sort en anglais. L'étape « Langues » de l'assistant les installe.
-7. **Spiele-DE** : pour une facture conforme au droit allemand, activer les taxes WooCommerce (TVA 19 %). Dans ce test, les taxes étaient désactivées : aucune ligne TVA sur la facture.
+7. **Pages légales absentes sur spiele-de.shop** : selon un parcours en lecture seule du site en ligne, transmis par la session parente, `/impressum/`, `/agb/`, `/widerrufsbelehrung/`, `/versand-und-zahlung/`, `/rueckgabe-und-erstattung/`, `/ueber-uns/`, `/sendungsverfolgung/` et `/wunschliste/` renvoient une 404. Ces pages n'y ont donc jamais été créées.
+   - Lancer **Apparence › Premium Shop › Pages**, puis **Menus**. L'assistant crée uniquement les pages manquantes et ne réécrit pas une page modifiée.
+   - Vérifier ensuite que l'Impressum (§ 5 DDG) et les AGB sont publiés : en Allemagne, ils sont obligatoires avant d'accepter des commandes.
+   - Le thème ne crée pas ces pages automatiquement lors de la mise à jour, pour ne pas publier de textes juridiques sans relecture de l'exploitant.
+8. **Spiele-DE** : pour une facture conforme au droit allemand, activer les taxes WooCommerce (TVA 19 %). Dans ce test, les taxes étaient désactivées : aucune ligne TVA sur la facture.
 
 ## 6. Remarques sur le catalogue (sans correction)
 
