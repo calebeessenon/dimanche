@@ -10,7 +10,7 @@ defined( 'ABSPATH' ) || exit;
 $premium_shop_rows = apply_filters(
 	'premium_shop_gaming_marquee',
 	array(
-		array( 'PlayStation 5 Slim', 'Nintendo Switch 2', 'DualSense', 'JBL Flip 6', 'Mario Kart World', 'GeForce RTX' ),
+		array( 'PlayStation 5 Slim', 'Nintendo Switch 2', 'DualSense', 'PlayStation Portal', 'Mario Kart World', 'Xbox Series S' ),
 		array( __( 'Consoles', 'premium-shop' ), __( 'Controllers', 'premium-shop' ), __( 'Speakers', 'premium-shop' ), __( 'Gift cards', 'premium-shop' ), __( 'Games', 'premium-shop' ), __( 'Graphics cards', 'premium-shop' ) ),
 	)
 );

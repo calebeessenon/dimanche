@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Premium Shop 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 20:47+0000\n"
-"PO-Revision-Date: 2026-12-08 20:47+0000\n"
+"POT-Creation-Date: 2026-12-08 21:01+0000\n"
+"PO-Revision-Date: 2026-12-08 21:01+0000\n"
 "Last-Translator: Premium Shop Studio\n"
 "Language-Team: Premium Shop Studio\n"
 "Language: es_ES\n"
@@ -428,8 +428,8 @@ msgid "Warmth, simply delivered: we supply firewood, wood briquettes and pellets
 msgstr "El calor, simplemente entregado: suministramos leña, briquetas y pellets de calidad fiable, cuidadosamente secados y entregados en su puerta."
 
 #: inc/content-sections.php:234
-msgid "Gamers serving gamers: we sell consoles, graphics cards and accessories from official channels and ship them fast."
-msgstr "Jugadores al servicio de jugadores: vendemos consolas, tarjetas gráficas y accesorios de canales oficiales y los enviamos rápidamente."
+msgid "Gamers serving gamers: we sell consoles, games and accessories from official channels and ship them fast."
+msgstr "Jugadores al servicio de jugadores: vendemos consolas, juegos y accesorios de canales oficiales y los enviamos rápidamente."
 
 #: inc/content-sections.php:234
 msgid "We select every product with care and deliver it quickly to your door."
@@ -2194,8 +2194,8 @@ msgid "Are your products original?"
 msgstr "¿Sus productos son originales?"
 
 #: inc/gaming/gaming.php:124
-msgid "Yes. All consoles, graphics cards and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty."
-msgstr "Sí. Todas las consolas, tarjetas gráficas y accesorios proceden de canales de distribución oficiales, son nuevos y precintados, e incluyen la garantía completa del fabricante."
+msgid "Yes. All consoles, games and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty."
+msgstr "Sí. Todas las consolas, juegos y accesorios proceden de canales de distribución oficiales, son nuevos y precintados e incluyen la garantía completa del fabricante."
 
 #: inc/gaming/gaming.php:125
 msgid "How fast do you deliver?"
@@ -2286,8 +2286,8 @@ msgid "Happy holidays!"
 msgstr "¡Felices fiestas!"
 
 #: inc/gaming/gaming.php:350
-msgid "Holiday deals: up to 20% off consoles and graphics cards"
-msgstr "Ofertas navideñas: hasta un 20 % de descuento en consolas y tarjetas gráficas"
+msgid "Holiday deals: up to 20% off consoles and accessories"
+msgstr "Ofertas navideñas: hasta un 20 % de descuento en consolas y accesorios"
 
 #: inc/gaming/gaming.php:351
 msgid "Order by 20 December — delivered before Christmas"
@@ -2306,8 +2306,8 @@ msgid "The gifts every gamer is dreaming of"
 msgstr "Los regalos con los que sueña todo gamer"
 
 #: inc/gaming/gaming.php:357
-msgid "PlayStation 5 Slim, Nintendo Switch 2, DualSense controllers and JBL speakers at holiday prices — original products, wrapped with care and delivered before Christmas."
-msgstr "PlayStation 5 Slim, Nintendo Switch 2, mandos DualSense y altavoces JBL a precios navideños: productos originales, embalados con mimo y entregados antes de Navidad."
+msgid "PlayStation 5, Nintendo Switch 2, DualSense controllers and the latest games at holiday prices — original products, wrapped with care and delivered before Christmas."
+msgstr "PlayStation 5, Nintendo Switch 2, mandos DualSense y los últimos juegos a precios navideños: productos originales, embalados con cuidado y entregados antes de Navidad."
 
 #: inc/gaming/gaming.php:358
 msgid "Find the perfect gift"
@@ -2333,10 +2333,10 @@ msgstr "Rebajas de fin de año"
 msgid "PS5 Slim at its holiday price"
 msgstr "La PS5 Slim a precio navideño"
 
-#. translators:1: amount saved on the PlayStation 5 Slim, 2: amount saved on JBL speakers.
+#. translators:1: amount saved on PlayStation 5 consoles, 2: amount saved on controllers.
 #: inc/gaming/gaming.php:366
-msgid "The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on JBL speakers, while stocks last."
-msgstr "El regalo más deseado del año: ahorre hasta %1$s en la PlayStation 5 Slim y hasta %2$s en altavoces JBL, hasta agotar existencias."
+msgid "The most wanted gift of the year: save up to %1$s on PlayStation 5 consoles and up to %2$s on controllers, while stocks last."
+msgstr "El regalo más deseado del año: ahorre hasta %1$s en consolas PlayStation 5 y hasta %2$s en mandos, hasta agotar existencias."
 
 #: inc/gaming/gaming.php:367
 msgid "Unwrap the deals"
@@ -2415,16 +2415,16 @@ msgid "Pay with TWINT, card or invoice"
 msgstr "Pague con TWINT, tarjeta o factura"
 
 #: inc/gaming/gaming.php:83
-msgid "Consoles · graphics cards · accessories"
-msgstr "Consolas · tarjetas gráficas · accesorios"
+msgid "Consoles · games · accessories"
+msgstr "Consolas · juegos · accesorios"
 
 #: inc/gaming/gaming.php:84
 msgid "Next-level gaming, delivered fast"
 msgstr "Juegos de nueva generación, entregados rápido"
 
 #: inc/gaming/gaming.php:85
-msgid "Nintendo Switch, PlayStation 5 and the latest graphics cards — original products, fair prices and express delivery."
-msgstr "Nintendo Switch, PlayStation 5 y las últimas tarjetas gráficas: productos originales, precios justos y entrega exprés."
+msgid "Nintendo Switch, PlayStation 5, Xbox, games and accessories — original products, fair prices and express delivery."
+msgstr "Nintendo Switch, PlayStation 5, Xbox, juegos y accesorios: productos originales, precios justos y envío exprés."
 
 #: inc/gaming/gaming.php:87
 msgid "Current deals"
@@ -2435,12 +2435,12 @@ msgid "Shop by platform"
 msgstr "Comprar por plataforma"
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery to Germany."
-msgstr "Consolas, mandos, altavoces y tarjetas gráficas de canales oficiales: precios justos, asesoramiento honesto y envío rápido a Alemania."
+msgid "Consoles, games, controllers and accessories from official channels — fair prices, honest advice and fast delivery to Germany."
+msgstr "Consolas, juegos, mandos y accesorios de canales oficiales: precios justos, asesoramiento honesto y envío rápido a Alemania."
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery in Switzerland."
-msgstr "Consolas, mandos, altavoces y tarjetas gráficas de canales oficiales: precios justos, asesoramiento honesto y entrega rápida en Suiza."
+msgid "Consoles, games, controllers and accessories from official channels — fair prices, honest advice and fast delivery in Switzerland."
+msgstr "Consolas, juegos, mandos y accesorios de canales oficiales: precios justos, asesoramiento honesto y envío rápido en Suiza."
 
 #: inc/gaming/gaming.php:92
 msgid "Deals"
@@ -2455,8 +2455,8 @@ msgid "Graphics card week"
 msgstr "Semana de las tarjetas gráficas"
 
 #: inc/gaming/gaming.php:95
-msgid "More frames, less money: selected graphics cards at special prices while stocks last."
-msgstr "Más FPS por menos dinero: tarjetas gráficas seleccionadas a precios especiales hasta agotar existencias."
+msgid "More play, less money: selected consoles and accessories at special prices while stocks last."
+msgstr "Más juego por menos dinero: consolas y accesorios seleccionados a precios especiales, hasta agotar existencias."
 
 #: inc/gaming/gaming.php:96
 msgid "See the deals"
@@ -4084,13 +4084,13 @@ msgstr "Menos de %1$s %2$s"
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:15
-msgid "Gift cards, games, mini speakers"
-msgstr "Tarjetas regalo, juegos, mini altavoces"
+msgid "Games, screen protectors, cases"
+msgstr "Juegos, protectores de pantalla, fundas"
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:16
-msgid "Controllers, JBL speakers, headsets"
-msgstr "Mandos, altavoces JBL, auriculares"
+msgid "Controllers, memory cards, charging stations"
+msgstr "Mandos, tarjetas de memoria, estaciones de carga"
 
 #: template-parts/homepage/gaming-gifts.php:17
 msgid "PS5 Slim, Nintendo Switch"
@@ -4103,8 +4103,8 @@ msgstr "%1$s %2$s y más"
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:19
-msgid "PS5 Pro, graphics cards"
-msgstr "PS5 Pro, tarjetas gráficas"
+msgid "PS5 Pro, VR, handheld consoles"
+msgstr "PS5 Pro, VR, consolas portátiles"
 
 #: template-parts/homepage/gaming-gifts.php:25
 msgid "Gift finder"
