@@ -2195,7 +2195,7 @@ msgstr "Vos produits sont-ils originaux ?"
 
 #: inc/gaming/gaming.php:124
 msgid "Yes. All consoles, games and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty."
-msgstr "Oui. Toutes les consoles, jeux et accessoires proviennent des circuits de distribution officiels, sont neufs, scellés et couverts par la garantie constructeur complète."
+msgstr "Oui. Toutes les consoles, tous les jeux et accessoires proviennent des circuits de distribution officiels, sont neufs et scellés, et bénéficient de la garantie complète du fabricant."
 
 #: inc/gaming/gaming.php:125
 msgid "How fast do you deliver?"
@@ -2286,8 +2286,8 @@ msgid "Happy holidays!"
 msgstr "Joyeuses fêtes !"
 
 #: inc/gaming/gaming.php:350
-msgid "Holiday deals: up to 20% off consoles, games and accessories"
-msgstr "Offres des fêtes : jusqu’à −20 % sur les consoles, jeux et accessoires"
+msgid "Holiday deals: up to 20% off consoles and accessories"
+msgstr "Offres des fêtes : jusqu’à −20 % sur les consoles et accessoires"
 
 #: inc/gaming/gaming.php:351
 msgid "Order by 20 December — delivered before Christmas"
@@ -2306,8 +2306,8 @@ msgid "The gifts every gamer is dreaming of"
 msgstr "Les cadeaux dont rêvent tous les gamers"
 
 #: inc/gaming/gaming.php:357
-msgid "PlayStation 5, Nintendo Switch 2, Xbox and DualSense controllers at holiday prices — original products, wrapped with care and delivered before Christmas."
-msgstr "PlayStation 5, Nintendo Switch 2, Xbox et manettes DualSense à prix de fête : produits originaux, emballés avec soin et livrés avant Noël."
+msgid "PlayStation 5, Nintendo Switch 2, DualSense controllers and the latest games at holiday prices — original products, wrapped with care and delivered before Christmas."
+msgstr "PlayStation 5, Nintendo Switch 2, manettes DualSense et les derniers jeux à prix de fête : des produits originaux, emballés avec soin et livrés avant Noël."
 
 #: inc/gaming/gaming.php:358
 msgid "Find the perfect gift"
@@ -2333,10 +2333,10 @@ msgstr "Soldes de fin d’année"
 msgid "PS5 Slim at its holiday price"
 msgstr "La PS5 Slim à prix de fête"
 
-#. translators:1: amount saved on the PlayStation 5 Slim, 2: amount saved on controllers.
+#. translators:1: amount saved on PlayStation 5 consoles, 2: amount saved on controllers.
 #: inc/gaming/gaming.php:366
-msgid "The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on controllers, while stocks last."
-msgstr "Le cadeau le plus demandé de l’année : jusqu’à %1$s d’économie sur la PlayStation 5 Slim et jusqu’à %2$s sur les manettes, dans la limite des stocks."
+msgid "The most wanted gift of the year: save up to %1$s on PlayStation 5 consoles and up to %2$s on controllers, while stocks last."
+msgstr "Le cadeau le plus demandé de l’année : jusqu’à %1$s d’économie sur les consoles PlayStation 5 et jusqu’à %2$s sur les manettes, dans la limite des stocks."
 
 #: inc/gaming/gaming.php:367
 msgid "Unwrap the deals"
@@ -2378,13 +2378,13 @@ msgstr "Audio & enceintes"
 msgid "Games & gift cards"
 msgstr "Jeux & cartes cadeaux"
 
+#: inc/gaming/gaming.php:452
+msgid "Graphics cards"
+msgstr "Cartes graphiques"
+
 #: inc/gaming/gaming.php:453
 msgid "Gift idea"
 msgstr "Idée cadeau"
-
-#: inc/gaming/gaming.php:454
-msgid "Accessories"
-msgstr "Accessoires"
 
 #: inc/gaming/gaming.php:532
 msgid "Shop style & FAQ"
@@ -2459,8 +2459,8 @@ msgid "Next-level gaming, delivered fast"
 msgstr "Le jeu nouvelle génération, livré rapidement"
 
 #: inc/gaming/gaming.php:85
-msgid "Nintendo Switch, PlayStation 5, Xbox and the latest games — original products, fair prices and express delivery."
-msgstr "Nintendo Switch, PlayStation 5, Xbox et les derniers jeux : produits originaux, prix justes et livraison express."
+msgid "Nintendo Switch, PlayStation 5, Xbox, games and accessories — original products, fair prices and express delivery."
+msgstr "Nintendo Switch, PlayStation 5, Xbox, jeux et accessoires : des produits originaux, des prix justes et une livraison express."
 
 #: inc/gaming/gaming.php:87
 msgid "Current deals"
@@ -2471,12 +2471,12 @@ msgid "Shop by platform"
 msgstr "Acheter par plateforme"
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery to Germany."
-msgstr "Consoles, manettes, jeux et accessoires issus des circuits officiels : prix justes, conseils honnêtes et livraison rapide en Allemagne."
+msgid "Consoles, games, controllers and accessories from official channels — fair prices, honest advice and fast delivery to Germany."
+msgstr "Consoles, jeux, manettes et accessoires issus des circuits officiels : prix justes, conseils honnêtes et livraison rapide en Allemagne."
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery in Switzerland."
-msgstr "Consoles, manettes, jeux et accessoires issus des circuits officiels : prix justes, conseils honnêtes et livraison rapide en Suisse."
+msgid "Consoles, games, controllers and accessories from official channels — fair prices, honest advice and fast delivery in Switzerland."
+msgstr "Consoles, jeux, manettes et accessoires issus des circuits officiels : prix justes, conseils honnêtes et livraison rapide en Suisse."
 
 #: inc/gaming/gaming.php:92
 msgid "Deals"
@@ -2491,8 +2491,8 @@ msgid "Controller week"
 msgstr "Semaine des manettes"
 
 #: inc/gaming/gaming.php:95
-msgid "More play, less money: selected controllers and accessories at special prices while stocks last."
-msgstr "Plus de jeu, moins cher : une sélection de manettes et d’accessoires à prix spéciaux, dans la limite des stocks."
+msgid "More play, less money: selected consoles and accessories at special prices while stocks last."
+msgstr "Plus de jeu, moins cher : une sélection de consoles et d’accessoires à prix spéciaux, dans la limite des stocks."
 
 #: inc/gaming/gaming.php:96
 msgid "See the deals"
@@ -4120,13 +4120,13 @@ msgstr "Moins de %1$s %2$s"
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:15
-msgid "Games, memory cards, cases"
-msgstr "Jeux, cartes mémoire, étuis"
+msgid "Games, screen protectors, cases"
+msgstr "Jeux, protections d’écran, étuis"
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:16
-msgid "Controllers, charging stations, Switch games"
-msgstr "Manettes, stations de recharge, jeux Switch"
+msgid "Controllers, memory cards, charging stations"
+msgstr "Manettes, cartes mémoire, stations de recharge"
 
 #: template-parts/homepage/gaming-gifts.php:17
 msgid "PS5 Slim, Nintendo Switch"
@@ -4139,8 +4139,8 @@ msgstr "%1$s %2$s et plus"
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:19
-msgid "PS5 Pro, Xbox Series X, ROG Xbox Ally"
-msgstr "PS5 Pro, Xbox Series X, ROG Xbox Ally"
+msgid "PS5 Pro, VR, handheld consoles"
+msgstr "PS5 Pro, VR, consoles portables"
 
 #: template-parts/homepage/gaming-gifts.php:25
 msgid "Gift finder"
@@ -4186,21 +4186,21 @@ msgstr "Consoles"
 msgid "Controllers"
 msgstr "Manettes"
 
-#: template-parts/homepage/gaming-marquee.php:14
-msgid "Speakers"
-msgstr "Enceintes"
+#: template-parts/homepage/gaming-marquee.php:14 inc/gaming/gaming.php:454
+msgid "Accessories"
+msgstr "Accessoires"
 
 #: template-parts/homepage/gaming-marquee.php:14
-msgid "Gift cards"
-msgstr "Cartes cadeaux"
+msgid "Memory cards"
+msgstr "Cartes mémoire"
 
 #: template-parts/homepage/gaming-marquee.php:14
 msgid "Games"
 msgstr "Jeux"
 
-#: template-parts/homepage/gaming-marquee.php:14 inc/gaming/gaming.php:452
-msgid "Graphics cards"
-msgstr "Cartes graphiques"
+#: template-parts/homepage/gaming-marquee.php:14
+msgid "Charging stations"
+msgstr "Stations de recharge"
 
 #: template-parts/homepage/hero-gaming.php:18
 msgid "h"

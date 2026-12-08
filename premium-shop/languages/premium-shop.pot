@@ -2285,7 +2285,7 @@ msgid "Happy holidays!"
 msgstr ""
 
 #: inc/gaming/gaming.php:350
-msgid "Holiday deals: up to 20% off consoles, games and accessories"
+msgid "Holiday deals: up to 20% off consoles and accessories"
 msgstr ""
 
 #: inc/gaming/gaming.php:351
@@ -2305,7 +2305,7 @@ msgid "The gifts every gamer is dreaming of"
 msgstr ""
 
 #: inc/gaming/gaming.php:357
-msgid "PlayStation 5, Nintendo Switch 2, Xbox and DualSense controllers at holiday prices — original products, wrapped with care and delivered before Christmas."
+msgid "PlayStation 5, Nintendo Switch 2, DualSense controllers and the latest games at holiday prices — original products, wrapped with care and delivered before Christmas."
 msgstr ""
 
 #: inc/gaming/gaming.php:358
@@ -2332,9 +2332,9 @@ msgstr ""
 msgid "PS5 Slim at its holiday price"
 msgstr ""
 
-#. translators:1: amount saved on the PlayStation 5 Slim, 2: amount saved on controllers.
+#. translators:1: amount saved on PlayStation 5 consoles, 2: amount saved on controllers.
 #: inc/gaming/gaming.php:366
-msgid "The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on controllers, while stocks last."
+msgid "The most wanted gift of the year: save up to %1$s on PlayStation 5 consoles and up to %2$s on controllers, while stocks last."
 msgstr ""
 
 #: inc/gaming/gaming.php:367
@@ -2377,12 +2377,12 @@ msgstr ""
 msgid "Games & gift cards"
 msgstr ""
 
-#: inc/gaming/gaming.php:453
-msgid "Gift idea"
+#: inc/gaming/gaming.php:452
+msgid "Graphics cards"
 msgstr ""
 
-#: inc/gaming/gaming.php:454
-msgid "Accessories"
+#: inc/gaming/gaming.php:453
+msgid "Gift idea"
 msgstr ""
 
 #: inc/gaming/gaming.php:532
@@ -2458,7 +2458,7 @@ msgid "Next-level gaming, delivered fast"
 msgstr ""
 
 #: inc/gaming/gaming.php:85
-msgid "Nintendo Switch, PlayStation 5, Xbox and the latest games — original products, fair prices and express delivery."
+msgid "Nintendo Switch, PlayStation 5, Xbox, games and accessories — original products, fair prices and express delivery."
 msgstr ""
 
 #: inc/gaming/gaming.php:87
@@ -2470,11 +2470,11 @@ msgid "Shop by platform"
 msgstr ""
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery to Germany."
+msgid "Consoles, games, controllers and accessories from official channels — fair prices, honest advice and fast delivery to Germany."
 msgstr ""
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery in Switzerland."
+msgid "Consoles, games, controllers and accessories from official channels — fair prices, honest advice and fast delivery in Switzerland."
 msgstr ""
 
 #: inc/gaming/gaming.php:92
@@ -2490,7 +2490,7 @@ msgid "Controller week"
 msgstr ""
 
 #: inc/gaming/gaming.php:95
-msgid "More play, less money: selected controllers and accessories at special prices while stocks last."
+msgid "More play, less money: selected consoles and accessories at special prices while stocks last."
 msgstr ""
 
 #: inc/gaming/gaming.php:96
@@ -4119,12 +4119,12 @@ msgstr ""
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:15
-msgid "Games, memory cards, cases"
+msgid "Games, screen protectors, cases"
 msgstr ""
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:16
-msgid "Controllers, charging stations, Switch games"
+msgid "Controllers, memory cards, charging stations"
 msgstr ""
 
 #: template-parts/homepage/gaming-gifts.php:17
@@ -4138,7 +4138,7 @@ msgstr ""
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:19
-msgid "PS5 Pro, Xbox Series X, ROG Xbox Ally"
+msgid "PS5 Pro, VR, handheld consoles"
 msgstr ""
 
 #: template-parts/homepage/gaming-gifts.php:25
@@ -4185,20 +4185,20 @@ msgstr ""
 msgid "Controllers"
 msgstr ""
 
-#: template-parts/homepage/gaming-marquee.php:14
-msgid "Speakers"
+#: template-parts/homepage/gaming-marquee.php:14 inc/gaming/gaming.php:454
+msgid "Accessories"
 msgstr ""
 
 #: template-parts/homepage/gaming-marquee.php:14
-msgid "Gift cards"
+msgid "Memory cards"
 msgstr ""
 
 #: template-parts/homepage/gaming-marquee.php:14
 msgid "Games"
 msgstr ""
 
-#: template-parts/homepage/gaming-marquee.php:14 inc/gaming/gaming.php:452
-msgid "Graphics cards"
+#: template-parts/homepage/gaming-marquee.php:14
+msgid "Charging stations"
 msgstr ""
 
 #: template-parts/homepage/hero-gaming.php:18
