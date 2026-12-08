@@ -71,6 +71,7 @@ if ( class_exists( 'WooCommerce' ) ) {
 			'inc/woocommerce/wc-fallback-strings.php',
 			'inc/woocommerce/product-translations.php',
 			'inc/woocommerce/brand-permalinks.php',
+			'inc/woocommerce/attribute-translations.php',
 			'inc/firewood/product-data.php',
 			'inc/firewood/price-tool.php',
 			'inc/firewood/delivery.php',

@@ -9,6 +9,10 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from translations import DE_FIX, DE_NAME_FIX, T  # noqa: E402
+LANGS = ('fr', 'en', 'es')
+
 SRC, OUT = sys.argv[1], sys.argv[2]
 # Optional 3rd argument "de": German spelling (ß) for a shop in Germany.
 GERMAN = len(sys.argv) > 3 and sys.argv[3] == 'de'
@@ -109,6 +113,12 @@ header = ['Type', 'SKU', 'Name', 'Published', 'Visibility in catalog', 'Short de
           'Categories', 'Brands', 'Images', 'Meta: _ps_mpn']
 for n in range(1, MAXA + 1):
     header += [f'Attribute {n} name', f'Attribute {n} value(s)', f'Attribute {n} visible', f'Attribute {n} global']
+# Product texts in the other languages of the shop (read by the theme).
+for lang in LANGS:
+    header += [f'Meta: _ps_name_{lang}', f'Meta: _ps_short_{lang}', f'Meta: _ps_desc_{lang}']
+missing = [get(r, 'id') for r in data if get(r, 'id') not in T]
+if missing:
+    sys.exit('No translation for: ' + ', '.join(missing))
 
 with open(os.path.join(OUT, 'spiele-de-produits-import.csv' if GERMAN else 'konsolen-produits-import.csv'), 'w', newline='', encoding='utf-8') as f:
     w = csv.writer(f)
@@ -117,13 +127,16 @@ with open(os.path.join(OUT, 'spiele-de-produits-import.csv' if GERMAN else 'kons
         pid = get(r, 'id')
         desc = fix_decimal(clean_description(get(r, 'description'), pid))
         short = desc.split('. ')[0].rstrip('.') + '.' if desc else ''
+        if pid in DE_FIX:
+            short, rest = DE_FIX[pid]
+            desc = (short + ' ' + rest).strip()
         attrs = []
         if get(r, 'color'):
             attrs.append(('Farbe', get(r, 'color')))
         for name, value in details(r):
             if name not in [a[0] for a in attrs]:
                 attrs.append((name.replace('Garantiedauer', 'Garantie'), value))
-        row = ['simple', pid, fix_decimal(get(r, 'title')), 1, 'visible', short, f'<p>{desc}</p>', 'taxable',
+        row = ['simple', pid, DE_NAME_FIX.get(pid, fix_decimal(get(r, 'title'))), 1, 'visible', short, f'<p>{desc}</p>', 'taxable',
                1 if get(r, 'availability') == 'in stock' else 0,
                grams_to_kg(get(r, 'shipping_weight') or get(r, 'product_weight')),
                cm(get(r, 'shipping_length')), cm(get(r, 'shipping_width')), cm(get(r, 'shipping_height')),
@@ -143,7 +156,11 @@ with open(os.path.join(OUT, 'spiele-de-produits-import.csv' if GERMAN else 'kons
                 row += [name, v, 1, 0]
             else:
                 row += ['', '', '', '']
-        w.writerow([spelling(c) if isinstance(c, str) and not c.startswith('http') else c for c in row])
+        row = [spelling(c) if isinstance(c, str) and not c.startswith('http') else c for c in row]
+        for lang in LANGS:
+            name, tshort, rest = T[pid][lang]
+            row += [name, tshort, '<p>' + (tshort + ' ' + rest).strip() + '</p>']
+        w.writerow(row)
 
 if GERMAN:
     sys.exit(0)

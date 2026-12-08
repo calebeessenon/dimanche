@@ -666,6 +666,8 @@ function premium_shop_gaming_attr_map() {
 			}
 		}
 	}
+	// Imported catalogues add their own texts (inc/woocommerce/attribute-translations.php).
+	$map = (array) apply_filters( 'premium_shop_gaming_attr_map', $map );
 	return $map;
 }
 
