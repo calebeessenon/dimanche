@@ -186,7 +186,7 @@ add_shortcode( 'ps_payment_methods', 'premium_shop_payment_methods_shortcode' );
  * @return string
  */
 function premium_shop_cta_shortcode() {
-	$shop    = premium_shop_is_wc() ? wc_get_page_permalink( 'shop' ) : home_url( '/' );
+	$shop    = premium_shop_is_wc() ? premium_shop_shop_url() : home_url( '/' );
 	$contact = get_page_by_path( 'kontakt', OBJECT, 'page' );
 	ob_start();
 	?>

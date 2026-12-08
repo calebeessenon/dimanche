@@ -14,7 +14,7 @@ for ( $premium_shop_i = 1; $premium_shop_i <= 8; $premium_shop_i++ ) {
 	if ( $premium_shop_logo ) {
 		$premium_shop_brands[] = array(
 			'image' => $premium_shop_logo,
-			'url'   => premium_shop_option( 'brand_' . $premium_shop_i . '_url' ),
+			'url'   => premium_shop_option_link( 'brand_' . $premium_shop_i . '_url' ),
 			'name'  => get_post_meta( $premium_shop_logo, '_wp_attachment_image_alt', true ),
 		);
 	}

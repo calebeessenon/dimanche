@@ -141,7 +141,7 @@ function premium_shop_sanitize_field( $value, $field ) {
 			return absint( $value );
 
 		case 'url':
-			return esc_url_raw( $value );
+			return premium_shop_sanitize_link( $value );
 
 		case 'email':
 			return sanitize_email( $value );

@@ -500,13 +500,16 @@ function premium_shop_setup_menus() {
 			'menu-item-status'    => 'publish',
 		);
 	};
-	$link_item = static function ( $title, $url, $classes = '' ) {
+	// "ps_link": the link follows the page's current address when the menu is
+	// displayed (see inc/woocommerce/shop-links.php).
+	$link_item = static function ( $title, $url, $classes = '', $role = '' ) {
 		return array(
 			'menu-item-title'   => $title,
 			'menu-item-url'     => $url,
 			'menu-item-type'    => 'custom',
 			'menu-item-status'  => 'publish',
 			'menu-item-classes' => $classes,
+			'ps_link'           => $role,
 		);
 	};
 
@@ -514,10 +517,10 @@ function premium_shop_setup_menus() {
 		'primary'        => array(
 			'name'  => $t( 'Main menu' ),
 			'items' => array(
-				$link_item( $t( 'Home' ), home_url( '/' ) ),
-				premium_shop_is_wc() ? $link_item( $t( 'Shop' ), $shop_url ) : null,
-				premium_shop_is_wc() ? $link_item( $t( 'Categories' ), $shop_url, 'mega-categories' ) : null,
-				premium_shop_is_wc() ? $link_item( $t( 'Offers' ), add_query_arg( 'on_sale', '1', $shop_url ) ) : null,
+				$link_item( $t( 'Home' ), home_url( '/' ), '', 'home' ),
+				premium_shop_is_wc() ? $link_item( $t( 'Shop' ), $shop_url, '', 'shop' ) : null,
+				premium_shop_is_wc() ? $link_item( $t( 'Categories' ), $shop_url, 'mega-categories', 'shop' ) : null,
+				premium_shop_is_wc() ? $link_item( $t( 'Offers' ), add_query_arg( 'on_sale', '1', $shop_url ), '', 'shop' ) : null,
 				$page_item( 'ueber-uns' ),
 				$page_item( 'kontakt' ),
 			),
@@ -525,16 +528,16 @@ function premium_shop_setup_menus() {
 		'footer_shop'    => array(
 			'name'  => $t( 'Footer — Shop' ),
 			'items' => premium_shop_is_wc() ? array(
-				$link_item( $t( 'All products' ), $shop_url ),
-				$link_item( $t( 'New arrivals' ), add_query_arg( 'orderby', 'date', $shop_url ) ),
-				$link_item( $t( 'Bestsellers' ), add_query_arg( 'orderby', 'popularity', $shop_url ) ),
-				$link_item( $t( 'Offers' ), add_query_arg( 'on_sale', '1', $shop_url ) ),
+				$link_item( $t( 'All products' ), $shop_url, '', 'shop' ),
+				$link_item( $t( 'New arrivals' ), add_query_arg( 'orderby', 'date', $shop_url ), '', 'shop' ),
+				$link_item( $t( 'Bestsellers' ), add_query_arg( 'orderby', 'popularity', $shop_url ), '', 'shop' ),
+				$link_item( $t( 'Offers' ), add_query_arg( 'on_sale', '1', $shop_url ), '', 'shop' ),
 			) : array(),
 		),
 		'footer_service' => array(
 			'name'  => $t( 'Footer — Customer service' ),
 			'items' => array(
-				premium_shop_is_wc() ? $link_item( $t( 'My account' ), wc_get_page_permalink( 'myaccount' ) ) : null,
+				premium_shop_is_wc() ? $link_item( $t( 'My account' ), wc_get_page_permalink( 'myaccount' ), '', 'myaccount' ) : null,
 				$page_item( 'versand-und-zahlung' ),
 				$page_item( 'sendungsverfolgung' ),
 				$page_item( 'kontakt' ),
@@ -576,7 +579,10 @@ function premium_shop_setup_menus() {
 
 		if ( ! $existing ) {
 			foreach ( $items as $item ) {
-				wp_update_nav_menu_item( $menu_id, 0, $item );
+				$item_id = wp_update_nav_menu_item( $menu_id, 0, $item );
+				if ( ! is_wp_error( $item_id ) && ! empty( $item['ps_link'] ) ) {
+					update_post_meta( $item_id, '_ps_link', $item['ps_link'] );
+				}
 			}
 		}
 

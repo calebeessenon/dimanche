@@ -17,7 +17,7 @@ if ( ! $premium_shop_messages ) {
 	return;
 }
 
-$premium_shop_link = premium_shop_option( 'promo_link' );
+$premium_shop_link = premium_shop_option_link( 'promo_link' );
 $premium_shop_key  = substr( md5( implode( '|', $premium_shop_messages ) ), 0, 8 );
 ?>
 <div class="ps-promo" data-ps-promo="<?php echo esc_attr( $premium_shop_key ); ?>" role="region" aria-label="<?php esc_attr_e( 'Announcements', 'premium-shop' ); ?>">

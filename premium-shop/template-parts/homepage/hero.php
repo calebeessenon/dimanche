@@ -31,8 +31,8 @@ if ( 'cover' === $premium_shop_layout && ! $premium_shop_image_id ) {
 	$premium_shop_layout = 'split';
 }
 
-$premium_shop_btn_url  = premium_shop_option( 'hero_button_url' ) ? premium_shop_option( 'hero_button_url' ) : premium_shop_shop_url();
-$premium_shop_btn2_url = premium_shop_option( 'hero_button2_url' ) ? premium_shop_option( 'hero_button2_url' ) : add_query_arg( 'on_sale', '1', premium_shop_shop_url() );
+$premium_shop_btn_url  = premium_shop_option_link( 'hero_button_url' ) ? premium_shop_option_link( 'hero_button_url' ) : premium_shop_shop_url();
+$premium_shop_btn2_url = premium_shop_option_link( 'hero_button2_url' ) ? premium_shop_option_link( 'hero_button2_url' ) : add_query_arg( 'on_sale', '1', premium_shop_shop_url() );
 $premium_shop_btn2     = premium_shop_text( 'hero_button2_text' );
 $premium_shop_overlay  = absint( premium_shop_option( 'hero_overlay' ) ) / 100;
 $premium_shop_days     = absint( premium_shop_option( 'returns_days' ) );

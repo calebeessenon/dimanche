@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Premium Shop 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 03:43+0000\n"
-"PO-Revision-Date: 2026-12-07 03:43+0000\n"
+"POT-Creation-Date: 2026-12-08 06:16+0000\n"
+"PO-Revision-Date: 2026-12-08 06:16+0000\n"
 "Last-Translator: Premium Shop Studio\n"
 "Language-Team: Premium Shop Studio\n"
 "Language: de_DE\n"
@@ -2470,30 +2470,30 @@ msgstr "Expressversand"
 msgid "Ordered before 3 pm, shipped today"
 msgstr "Bis 15 Uhr bestellt, heute verschickt"
 
-#: inc/home-slider.php:173
+#: inc/home-slider.php:175
 msgid "Our range"
 msgstr "Unser Sortiment"
 
 #. translators:%d: number of products.
-#: inc/home-slider.php:176
+#: inc/home-slider.php:178
 msgid "%d product, carefully selected and delivered to your door."
 msgid_plural "%d products, carefully selected and delivered to your door."
 msgstr[0] "%d Produkt, sorgfältig ausgewählt und bis vor Ihre Tür geliefert."
 msgstr[1] "%d Produkte, sorgfältig ausgewählt und bis vor Ihre Tür geliefert."
 
-#: inc/home-slider.php:177
+#: inc/home-slider.php:179
 msgid "Discover"
 msgstr "Entdecken"
 
-#: inc/home-slider.php:195
+#: inc/home-slider.php:197
 msgid "slide"
 msgstr "Folie"
 
-#: inc/home-slider.php:240
+#: inc/home-slider.php:242
 msgid "Previous slide"
 msgstr "Vorherige Folie"
 
-#: inc/home-slider.php:246
+#: inc/home-slider.php:248
 msgid "Next slide"
 msgstr "Nächste Folie"
 
@@ -2683,11 +2683,11 @@ msgstr "Vielen Dank für Ihre Bestellung!"
 msgid "Your order #%1$s has been received. A confirmation is on its way to %2$s."
 msgstr "Ihre Bestellung #%1$s ist eingegangen. Eine Bestätigung ist unterwegs an %2$s."
 
-#: inc/page-hero.php:607
+#: inc/page-hero.php:608
 msgid "Discover our products"
 msgstr "Entdecken Sie unsere Produkte"
 
-#: inc/page-hero.php:636
+#: inc/page-hero.php:637
 msgid "View all products"
 msgstr "Alle Produkte ansehen"
 
@@ -2699,15 +2699,15 @@ msgstr "Die Anmeldedaten sind nicht korrekt."
 msgid "Optional widgets displayed as an additional footer column."
 msgstr "Optionale Widgets als zusätzliche Footer-Spalte."
 
-#: inc/setup.php:43 inc/admin/onboarding.php:526
+#: inc/setup.php:43 inc/admin/onboarding.php:529
 msgid "Footer — Shop"
 msgstr "Footer – Shop"
 
-#: inc/setup.php:44 inc/admin/onboarding.php:535
+#: inc/setup.php:44 inc/admin/onboarding.php:538
 msgid "Footer — Customer service"
 msgstr "Footer – Kundenservice"
 
-#: inc/setup.php:45 inc/admin/onboarding.php:545
+#: inc/setup.php:45 inc/admin/onboarding.php:548
 msgid "Footer — Legal"
 msgstr "Footer – Rechtliches"
 
@@ -2731,11 +2731,11 @@ msgstr "Optionale Widgets unter den integrierten Shop-Filtern."
 msgid "Footer — extra column"
 msgstr "Footer – zusätzliche Spalte"
 
-#: inc/template-tags.php:115 inc/template-tags.php:453 inc/admin/onboarding.php:517
+#: inc/template-tags.php:115 inc/template-tags.php:453 inc/admin/onboarding.php:520
 msgid "Home"
 msgstr "Startseite"
 
-#: inc/template-tags.php:138 inc/template-tags.php:558 inc/admin/onboarding.php:520 inc/admin/onboarding.php:531
+#: inc/template-tags.php:138 inc/template-tags.php:558 inc/admin/onboarding.php:523 inc/admin/onboarding.php:534
 msgid "Offers"
 msgstr "Angebote"
 
@@ -2799,11 +2799,11 @@ msgstr "Vorherige Seite"
 msgid "Next page"
 msgstr "Nächste Seite"
 
-#: inc/template-tags.php:556 inc/admin/onboarding.php:529 inc/customizer/config.php:27 inc/customizer/config.php:570
+#: inc/template-tags.php:556 inc/admin/onboarding.php:532 inc/customizer/config.php:27 inc/customizer/config.php:570
 msgid "New arrivals"
 msgstr "Neuheiten"
 
-#: inc/template-tags.php:557 inc/admin/onboarding.php:530 inc/customizer/config.php:29 inc/customizer/config.php:572
+#: inc/template-tags.php:557 inc/admin/onboarding.php:533 inc/customizer/config.php:29 inc/customizer/config.php:572
 msgid "Bestsellers"
 msgstr "Bestseller"
 
@@ -3941,7 +3941,7 @@ msgstr "Rechtliches"
 msgid "Back to top"
 msgstr "Nach oben"
 
-#: template-parts/footer/site-footer.php:38 inc/template-tags.php:123 inc/admin/onboarding.php:518
+#: template-parts/footer/site-footer.php:38 inc/template-tags.php:123 inc/admin/onboarding.php:521
 msgid "Shop"
 msgstr "Shop"
 
@@ -3986,7 +3986,7 @@ msgstr "Menü"
 msgid "Close menu"
 msgstr "Menü schließen"
 
-#: template-parts/header/mobile-menu.php:28 template-parts/header/site-header.php:21 inc/setup.php:42 inc/admin/onboarding.php:515
+#: template-parts/header/mobile-menu.php:28 template-parts/header/site-header.php:21 inc/setup.php:42 inc/admin/onboarding.php:518
 msgid "Main menu"
 msgstr "Hauptmenü"
 
@@ -4050,7 +4050,7 @@ msgstr "Ermitteln Sie in Sekunden Ihren Brennholzbedarf für die Saison und rech
 msgid "Explore"
 msgstr "Entdecken"
 
-#: template-parts/homepage/categories.php:47 inc/template-tags.php:555 inc/admin/onboarding.php:528
+#: template-parts/homepage/categories.php:47 inc/template-tags.php:555 inc/admin/onboarding.php:531
 msgid "All products"
 msgstr "Alle Produkte"
 

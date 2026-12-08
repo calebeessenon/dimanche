@@ -326,7 +326,7 @@ function premium_shop_page_hero( $override = array() ) {
 					<p class="ps-phero__subtitle"><?php echo esc_html( wp_strip_all_tags( $hero['subtitle'] ) ); ?></p>
 				<?php endif; ?>
 				<?php if ( 'cart' === $hero['variant'] && WC()->cart && WC()->cart->is_empty() ) : ?>
-					<p class="ps-phero__cta"><a class="ps-btn ps-btn--accent" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>"><?php esc_html_e( 'Discover the shop', 'premium-shop' ); ?> <?php premium_shop_icon( 'arrow', array( 'size' => 16 ) ); ?></a></p>
+					<p class="ps-phero__cta"><a class="ps-btn ps-btn--accent" href="<?php echo esc_url( premium_shop_shop_url() ); ?>"><?php esc_html_e( 'Discover the shop', 'premium-shop' ); ?> <?php premium_shop_icon( 'arrow', array( 'size' => 16 ) ); ?></a></p>
 				<?php elseif ( $hero['steps'] ) : ?>
 					<?php premium_shop_checkout_steps(); ?>
 				<?php elseif ( $hero['chips'] && ! empty( $hero['show_chips'] ) ) : ?>
@@ -481,6 +481,7 @@ function premium_shop_flush_category_images() {
 add_action( 'save_post_product', 'premium_shop_flush_category_images' );
 add_action( 'edited_product_cat', 'premium_shop_flush_category_images' );
 add_action( 'created_product_cat', 'premium_shop_flush_category_images' );
+add_action( 'delete_product_cat', 'premium_shop_flush_category_images' );
 add_action( 'woocommerce_product_import_inserted_product_object', 'premium_shop_flush_category_images' );
 
 /**

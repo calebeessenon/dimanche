@@ -139,6 +139,8 @@ function premium_shop_hero_slides_flush() {
 }
 add_action( 'save_post_product', 'premium_shop_hero_slides_flush' );
 add_action( 'edited_product_cat', 'premium_shop_hero_slides_flush' );
+add_action( 'delete_product_cat', 'premium_shop_hero_slides_flush' );
+add_action( 'deleted_post', 'premium_shop_hero_slides_flush' );
 add_action( 'woocommerce_product_import_inserted_product_object', 'premium_shop_hero_slides_flush' );
 
 /**
@@ -158,7 +160,7 @@ function premium_shop_hero_extra_slides() {
 				'title'   => premium_shop_text( 'campaign_title' ),
 				'text'    => premium_shop_text( 'campaign_text' ),
 				'button'  => premium_shop_text( 'campaign_button_text' ),
-				'url'     => premium_shop_option( 'campaign_button_url' ) ? premium_shop_option( 'campaign_button_url' ) : add_query_arg( 'on_sale', '1', premium_shop_shop_url() ),
+				'url'     => premium_shop_option_link( 'campaign_button_url' ) ? premium_shop_option_link( 'campaign_button_url' ) : add_query_arg( 'on_sale', '1', premium_shop_shop_url() ),
 				'photos'  => $item['photos'],
 				'badge'   => '%',
 			);

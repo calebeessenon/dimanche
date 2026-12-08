@@ -8,7 +8,7 @@
 defined( 'ABSPATH' ) || exit;
 
 $premium_shop_image = absint( premium_shop_option( 'campaign_image' ) );
-$premium_shop_url   = premium_shop_option( 'campaign_button_url' ) ? premium_shop_option( 'campaign_button_url' ) : add_query_arg( 'on_sale', '1', premium_shop_shop_url() );
+$premium_shop_url   = premium_shop_option_link( 'campaign_button_url' ) ? premium_shop_option_link( 'campaign_button_url' ) : add_query_arg( 'on_sale', '1', premium_shop_shop_url() );
 
 if ( ! $premium_shop_image && premium_shop_is_wc() ) {
 	$premium_shop_sale = array_slice( wc_get_product_ids_on_sale(), 0, 10 );

@@ -212,11 +212,59 @@ function premium_shop_page_url_by_slugs( array $slugs ) {
  * @return string
  */
 function premium_shop_shop_url() {
+	if ( function_exists( 'premium_shop_system_page_url' ) ) {
+		// Product archive when the shop page is missing, trashed or a draft.
+		return premium_shop_system_page_url( 'shop' );
+	}
 	if ( function_exists( 'wc_get_page_permalink' ) ) {
 		return wc_get_page_permalink( 'shop' );
 	}
 
 	return home_url( '/' );
+}
+
+/**
+ * Customizer link fields: an address typed without "https://" or "/"
+ * ("boutique", "shop/?on_sale=1") is a page of the site. WordPress turned it
+ * into "http://boutique", a link to another (non-existent) site.
+ *
+ * @param string $value Typed link.
+ * @return string
+ */
+function premium_shop_sanitize_link( $value ) {
+	$value = trim( (string) $value );
+	if ( '' !== $value && ! preg_match( '#^([a-z][a-z0-9+.-]*:|/|\#|\?)#i', $value ) && ! preg_match( '#^[^/?\#]+\.[a-z]{2,}([/?\#:]|$)#i', $value ) ) {
+		$value = '/' . $value;
+	}
+	return esc_url_raw( $value );
+}
+
+/**
+ * Link saved in the Customizer, ready to print: site addresses saved by
+ * earlier versions as "http://boutique" (no dot: not a domain) point to the
+ * page of the site again; links to the shop follow its current address.
+ *
+ * @param string $key Setting key without prefix.
+ * @return string '' when the field is empty.
+ */
+function premium_shop_option_link( $key ) {
+	$value = trim( (string) premium_shop_option( $key ) );
+	if ( '' === $value ) {
+		return '';
+	}
+	$host = (string) wp_parse_url( $value, PHP_URL_HOST );
+	if ( '' !== $host && false === strpos( $host, '.' ) && 'localhost' !== strtolower( $host ) && ! preg_match( '#^[0-9:]+$#', $host ) ) {
+		$value = home_url( '/' . $host . (string) substr( $value, strpos( $value, $host ) + strlen( $host ) ) );
+	} elseif ( '' === $host && '/' === substr( $value, 0, 1 ) && '/' !== substr( $value, 1, 1 ) ) {
+		$value = home_url( $value );
+	}
+	if ( function_exists( 'premium_shop_system_link_role' ) ) {
+		$role = premium_shop_system_link_role( $value );
+		if ( '' !== $role && 'home' !== $role ) {
+			$value = premium_shop_system_link_refresh( $value, $role );
+		}
+	}
+	return $value;
 }
 
 /**

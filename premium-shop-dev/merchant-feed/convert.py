@@ -119,8 +119,16 @@ with open(os.path.join(OUT, 'konsolen-produits-import.csv'), 'w', newline='', en
                BRANDS.get(get(r, 'brand'), get(r, 'brand')), get(r, 'image_link'), get(r, 'mpn')]
         for n in range(MAXA):
             if n < len(attrs):
-                v = re.sub(r'(\d),(\d)', r'\1\\,\2', attrs[n][1]).replace(' / ', ', ')
-                row += [attrs[n][0], v, 1, 0]
+                # " / " separates several values only for colours and connections.
+                # Elsewhere it is part of the text ("1920 × 1080 / 120 Hz"): written
+                # "1920 × 1080, 120 Hz" with the comma escaped, as WooCommerce splits
+                # values on unescaped commas and the resolution became two values.
+                name, value = attrs[n]
+                if name in ('Farbe', 'Konnektivität'):
+                    v = ', '.join(p.replace(',', '\\,') for p in value.split(' / '))
+                else:
+                    v = value.replace(' / ', ', ').replace(',', '\\,')
+                row += [name, v, 1, 0]
             else:
                 row += ['', '', '', '']
         w.writerow(row)

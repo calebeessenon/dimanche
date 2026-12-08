@@ -5,7 +5,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.5
 WC tested up to: 11.2
-Stable tag: 2.3.21
+Stable tag: 2.3.22
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,28 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 "[:de]Text[:fr]Texte[:es]Texto[:en]Text" in the field.
 
 == Changelog ==
+
+= 2.3.22 =
+* Links to the shop that keep working. The menus created by the setup
+  assistant saved the shop's address as it was then (/boutique/ on a site
+  installed in French): renaming the page, recreating it or moving the site
+  to another domain or to https broke the "Shop", "All products", "Offers"
+  and "My account" links. Menu links to the shop, cart, checkout, account
+  and home page now follow the current address of these pages; links of
+  existing menus are updated too.
+* A former address of the shop, cart, checkout or account page, or its usual
+  name in another language (/shop/ on a site whose shop is /boutique/), now
+  redirects to the page instead of "page not found".
+* Customizer buttons (hero, holiday campaign, announcement, brands): an
+  address typed without "https://" ("shop") pointed to a non-existent site
+  (http://shop); it is now a page of the site.
+* Brand pages (/Marke/sony/) work in every language: in French, English and
+  Spanish the brand links read /marque/, /brand/ or /marca/ and led to "page
+  not found".
+* "Discover the shop" (404 page, empty cart) and the shop links fall back to
+  the product archive when the shop page is missing, trashed or a draft.
+* Language switcher: correct links on a site installed in a subfolder.
+* Home page slides refreshed when categories or products are deleted.
 
 = 2.3.21 =
 * Spiele-DE edition (spiele-de.shop) follows German consumer law: legal

@@ -378,7 +378,10 @@ function premium_shop_language_switcher_items() {
  */
 function premium_shop_language_url( $code ) {
 	$request = isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '/';
-	$url     = home_url( $request );
+	// REQUEST_URI already holds the folder of a site installed in a
+	// subfolder (/shop/boutique/): home_url() would add it a second time.
+	$home = wp_parse_url( home_url( '/' ) );
+	$url  = $home['scheme'] . '://' . $home['host'] . ( isset( $home['port'] ) ? ':' . $home['port'] : '' ) . '/' . ltrim( $request, '/' );
 
 	// Drop pagination/AJAX artefacts that make no sense in another language.
 	$url = remove_query_arg( array( 'add-to-cart', 'removed_item', 'undo_item', '_wpnonce', 'wc-ajax' ), $url );
