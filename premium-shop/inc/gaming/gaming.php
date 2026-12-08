@@ -80,19 +80,19 @@ function premium_shop_gaming_fallbacks() {
 				premium_shop_gaming_de() ? __( 'Pay with PayPal, card or Klarna', 'premium-shop' ) : __( 'Pay with TWINT, card or invoice', 'premium-shop' ),
 			)
 		),
-		'hero_eyebrow'         => __( 'Consoles · graphics cards · accessories', 'premium-shop' ),
+		'hero_eyebrow'         => __( 'Consoles · games · accessories', 'premium-shop' ),
 		'hero_title'           => __( 'Next-level gaming, delivered fast', 'premium-shop' ),
-		'hero_subtitle'        => __( 'Nintendo Switch, PlayStation 5 and the latest graphics cards — original products, fair prices and express delivery.', 'premium-shop' ),
+		'hero_subtitle'        => __( 'Nintendo Switch, PlayStation 5, Xbox and the latest games — original products, fair prices and express delivery.', 'premium-shop' ),
 		'hero_button_text'     => __( 'Shop now', 'premium-shop' ),
 		'hero_button2_text'    => __( 'Current deals', 'premium-shop' ),
 		'title_categories'     => __( 'Shop by platform', 'premium-shop' ),
-		'company_about'        => premium_shop_gaming_de() ? __( 'Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery to Germany.', 'premium-shop' ) : __( 'Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery in Switzerland.', 'premium-shop' ),
+		'company_about'        => premium_shop_gaming_de() ? __( 'Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery to Germany.', 'premium-shop' ) : __( 'Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery in Switzerland.', 'premium-shop' ),
 		'title_bestsellers'    => __( 'Bestsellers', 'premium-shop' ),
 		'title_new'            => __( 'New arrivals', 'premium-shop' ),
 		'title_sale'           => __( 'Deals', 'premium-shop' ),
 		'campaign_eyebrow'     => __( 'Level up', 'premium-shop' ),
-		'campaign_title'       => __( 'Graphics card week', 'premium-shop' ),
-		'campaign_text'        => __( 'More frames, less money: selected graphics cards at special prices while stocks last.', 'premium-shop' ),
+		'campaign_title'       => __( 'Controller week', 'premium-shop' ),
+		'campaign_text'        => __( 'More play, less money: selected controllers and accessories at special prices while stocks last.', 'premium-shop' ),
 		'campaign_button_text' => __( 'See the deals', 'premium-shop' ),
 		'benefit_1_title'      => __( 'Express shipping', 'premium-shop' ),
 		'benefit_1_text'       => __( 'Ordered before 3 pm, shipped today', 'premium-shop' ),
@@ -121,9 +121,9 @@ function premium_shop_gaming_faq( $items ) {
 		return $items;
 	}
 	return array(
-		array( __( 'Are your products original?', 'premium-shop' ), __( 'Yes. All consoles, graphics cards and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty.', 'premium-shop' ) ),
+		array( __( 'Are your products original?', 'premium-shop' ), __( 'Yes. All consoles, games and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty.', 'premium-shop' ) ),
 		array( __( 'How fast do you deliver?', 'premium-shop' ), __( 'Orders placed before 3 pm on business days leave our warehouse the same day. Delivery usually takes 1–3 business days, with tracking.', 'premium-shop' ) ),
-		array( __( 'Which graphics card suits my PC?', 'premium-shop' ), __( 'Check the length of the card, your power supply (wattage and connectors) and your screen resolution. Send us your configuration — we gladly recommend the right model.', 'premium-shop' ) ),
+		array( __( 'Which accessories fit my console?', 'premium-shop' ), __( 'Each product page lists the compatible consoles (Switch, Switch 2, PS5, Xbox). Not sure? Write to us with your console model — we gladly recommend the right accessory.', 'premium-shop' ) ),
 		array( __( 'Can I return a product?', 'premium-shop' ), ( premium_shop_gaming_de() ? __( 'Yes: you have a 14-day right of withdrawal from receipt and the return shipping is free. Defective products are repaired or replaced under the statutory warranty.', 'premium-shop' ) : __( 'You can return unused products in their original packaging within 14 days. Defective products are repaired or replaced under warranty.', 'premium-shop' ) ) ),
 		array( __( 'Which payment methods do you accept?', 'premium-shop' ), ( premium_shop_gaming_de() ? __( 'PayPal, Klarna, credit and debit cards, Apple Pay, Google Pay and bank transfer — all payments are encrypted.', 'premium-shop' ) : __( 'TWINT, credit and debit cards, PayPal, Apple Pay, Google Pay and bank transfer — all payments are encrypted.', 'premium-shop' ) ) ),
 		array( __( 'Which console should I give a child?', 'premium-shop' ), __( 'For children and families, Nintendo Switch 2 or Switch Lite are ideal: robust, easy to use and with parental controls. Teenagers usually prefer the PlayStation 5 Slim. Not sure? Write to us — we gladly advise you.', 'premium-shop' ) ),
@@ -347,14 +347,14 @@ function premium_shop_gaming_festive_texts() {
 		'promo_text'           => implode(
 			"\n",
 			array(
-				__( 'Holiday deals: up to 20% off consoles and graphics cards', 'premium-shop' ),
+				__( 'Holiday deals: up to 20% off consoles, games and accessories', 'premium-shop' ),
 				__( 'Order by 20 December — delivered before Christmas', 'premium-shop' ),
 				__( 'Free gift message with every order', 'premium-shop' ),
 			)
 		),
 		'hero_eyebrow'         => __( 'Holiday deals are here', 'premium-shop' ),
 		'hero_title'           => __( 'The gifts every gamer is dreaming of', 'premium-shop' ),
-		'hero_subtitle'        => __( 'PlayStation 5 Slim, Nintendo Switch 2, DualSense controllers and JBL speakers at holiday prices — original products, wrapped with care and delivered before Christmas.', 'premium-shop' ),
+		'hero_subtitle'        => __( 'PlayStation 5, Nintendo Switch 2, Xbox and DualSense controllers at holiday prices — original products, wrapped with care and delivered before Christmas.', 'premium-shop' ),
 		'hero_button_text'     => __( 'Find the perfect gift', 'premium-shop' ),
 		'hero_button2_text'    => __( 'Holiday deals', 'premium-shop' ),
 		'title_bestsellers'    => __( 'Top gift ideas', 'premium-shop' ),
@@ -362,8 +362,8 @@ function premium_shop_gaming_festive_texts() {
 		'title_new'            => __( 'New for the holidays', 'premium-shop' ),
 		'campaign_eyebrow'     => __( 'End-of-year sale', 'premium-shop' ),
 		'campaign_title'       => __( 'PS5 Slim at its holiday price', 'premium-shop' ),
-		/* translators: 1: amount saved on the PlayStation 5 Slim, 2: amount saved on JBL speakers. */
-		'campaign_text'        => sprintf( __( 'The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on JBL speakers, while stocks last.', 'premium-shop' ), premium_shop_plain_price( 50 ), premium_shop_plain_price( 30 ) ),
+		/* translators: 1: amount saved on the PlayStation 5 Slim, 2: amount saved on controllers. */
+		'campaign_text'        => sprintf( __( 'The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on controllers, while stocks last.', 'premium-shop' ), premium_shop_plain_price( 50 ), premium_shop_plain_price( 30 ) ),
 		'campaign_button_text' => __( 'Unwrap the deals', 'premium-shop' ),
 		'benefit_1_title'      => __( 'Delivered before Christmas', 'premium-shop' ),
 		'benefit_1_text'       => __( 'Order by 20 December', 'premium-shop' ),
@@ -731,4 +731,25 @@ add_filter( 'woocommerce_attribute', 'premium_shop_gaming_attr_values', 20, 3 );
  */
 function premium_shop_gaming_de() {
 	return 'de' === ( function_exists( 'premium_shop_policy_law' ) ? premium_shop_policy_law() : 'ch' );
+}
+
+/**
+ * Default texts of earlier versions (graphics cards, JBL speakers): kept in
+ * the translation catalogs so that a value saved with one of them is still
+ * shown in the visitor's language.
+ *
+ * @return string[]
+ */
+function premium_shop_gaming_legacy_strings() {
+	return array(
+		__( 'Consoles · graphics cards · accessories', 'premium-shop' ),
+		__( 'Nintendo Switch, PlayStation 5 and the latest graphics cards — original products, fair prices and express delivery.', 'premium-shop' ),
+		__( 'Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery to Germany.', 'premium-shop' ),
+		__( 'Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery in Switzerland.', 'premium-shop' ),
+		__( 'Graphics card week', 'premium-shop' ),
+		__( 'More frames, less money: selected graphics cards at special prices while stocks last.', 'premium-shop' ),
+		__( 'Holiday deals: up to 20% off consoles and graphics cards', 'premium-shop' ),
+		__( 'PlayStation 5 Slim, Nintendo Switch 2, DualSense controllers and JBL speakers at holiday prices — original products, wrapped with care and delivered before Christmas.', 'premium-shop' ),
+		__( 'Gamers serving gamers: we sell consoles, graphics cards and accessories from official channels and ship them fast.', 'premium-shop' ),
+	);
 }

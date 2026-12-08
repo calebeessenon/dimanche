@@ -838,9 +838,11 @@
 
 .ps-preset-gaming .ps-badge--new,
 .ps-preset-gaming .ps-badge {
-	border: 1px solid rgba(0, 212, 255, .5);
-	background: rgba(0, 212, 255, .14);
-	color: #bff4ff;
+	/* Opaque: the badge also sits on light photos and on the cream image
+	   placeholder, where light cyan on translucent cyan was unreadable. */
+	border: 1px solid rgba(0, 212, 255, .7);
+	background: #0d1236;
+	color: #7fe9ff;
 }
 
 .ps-preset-gaming .ps-card__action {

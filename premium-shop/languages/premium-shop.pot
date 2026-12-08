@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Premium Shop 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 20:47+0000\n"
-"PO-Revision-Date: 2026-12-08 20:47+0000\n"
+"POT-Creation-Date: 2026-12-08 21:02+0000\n"
+"PO-Revision-Date: 2026-12-08 21:02+0000\n"
 "Last-Translator: Premium Shop Studio\n"
 "Language-Team: Premium Shop Studio\n"
 "MIME-Version: 1.0\n"
@@ -427,7 +427,7 @@ msgid "Warmth, simply delivered: we supply firewood, wood briquettes and pellets
 msgstr ""
 
 #: inc/content-sections.php:234
-msgid "Gamers serving gamers: we sell consoles, graphics cards and accessories from official channels and ship them fast."
+msgid "Gamers serving gamers: we sell consoles, games and accessories from official channels and ship them fast."
 msgstr ""
 
 #: inc/content-sections.php:234
@@ -2193,7 +2193,7 @@ msgid "Are your products original?"
 msgstr ""
 
 #: inc/gaming/gaming.php:124
-msgid "Yes. All consoles, graphics cards and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty."
+msgid "Yes. All consoles, games and accessories come from official distribution channels, are new and sealed, and include the full manufacturer warranty."
 msgstr ""
 
 #: inc/gaming/gaming.php:125
@@ -2205,11 +2205,11 @@ msgid "Orders placed before 3 pm on business days leave our warehouse the same d
 msgstr ""
 
 #: inc/gaming/gaming.php:126
-msgid "Which graphics card suits my PC?"
+msgid "Which accessories fit my console?"
 msgstr ""
 
 #: inc/gaming/gaming.php:126
-msgid "Check the length of the card, your power supply (wattage and connectors) and your screen resolution. Send us your configuration — we gladly recommend the right model."
+msgid "Each product page lists the compatible consoles (Switch, Switch 2, PS5, Xbox). Not sure? Write to us with your console model — we gladly recommend the right accessory."
 msgstr ""
 
 #: inc/gaming/gaming.php:127
@@ -2285,7 +2285,7 @@ msgid "Happy holidays!"
 msgstr ""
 
 #: inc/gaming/gaming.php:350
-msgid "Holiday deals: up to 20% off consoles and graphics cards"
+msgid "Holiday deals: up to 20% off consoles, games and accessories"
 msgstr ""
 
 #: inc/gaming/gaming.php:351
@@ -2305,7 +2305,7 @@ msgid "The gifts every gamer is dreaming of"
 msgstr ""
 
 #: inc/gaming/gaming.php:357
-msgid "PlayStation 5 Slim, Nintendo Switch 2, DualSense controllers and JBL speakers at holiday prices — original products, wrapped with care and delivered before Christmas."
+msgid "PlayStation 5, Nintendo Switch 2, Xbox and DualSense controllers at holiday prices — original products, wrapped with care and delivered before Christmas."
 msgstr ""
 
 #: inc/gaming/gaming.php:358
@@ -2332,9 +2332,9 @@ msgstr ""
 msgid "PS5 Slim at its holiday price"
 msgstr ""
 
-#. translators:1: amount saved on the PlayStation 5 Slim, 2: amount saved on JBL speakers.
+#. translators:1: amount saved on the PlayStation 5 Slim, 2: amount saved on controllers.
 #: inc/gaming/gaming.php:366
-msgid "The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on JBL speakers, while stocks last."
+msgid "The most wanted gift of the year: save up to %1$s on the PlayStation 5 Slim and up to %2$s on controllers, while stocks last."
 msgstr ""
 
 #: inc/gaming/gaming.php:367
@@ -2397,6 +2397,42 @@ msgstr ""
 msgid "Empty = built-in FAQ, translated automatically."
 msgstr ""
 
+#: inc/gaming/gaming.php:745
+msgid "Consoles · graphics cards · accessories"
+msgstr ""
+
+#: inc/gaming/gaming.php:746
+msgid "Nintendo Switch, PlayStation 5 and the latest graphics cards — original products, fair prices and express delivery."
+msgstr ""
+
+#: inc/gaming/gaming.php:747
+msgid "Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery to Germany."
+msgstr ""
+
+#: inc/gaming/gaming.php:748
+msgid "Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery in Switzerland."
+msgstr ""
+
+#: inc/gaming/gaming.php:749
+msgid "Graphics card week"
+msgstr ""
+
+#: inc/gaming/gaming.php:750
+msgid "More frames, less money: selected graphics cards at special prices while stocks last."
+msgstr ""
+
+#: inc/gaming/gaming.php:751
+msgid "Holiday deals: up to 20% off consoles and graphics cards"
+msgstr ""
+
+#: inc/gaming/gaming.php:752
+msgid "PlayStation 5 Slim, Nintendo Switch 2, DualSense controllers and JBL speakers at holiday prices — original products, wrapped with care and delivered before Christmas."
+msgstr ""
+
+#: inc/gaming/gaming.php:753
+msgid "Gamers serving gamers: we sell consoles, graphics cards and accessories from official channels and ship them fast."
+msgstr ""
+
 #: inc/gaming/gaming.php:78
 msgid "Original products with manufacturer warranty"
 msgstr ""
@@ -2414,7 +2450,7 @@ msgid "Pay with TWINT, card or invoice"
 msgstr ""
 
 #: inc/gaming/gaming.php:83
-msgid "Consoles · graphics cards · accessories"
+msgid "Consoles · games · accessories"
 msgstr ""
 
 #: inc/gaming/gaming.php:84
@@ -2422,7 +2458,7 @@ msgid "Next-level gaming, delivered fast"
 msgstr ""
 
 #: inc/gaming/gaming.php:85
-msgid "Nintendo Switch, PlayStation 5 and the latest graphics cards — original products, fair prices and express delivery."
+msgid "Nintendo Switch, PlayStation 5, Xbox and the latest games — original products, fair prices and express delivery."
 msgstr ""
 
 #: inc/gaming/gaming.php:87
@@ -2434,11 +2470,11 @@ msgid "Shop by platform"
 msgstr ""
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery to Germany."
+msgid "Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery to Germany."
 msgstr ""
 
 #: inc/gaming/gaming.php:89
-msgid "Consoles, controllers, speakers and graphics cards from official channels — fair prices, honest advice and fast delivery in Switzerland."
+msgid "Consoles, controllers, games and accessories from official channels — fair prices, honest advice and fast delivery in Switzerland."
 msgstr ""
 
 #: inc/gaming/gaming.php:92
@@ -2450,11 +2486,11 @@ msgid "Level up"
 msgstr ""
 
 #: inc/gaming/gaming.php:94
-msgid "Graphics card week"
+msgid "Controller week"
 msgstr ""
 
 #: inc/gaming/gaming.php:95
-msgid "More frames, less money: selected graphics cards at special prices while stocks last."
+msgid "More play, less money: selected controllers and accessories at special prices while stocks last."
 msgstr ""
 
 #: inc/gaming/gaming.php:96
@@ -4083,12 +4119,12 @@ msgstr ""
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:15
-msgid "Gift cards, games, mini speakers"
+msgid "Games, memory cards, cases"
 msgstr ""
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:16
-msgid "Controllers, JBL speakers, headsets"
+msgid "Controllers, charging stations, Switch games"
 msgstr ""
 
 #: template-parts/homepage/gaming-gifts.php:17
@@ -4102,7 +4138,7 @@ msgstr ""
 
 #. translators:1: amount, 2: currency.
 #: template-parts/homepage/gaming-gifts.php:19
-msgid "PS5 Pro, graphics cards"
+msgid "PS5 Pro, Xbox Series X, ROG Xbox Ally"
 msgstr ""
 
 #: template-parts/homepage/gaming-gifts.php:25

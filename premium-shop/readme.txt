@@ -96,6 +96,13 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 * Shop address (footer, contact page, legal notice, withdrawal form): the
   country is written in the visitor's language ("Schweiz" → "Suisse",
   "Switzerland", "Suiza").
+* Gaming edition: default texts (announcement bar, hero, campaign, gift
+  ideas, FAQ, about page) speak of consoles, games and accessories instead
+  of graphics cards and JBL speakers, which are not in the catalogue.
+* Gaming edition: the "New" badge is readable on light product photos and
+  on the image placeholder (opaque dark background).
+* The legal price note ("incl. VAT, plus shipping") is a small line under
+  the price instead of the price's size.
 * Gaming categories of the Merchant catalogue (Speicherkarte, Ladeständer,
   Lenkrad-Zubehör…) and their product attributes are translated; the
   translations are added to existing categories by the update.
