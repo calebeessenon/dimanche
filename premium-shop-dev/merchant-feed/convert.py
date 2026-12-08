@@ -10,6 +10,18 @@ import re
 import sys
 
 SRC, OUT = sys.argv[1], sys.argv[2]
+# Optional 3rd argument "de": German spelling (ß) for a shop in Germany.
+GERMAN = len(sys.argv) > 3 and sys.argv[3] == 'de'
+SWISS_TO_GERMAN = [(r'\bWeiss\b', 'Weiß'), (r'Roboter-Weiss', 'Roboter-Weiß'), (r'Leistungseinbussen', 'Leistungseinbußen'),
+                   (r'Fahrspass', 'Fahrspaß'), (r'\bschliesse\b', 'schließe'), (r'\bgrosses\b', 'großes'), (r'\bgross\b', 'groß'),
+                   (r'stosssicher', 'stoßsicher'), (r'\bStoss', 'Stoß'), (r'\bmassgeschneidert', 'maßgeschneidert'), (r'\bausserdem\b', 'außerdem')]
+
+
+def spelling(text):
+    if GERMAN:
+        for a, b in SWISS_TO_GERMAN:
+            text = re.sub(a, b, text)
+    return text
 rows = list(csv.reader(open(SRC, encoding='utf-8-sig')))
 head = rows[0]
 data = [r + [''] * (len(head) - len(r)) for r in rows[1:] if any(c.strip() for c in r)]
@@ -98,7 +110,7 @@ header = ['Type', 'SKU', 'Name', 'Published', 'Visibility in catalog', 'Short de
 for n in range(1, MAXA + 1):
     header += [f'Attribute {n} name', f'Attribute {n} value(s)', f'Attribute {n} visible', f'Attribute {n} global']
 
-with open(os.path.join(OUT, 'konsolen-produits-import.csv'), 'w', newline='', encoding='utf-8') as f:
+with open(os.path.join(OUT, 'spiele-de-produits-import.csv' if GERMAN else 'konsolen-produits-import.csv'), 'w', newline='', encoding='utf-8') as f:
     w = csv.writer(f)
     w.writerow(header)
     for r in data:
@@ -131,7 +143,10 @@ with open(os.path.join(OUT, 'konsolen-produits-import.csv'), 'w', newline='', en
                 row += [name, v, 1, 0]
             else:
                 row += ['', '', '', '']
-        w.writerow(row)
+        w.writerow([spelling(c) if isinstance(c, str) and not c.startswith('http') else c for c in row])
+
+if GERMAN:
+    sys.exit(0)
 
 # Cleaned Merchant feed: brand names, product category, complete sentences, decimal commas.
 with open(os.path.join(OUT, 'google-merchant-feed-corrige.csv'), 'w', newline='', encoding='utf-8') as f:
