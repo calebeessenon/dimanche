@@ -476,6 +476,9 @@ function premium_shop_translate_setting_label( $text ) {
  * @return string
  */
 function premium_shop_translate_wc_text( $text ) {
+	if ( function_exists( 'premium_shop_saved_text_is_keyword' ) && premium_shop_saved_text_is_keyword( $text ) ) {
+		return $text;
+	}
 	$translated = premium_shop_i18n_label( $text );
 	if ( $translated !== $text || '' === trim( $text ) || false !== strpos( $text, '[:' ) ) {
 		return $translated;

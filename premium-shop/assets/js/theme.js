@@ -39,7 +39,11 @@
 	function wcAjaxUrl(endpoint, params) {
 		if (!S.wcAjax) { return ''; }
 		var url = S.wcAjax.replace('%%endpoint%%', endpoint).replace('%25%25endpoint%25%25', endpoint);
-		Object.keys(params || {}).forEach(function (k) {
+		params = params || {};
+		// The page language on every call (fragments, add to cart, free-shipping
+		// bar), the default language included.
+		if (S.lang && !params.lang && !/[?&]lang=/.test(url)) { params.lang = S.lang; }
+		Object.keys(params).forEach(function (k) {
 			url += (url.indexOf('?') > -1 ? '&' : '?') + encodeURIComponent(k) + '=' + encodeURIComponent(params[k]);
 		});
 		return url;

@@ -107,6 +107,12 @@ function premium_shop_maybe_upgrade() {
 		do_action( 'premium_shop_upgrade_2_3_24' );
 	}
 
+	if ( '' !== $done && version_compare( $done, '2.3.25', '<' ) ) {
+		// Cached look-ups that turned payment keywords into words
+		// ("products" → "Produkte") are thrown away.
+		do_action( 'premium_shop_upgrade_2_3_25' );
+	}
+
 	// Self-healing steps, safe to repeat after every update.
 	do_action( 'premium_shop_upgrade_2_3_12' );
 	premium_shop_replace_foreign_email();

@@ -192,6 +192,7 @@ function premium_shop_saved_texts_upgrade() {
 	delete_option( 'premium_shop_language_packs' );
 }
 add_action( 'premium_shop_upgrade_2_3_24', 'premium_shop_saved_texts_upgrade', 5 );
+add_action( 'premium_shop_upgrade_2_3_25', 'premium_shop_saved_texts_upgrade', 5 );
 
 /**
  * After plugin or theme updates (translations of the new version).
@@ -608,6 +609,11 @@ function premium_shop_saved_text_language() {
  * @return string
  */
 function premium_shop_saved_text( $text, $lang = '' ) {
+	// Technical keywords of payment gateways ("products" would otherwise
+	// become "Produkte" and the block checkout hid every payment method).
+	if ( premium_shop_saved_text_is_keyword( $text ) ) {
+		return $text;
+	}
 	if ( ! is_string( $text ) || '' === trim( $text ) || ! preg_match( '/\p{L}/u', $text ) ) {
 		return $text;
 	}
@@ -653,19 +659,85 @@ function premium_shop_saved_text( $text, $lang = '' ) {
 }
 
 /**
- * Apply premium_shop_saved_text() to every string of an array.
+ * Payment-gateway feature keywords and other machine values that must never
+ * be translated.
  *
- * @param mixed $data Data.
- * @param int   $depth Depth guard.
+ * @param mixed $text Value.
+ * @return bool
+ */
+function premium_shop_saved_text_is_keyword( $text ) {
+	return is_string( $text ) && in_array( $text, array( 'products', 'refunds', 'tokenization', 'add_payment_method', 'subscriptions', 'default_credit_card_form' ), true );
+}
+
+/**
+ * Keys whose values are technical (identifiers, feature lists): never
+ * translated, whatever they hold.
+ *
+ * @return string[]
+ */
+function premium_shop_saved_text_technical_keys() {
+	return array( 'supports', 'supported_features', 'supportedFeatures', 'features', 'id', 'name', 'gateway', 'gateway_id', 'gatewayId', 'slug', 'key', 'type', 'code', 'method', 'methodId', 'paymentMethodId', 'currency', 'locale', 'url', 'icon', 'icons', 'src', 'status' );
+}
+
+/**
+ * Keys of payment-method data shown to the customer: the only ones translated
+ * inside a gateway's data.
+ *
+ * @return string[]
+ */
+function premium_shop_saved_text_payment_text_keys() {
+	return array( 'title', 'description', 'label', 'placeOrderButtonLabel', 'place_order_button_label', 'instructions', 'buttonLabel', 'button_text', 'buttonText', 'ariaLabel', 'text', 'message', 'notice', 'help', 'tooltip', 'heading' );
+}
+
+/**
+ * Is this array the data of a payment gateway?
+ *
+ * @param mixed      $data Value.
+ * @param string|int $key  Its key.
+ * @return bool
+ */
+function premium_shop_saved_text_is_payment_data( $data, $key ) {
+	if ( ! is_array( $data ) ) {
+		return false;
+	}
+	if ( 'paymentMethodData' === $key || isset( $data['supports'] ) || isset( $data['supported_features'] ) || isset( $data['placeOrderButtonLabel'] ) ) {
+		return true;
+	}
+	return is_string( $key ) && preg_match( '/^(ppcp|paypal|woocommerce[_-]payments|wcpay|stripe|bacs|cheque|cod)([_-].*)?_data$/i', $key );
+}
+
+/**
+ * Apply premium_shop_saved_text() to the customer-visible strings of an array
+ * (wcSettings, gateway data). Technical keys and identifier-like values are
+ * kept as they are; inside a gateway's data only its visible texts (title,
+ * description, label…) are translated.
+ *
+ * @param mixed      $data    Data.
+ * @param int        $depth   Depth guard.
+ * @param string|int $key     Key of $data in its parent.
+ * @param bool       $payment Inside payment-gateway data.
  * @return mixed
  */
-function premium_shop_saved_text_deep( $data, $depth = 0 ) {
+function premium_shop_saved_text_deep( $data, $depth = 0, $key = '', $payment = false ) {
+	if ( is_string( $key ) && '' !== $key && in_array( $key, premium_shop_saved_text_technical_keys(), true ) ) {
+		return $data;
+	}
 	if ( is_string( $data ) ) {
+		if ( premium_shop_saved_text_is_keyword( $data ) || preg_match( '/^[a-z0-9]+([_\-.:\/][a-z0-9]+)*$/', $data ) ) {
+			// Identifier-like value ("products", "wc-bacs", "ppcp-gateway").
+			return $data;
+		}
+		if ( $payment && ! ( is_string( $key ) && in_array( $key, premium_shop_saved_text_payment_text_keys(), true ) ) ) {
+			return $data;
+		}
 		return premium_shop_saved_text( $data );
 	}
 	if ( is_array( $data ) && $depth < 12 ) {
+		$payment = $payment || premium_shop_saved_text_is_payment_data( $data, $key );
 		foreach ( $data as $k => $v ) {
-			$data[ $k ] = premium_shop_saved_text_deep( $v, $depth + 1 );
+			// List items (numeric keys) inherit the meaning of their parent key.
+			$child_key  = is_int( $k ) ? $key : $k;
+			$data[ $k ] = premium_shop_saved_text_deep( $v, $depth + 1, $child_key, $payment );
 		}
 	}
 	return $data;
@@ -772,7 +844,10 @@ function premium_shop_localize_block_attributes( $block ) {
 		return $block;
 	}
 	foreach ( $block['attrs'] as $name => $value ) {
-		if ( is_string( $value ) && ! in_array( $name, array( 'className', 'align', 'lock', 'metadata', 'checkbox', 'style' ), true ) ) {
+		if ( in_array( $name, array( 'className', 'align', 'lock', 'metadata', 'checkbox', 'style' ), true ) || in_array( $name, premium_shop_saved_text_technical_keys(), true ) ) {
+			continue;
+		}
+		if ( is_string( $value ) ) {
 			$block['attrs'][ $name ] = premium_shop_saved_text( $value );
 		}
 	}
