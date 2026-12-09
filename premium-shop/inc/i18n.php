@@ -402,7 +402,10 @@ function premium_shop_language_url( $code ) {
 add_filter(
 	'woocommerce_ajax_get_endpoint',
 	static function ( $url ) {
-		if ( premium_shop_builtin_applies() && premium_shop_builtin_language() !== premium_shop_default_language() && false === strpos( $url, 'lang=' ) ) {
+		// The default language too: without it the server guessed the language
+		// from a cookie still holding the previous choice ("fr"), and a German
+		// page got a French mini-cart and free-shipping bar.
+		if ( premium_shop_builtin_applies() && count( premium_shop_languages() ) > 1 && false === strpos( $url, 'lang=' ) ) {
 			// Appended as is: add_query_arg() would re-encode WooCommerce's
 			// "%%endpoint%%" placeholder ("%25%25endpoint%25%25") and every AJAX
 			// call (quick view, search, add to cart) would then fail.
@@ -411,6 +414,23 @@ add_filter(
 		return $url;
 	}
 );
+
+/**
+ * Mini-cart kept by the browser (sessionStorage) once per language: the same
+ * name for every language showed the previous language's mini-cart after a
+ * language change.
+ *
+ * @param string $name Storage name.
+ * @return string
+ */
+function premium_shop_cart_storage_name( $name ) {
+	if ( premium_shop_builtin_applies() && count( premium_shop_languages() ) > 1 ) {
+		$name .= '_' . premium_shop_builtin_language();
+	}
+	return $name;
+}
+add_filter( 'woocommerce_cart_fragment_name', 'premium_shop_cart_storage_name' );
+add_filter( 'woocommerce_cart_hash_key', 'premium_shop_cart_storage_name' );
 
 /**
  * Register customizable texts with Polylang string translation.

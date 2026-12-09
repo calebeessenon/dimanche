@@ -176,10 +176,35 @@ Nouveau fichier **`inc/plugin-i18n.php`**, plus des retouches dans `inc/i18n.php
 - **Modèle MailPoet « personnalisé »** (sujet allemand enregistré, modèle anglais), rendu pour un client français : sujet « Confirmez votre inscription à Spiele-DE », corps « Bonjour admin, Vous recevez ce message… Cliquez ici pour confirmer votre inscription… Merci, … Si vous avez reçu cet e-mail par erreur… ». Le sujet en base reste « Bestätige dein Abonnement für [site:title] ».
 - **Factures PDF** : l'extension est active ; ses packs fr_FR et es_ES sont maintenant installés automatiquement. Le contenu des factures a été vérifié dans l'audit 2.3.23 (aucune modification de ce côté).
 
+## 4 bis. Mini-panier dans la mauvaise langue (correction faite sur le site en ligne, intégrée ici)
+
+Un audit fait directement sur spiele-de.shop a trouvé et corrigé à la main, dans `inc/i18n.php` du site, un mélange de langues dans le mini-panier : fiche produit allemande (« In den Warenkorb ») avec un mini-panier français (« Sous-total », « Plus que … pour la livraison gratuite »).
+
+**Causes**, reproduites ici :
+
+- **Langue non transmise en allemand** : le thème n'ajoutait `lang=` aux appels AJAX de WooCommerce (mini-panier, barre de livraison gratuite, ajout au panier) que pour FR, EN et ES. En allemand, la langue par défaut, le serveur la devinait avec un cookie qui valait souvent encore « fr ».
+- **Mini-panier mémorisé sans langue** : le navigateur le gardait sous un seul nom (`wc_fragments_…`, `wc_cart_hash_…`) pour toutes les langues, et réaffichait donc l'ancienne langue après un changement.
+
+**Correction dans le thème** (`inc/i18n.php`) :
+
+- la langue est envoyée dans toutes les langues ;
+- le mini-panier est mémorisé séparément pour chaque langue (filtres `woocommerce_cart_fragment_name` et `woocommerce_cart_hash_key`).
+
+**La modification faite à la main sur le site est donc incluse dans 2.3.24** : la mise à jour du thème ne la perd pas.
+
+| Parcours | Avant (page / mini-panier) | Après (page / mini-panier) |
+|---|---|---|
+| FR → DE | « In den Warenkorb » / « double station de recharge… Sous-total » | « In den Warenkorb » / « Zweifach-Ladedock für PS5 – Weiß, Zwischensumme » |
+| DE → FR | « Ajouter au panier » / « Zweifach-Ladedock… Zwischensumme » | « Ajouter au panier » / « double station de recharge… Sous-total » |
+| ES → DE | « In den Warenkorb » / « base de carga doble… » | tout en allemand |
+| EN → DE | « In den Warenkorb » / « dual charging dock… » | tout en allemand |
+
+Le parcours du checkout en blocs a été refait après cette correction, en FR et DE, sans nouveau signalement.
+
 ## 5. Check-list pour le site en ligne (spiele-de.shop)
 
 1. **Sauvegarde** (base + `wp-content`).
-2. **Thème** : Apparence › Thèmes › Ajouter › Téléverser `premium-shop-spiele-2.3.24.zip` › « Remplacer l'actif par la version téléversée ».
+2. **Thème** : Apparence › Thèmes › Ajouter › Téléverser `premium-shop-spiele-2.3.24.zip` › « Remplacer l'actif par la version téléversée ». Le fichier `inc/i18n.php` modifié à la main sur le site est remplacé par celui de 2.3.24, qui contient la même correction (voir § 4 bis) : rien à recopier.
 3. **Tableau de bord › Mises à jour** :
    - ouvrir la page une fois (le thème y installe les packs manquants de toutes les extensions en de, fr et es) ;
    - puis cliquer sur **« Mettre à jour les traductions »** si le bouton apparaît ;

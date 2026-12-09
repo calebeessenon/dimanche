@@ -98,6 +98,11 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
   loaded again in that language; translation files a plugin loads by path,
   for PHP and for scripts (block checkout, payment buttons), follow the
   visitor's language.
+* Mini-cart and free-shipping bar in the page language after a language
+  change: the language is now sent to WooCommerce's AJAX calls for German
+  (the default language) too, and the browser keeps one mini-cart per
+  language. A German page showed a French mini-cart ("Sous-total") after
+  the visitor had been on the French site, and the other way round.
 * MailPoet subscription confirmation e-mail in the customer's language,
   including the French version missing on WordPress.org and the
   "customised" template that MailPoet writes in English.
