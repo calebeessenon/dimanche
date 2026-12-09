@@ -5,7 +5,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.5
 WC tested up to: 11.2
-Stable tag: 2.3.23
+Stable tag: 2.3.24
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,28 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 "[:de]Text[:fr]Texte[:es]Texto[:en]Text" in the field.
 
 == Changelog ==
+
+= 2.3.24 =
+* Plugins in the visitor's language: the MailPoet checkout opt-in ("Ich
+  würde gerne exklusive E-Mails…", saved in German when MailPoet was
+  activated) and every default text a plugin saved in another language
+  (payment method titles and descriptions, PayPal "Pay later", WooCommerce
+  texts) are shown in French, English or Spanish on the block cart and
+  checkout, the classic checkout, the payment data of the block checkout and
+  the e-mails. Your own texts keep the "[:de]…[:fr]…[:en]…[:es]…" syntax,
+  which now also works in these plugin settings.
+* Language packs for all plugins: the "Languages" step of the setup
+  assistant installs the WordPress.org translations of every active plugin
+  and theme in German, French and Spanish. It also runs by itself after a
+  plugin is activated or updated, after a theme update, and when the list of
+  active plugins changes, so a plugin added later is covered.
+* Plugin texts loaded before the visitor's language was set (MailPoet…) are
+  loaded again in that language; translation files a plugin loads by path,
+  for PHP and for scripts (block checkout, payment buttons), follow the
+  visitor's language.
+* MailPoet subscription confirmation e-mail in the customer's language,
+  including the French version missing on WordPress.org and the
+  "customised" template that MailPoet writes in English.
 
 = 2.3.23 =
 * One language everywhere: a visitor who chose French, English or Spanish

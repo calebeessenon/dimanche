@@ -322,9 +322,42 @@ function premium_shop_reload_plugin_textdomains() {
 	foreach ( array_keys( (array) $l10n ) as $domain ) {
 		if ( 'default' !== $domain ) {
 			unload_textdomain( $domain, true );
+			// Loaded again right away (plugins checking is_textdomain_loaded()).
+			get_translations_for_domain( $domain );
 		}
 	}
 }
+
+/**
+ * Plugin texts with no translation in the visitor's language (MailPoet's
+ * confirmation e-mail is not translated in French on WordPress.org): the
+ * theme dictionary gives one.
+ *
+ * @param string $translation Translation.
+ * @param string $text        Source text.
+ * @param string $domain      Text domain.
+ * @return string
+ */
+function premium_shop_gettext_dictionary_fallback( $translation, $text, $domain ) {
+	static $by_source = null;
+	if ( $translation !== $text || 'default' === $domain || 'premium-shop' === $domain ) {
+		return $translation;
+	}
+	if ( null === $by_source ) {
+		$by_source = array();
+		foreach ( premium_shop_saved_text_dictionary() as $entry ) {
+			if ( ! empty( $entry['en'] ) ) {
+				$by_source[ $entry['en'] ] = $entry;
+			}
+		}
+	}
+	if ( ! isset( $by_source[ $text ] ) ) {
+		return $translation;
+	}
+	$lang = substr( determine_locale(), 0, 2 );
+	return 'en' !== $lang && ! empty( $by_source[ $text ][ $lang ] ) ? $by_source[ $text ][ $lang ] : $translation;
+}
+add_filter( 'gettext', 'premium_shop_gettext_dictionary_fallback', 20, 3 );
 
 /* -------------------------------------------------------------------------
  * 3. Texts saved by plugins in another language
@@ -353,6 +386,12 @@ function premium_shop_saved_text_dictionary() {
 			'de' => 'Bestätige dein Abonnement für [site:title]',
 			'fr' => 'Confirmez votre inscription à [site:title]',
 			'es' => 'Confirma tu suscripción a [site:title]',
+		),
+		array(
+			'en' => "Hello [subscriber:firstname | default:there],\n\nYou've received this message because you subscribed to [site:title]. Please confirm your subscription to receive emails from us:\n\n[activation_link]Click here to confirm your subscription.[/activation_link] \n\nIf you received this email by mistake, simply delete it. You won't receive any more emails from us unless you confirm your subscription using the link above.\n\nThank you,\n\n<a target=\"_blank\" href=\"[site:homepage_url]\">[site:title]</a>",
+			'de' => "Hallo [subscriber:firstname | default:zusammen],\n\nDu hast diese Nachricht erhalten, weil du dich bei [site:title] angemeldet hast. Bitte bestätige dein Abonnement, um E-Mails von uns zu erhalten:\n\n[activation_link]Klicke hier, um dein Abonnement zu bestätigen.[/activation_link] \n\nWenn du diese E-Mail versehentlich erhalten hast, lösche sie einfach. Du wirst keine weiteren E-Mails von uns erhalten, wenn du dein Abonnement nicht über den obigen Link bestätigst.\n\nVielen Dank!\n\n<a target=\"_blank\" href=\"[site:homepage_url]\">[site:title]</a>",
+			'fr' => "Bonjour [subscriber:firstname | default:cher client],\n\nVous recevez ce message car vous vous êtes inscrit à [site:title]. Veuillez confirmer votre inscription pour recevoir nos e-mails :\n\n[activation_link]Cliquez ici pour confirmer votre inscription.[/activation_link] \n\nSi vous avez reçu cet e-mail par erreur, supprimez-le simplement. Vous ne recevrez plus d'e-mails de notre part si vous ne confirmez pas votre inscription avec le lien ci-dessus.\n\nMerci,\n\n<a target=\"_blank\" href=\"[site:homepage_url]\">[site:title]</a>",
+			'es' => "Hola [subscriber:firstname | default:cliente],\n\nHas recibido este mensaje porque te has suscrito a [site:title]. Confirma tu suscripción para recibir nuestros correos electrónicos:\n\n[activation_link]Haz clic aquí para confirmar tu suscripción.[/activation_link] \n\nSi has recibido este correo por error, simplemente elimínalo. No recibirás más correos nuestros a menos que confirmes tu suscripción con el enlace anterior.\n\nGracias,\n\n<a target=\"_blank\" href=\"[site:homepage_url]\">[site:title]</a>",
 		),
 		array(
 			'en' => 'Confirm your subscription',
