@@ -603,29 +603,10 @@ function premium_shop_setup_menus() {
  * @param bool $set_german Switch the site language to German.
  */
 function premium_shop_setup_languages( $set_german ) {
-	require_once ABSPATH . 'wp-admin/includes/translation-install.php';
-	require_once ABSPATH . 'wp-admin/includes/file.php';
-	require_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';
-
-	if ( ! wp_can_install_language_pack() ) {
-		return;
-	}
-
-	foreach ( premium_shop_languages() as $lang ) {
-		if ( 'en_US' !== $lang['locale'] ) {
-			wp_download_language_pack( $lang['locale'] );
-		}
-	}
-
-	// Fetch plugin/theme translations (WooCommerce…) for the installed locales.
-	wp_clean_update_cache();
-	wp_update_plugins();
-	wp_update_themes();
-
-	$updates = wp_get_translation_updates();
-	if ( $updates ) {
-		$upgrader = new Language_Pack_Upgrader( new Automatic_Upgrader_Skin() );
-		$upgrader->bulk_upgrade( $updates );
+	// WordPress, every active plugin and theme, in every shop language
+	// (inc/plugin-i18n.php; also runs by itself when plugins change).
+	if ( function_exists( 'premium_shop_install_language_packs' ) ) {
+		premium_shop_install_language_packs();
 	}
 
 	if ( $set_german && in_array( 'de_DE', get_available_languages(), true ) ) {

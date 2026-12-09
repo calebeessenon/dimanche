@@ -482,6 +482,14 @@ function premium_shop_translate_wc_text( $text ) {
 	}
 	$lang = premium_shop_i18n_target();
 	$lang = '' !== $lang ? $lang : premium_shop_default_language();
+	// Default texts of any plugin (PayPal, WooPayments, MailPoet…) saved in
+	// another language, and the theme's dictionary (inc/plugin-i18n.php).
+	if ( function_exists( 'premium_shop_saved_text' ) ) {
+		$saved = premium_shop_saved_text( $text, $lang );
+		if ( $saved !== $text ) {
+			return $saved;
+		}
+	}
 	$key  = 'ps_wct_' . md5( $lang . '|' . $text );
 	$hit  = get_transient( $key );
 	if ( false === $hit ) {
@@ -809,29 +817,5 @@ function premium_shop_wc_gettext_fallback( $translation, $text ) {
 }
 add_filter( 'gettext_woocommerce', 'premium_shop_wc_gettext_fallback', 10, 2 );
 
-/**
- * Download the missing WordPress and WooCommerce language packs (in the
- * background, after a theme update).
- */
-function premium_shop_install_language_packs() {
-	if ( ! function_exists( 'premium_shop_setup_languages' ) ) {
-		$file = PREMIUM_SHOP_DIR . '/inc/admin/onboarding.php';
-		if ( is_readable( $file ) ) {
-			require_once $file;
-		}
-	}
-	if ( function_exists( 'premium_shop_setup_languages' ) ) {
-		premium_shop_setup_languages( false );
-	}
-}
-add_action( 'premium_shop_install_language_packs', 'premium_shop_install_language_packs' );
-
-/**
- * Theme update: schedule the language pack download.
- */
-function premium_shop_schedule_language_packs() {
-	if ( ! wp_next_scheduled( 'premium_shop_install_language_packs' ) ) {
-		wp_schedule_single_event( time() + 30, 'premium_shop_install_language_packs' );
-	}
-}
+// Language packs: inc/plugin-i18n.php (all plugins, all shop languages).
 add_action( 'premium_shop_upgrade_2_3_6', 'premium_shop_schedule_language_packs' );

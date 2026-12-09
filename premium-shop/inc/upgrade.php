@@ -101,6 +101,12 @@ function premium_shop_maybe_upgrade() {
 		do_action( 'premium_shop_upgrade_2_3_23' );
 	}
 
+	if ( '' !== $done && version_compare( $done, '2.3.24', '<' ) ) {
+		// Language packs of all plugins in all shop languages (in the
+		// background) and saved-text lookups cached by older versions.
+		do_action( 'premium_shop_upgrade_2_3_24' );
+	}
+
 	// Self-healing steps, safe to repeat after every update.
 	do_action( 'premium_shop_upgrade_2_3_12' );
 	premium_shop_replace_foreign_email();

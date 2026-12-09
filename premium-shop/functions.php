@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PREMIUM_SHOP_VERSION', '2.3.23' );
+define( 'PREMIUM_SHOP_VERSION', '2.3.24' );
 define( 'PREMIUM_SHOP_DIR', get_template_directory() );
 define( 'PREMIUM_SHOP_URI', get_template_directory_uri() );
 if ( ! defined( 'PREMIUM_SHOP_DEFAULT_PRESET' ) ) {
@@ -23,6 +23,7 @@ if ( ! defined( 'PREMIUM_SHOP_BRAND' ) ) {
 
 $premium_shop_includes = array(
 	'inc/helpers.php',
+	'inc/plugin-i18n.php',
 	'inc/i18n.php',
 	'inc/icons.php',
 	'inc/setup.php',

@@ -278,6 +278,12 @@ function premium_shop_builtin_bootstrap() {
 	if ( class_exists( 'WP_Locale' ) ) {
 		$GLOBALS['wp_locale'] = new WP_Locale(); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
 	}
+
+	// Plugins that translated before this point (MailPoet…): their texts are
+	// loaded again, in the visitor's language, on first use.
+	if ( function_exists( 'premium_shop_reload_plugin_textdomains' ) ) {
+		premium_shop_reload_plugin_textdomains();
+	}
 }
 premium_shop_builtin_bootstrap();
 
