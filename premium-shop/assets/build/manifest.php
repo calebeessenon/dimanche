@@ -11,7 +11,7 @@ return array(
 	'css/main.css' => 'main.852c25eb52.min.css',
 	'css/woocommerce.css' => 'woocommerce.9c711dd747.min.css',
 	'css/gaming.css' => 'gaming.ad106c1b86.min.css',
-	'js/theme.js' => 'theme.9c98cd05de.min.js',
+	'js/theme.js' => 'theme.4cc7448ef7.min.js',
 	'js/shop.js' => 'shop.416097b9c7.min.js',
 	'js/product.js' => 'product.3d8dab133a.min.js',
 	'js/firewood.js' => 'firewood.f28e4a0bb9.min.js',

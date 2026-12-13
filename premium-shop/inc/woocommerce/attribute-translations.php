@@ -27,6 +27,8 @@ function premium_shop_feed_attr_texts() {
 		array( 'Auflösung', 'Résolution', 'Resolution', 'Resolución' ),
 		array( 'Konnektivität', 'Connectivité', 'Connectivity', 'Conectividad' ),
 		array( 'Garantie', 'Garantie', 'Warranty', 'Garantía' ),
+		array( 'Grafikprozessor', 'Processeur graphique', 'Graphics processor', 'Procesador gráfico' ),
+		array( 'Grafikspeicher', 'Mémoire graphique', 'Graphics memory', 'Memoria gráfica' ),
 		// Colours.
 		array( 'Blau', 'Bleu', 'Blue', 'Azul' ),
 		array( 'Gold (transparent)', 'Or (transparent)', 'Gold (transparent)', 'Dorado (transparente)' ),
@@ -70,6 +72,12 @@ function premium_shop_feed_attr_texts() {
 		array( '6,2" LCD (1280 × 720)', 'LCD 6,2" (1280 × 720)', '6.2" LCD (1280 × 720)', 'LCD de 6,2" (1280 × 720)' ),
 		array( '7,4" FHD OLED (1920 × 1080, 120 Hz)', 'FHD OLED 7,4" (1920 × 1080, 120 Hz)', '7.4" FHD OLED (1920 × 1080, 120 Hz)', 'FHD OLED de 7,4" (1920 × 1080, 120 Hz)' ),
 	);
+	// Graphics memory: "8 GB GDDR7" → "8 Go GDDR7" in French.
+	foreach ( array( 4, 6, 8, 10, 12, 16, 20, 24, 32 ) as $size ) {
+		foreach ( array( 'GDDR6', 'GDDR6X', 'GDDR7' ) as $type ) {
+			$rows[] = array( $size . ' GB ' . $type, $size . ' Go ' . $type, $size . ' GB ' . $type, $size . ' GB ' . $type );
+		}
+	}
 	// Warranty: "24 Monate Garantie" for any number of months.
 	foreach ( array( 6, 12, 18, 24, 36 ) as $months ) {
 		$rows[] = array( $months . ' Monate Garantie', 'Garantie ' . $months . ' mois', $months . '-month warranty', 'Garantía de ' . $months . ' meses' );
@@ -108,6 +116,8 @@ add_filter( 'premium_shop_gaming_attr_map', 'premium_shop_feed_attr_map' );
 function premium_shop_feed_known_terms( $terms ) {
 	$rows = array(
 		array( 'Spiele', 'Jeux', 'Games', 'Juegos' ),
+		array( 'Grafikkarten', 'Cartes graphiques', 'Graphics cards', 'Tarjetas gráficas' ),
+		array( 'Grafikkarte', 'Cartes graphiques', 'Graphics cards', 'Tarjetas gráficas' ),
 		array( 'Konsolen', 'Consoles', 'Consoles', 'Consolas' ),
 		array( 'Controller', 'Manettes', 'Controllers', 'Mandos' ),
 		array( 'Speicherkarte', 'Cartes mémoire', 'Memory cards', 'Tarjetas de memoria' ),
