@@ -113,9 +113,9 @@ function premium_shop_maybe_upgrade() {
 		do_action( 'premium_shop_upgrade_2_3_25' );
 	}
 
-	if ( '' !== $done && version_compare( $done, '2.3.26', '<' ) ) {
+	if ( '' !== $done && version_compare( $done, '2.3.27', '<' ) ) {
 		// Returns & refund page created when it is missing.
-		do_action( 'premium_shop_upgrade_2_3_26' );
+		do_action( 'premium_shop_upgrade_2_3_27' );
 	}
 
 	// Self-healing steps, safe to repeat after every update.

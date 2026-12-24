@@ -5,7 +5,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 8.5
 WC tested up to: 11.2
-Stable tag: 2.3.26
+Stable tag: 2.3.27
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,7 +80,7 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 
 == Changelog ==
 
-= 2.3.26 =
+= 2.3.27 =
 * Returns & refund page ("Rückgabe & Erstattung") created by the update when
   it is missing (before, only activating the theme created it), and
   published if it was left as a draft. Linked on product pages, in the cart,
@@ -88,6 +88,9 @@ With WPML/Polylang: String Translation ("Premium Shop" group). Without plugin, w
 * Returns text (German shop): new "Exchange" section (same item, another
   model or colour, price difference), what the warranty does not cover
   (fall, liquid, opening the device, normal wear), parcels handed to DHL.
+
+= 2.3.26 =
+* Graphics-card catalogue: the "Grafikkarten" category and the "Grafikprozessor" and "Grafikspeicher" attributes are shown in the visitor's language.
 
 = 2.3.25 =
 * Block checkout: "Es sind keine Zahlungsarten verfügbar" fixed. The

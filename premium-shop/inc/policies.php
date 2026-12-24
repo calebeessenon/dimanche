@@ -432,7 +432,7 @@ add_action( 'premium_shop_upgrade_2_3_7', 'premium_shop_policies_install' );
 add_action( 'after_switch_theme', 'premium_shop_policies_install', 20 );
 
 /**
- * 2.3.26 update: the returns & refund page is created when it is missing.
+ * 2.3.27 update: the returns & refund page is created when it is missing.
  * Until now it was only created when the theme was activated or updated
  * from a version before 2.3.7, so a shop that replaced the theme by upload
  * could have no returns page. A returns page left as a draft is published.
@@ -454,7 +454,7 @@ function premium_shop_returns_page_ensure() {
 	// The returns page links to the withdrawal page (German shop).
 	premium_shop_law_setup();
 }
-add_action( 'premium_shop_upgrade_2_3_26', 'premium_shop_returns_page_ensure' );
+add_action( 'premium_shop_upgrade_2_3_27', 'premium_shop_returns_page_ensure' );
 
 /**
  * The two links (delivery, returns) as HTML.
