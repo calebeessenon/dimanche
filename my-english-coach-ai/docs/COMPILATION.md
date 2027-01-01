@@ -61,6 +61,8 @@ git tag -a v1.1.0 -m "Version 1.1.0"
 git push origin HEAD v1.1.0
 ```
 
+Sans ligne de commande, tu peux créer le tag sur le site : **Releases > Draft a new release**, choisis le tag `v1.1.0` et la branche, puis **Publish release**. L'APK s'y ajoute toute seule après quelques minutes.
+
 GitHub Actions lance les tests, signe l'APK et la publie dans **Releases**. Les secrets de signature ci-dessus sont nécessaires. L'APK la plus récente est toujours à cette adresse :
 
 https://github.com/calebeessenon/dimanche/releases/latest/download/MyEnglishCoachAI.apk
