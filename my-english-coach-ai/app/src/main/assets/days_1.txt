@@ -1,0 +1,611 @@
+# 1|Dire bonjour|Saluer quelqu'un et donner ton nom.
+S: Salue le professeur, donne ton prénom, dis d'où tu viens et demande-lui comment il va.
+W: Présente-toi en trois phrases : ton nom, ton pays, ton travail.
+L: First day
+A: Good morning! I'm Emma. What's your name?
+B: Hello, Emma. My name's Daniel. Nice to meet you.
+A: Nice to meet you too. Are you new here?
+B: Yes, I am. Today is my first day.
+Q: What is the man's name?|Daniel|David|Dennis
+Q: Is it his first day?|Yes, it is|No, it's his second day|He doesn't say
+V: hello|həˈləʊ|bonjour|Hello, how are you?
+V: name|neɪm|nom|My name is Daniel.
+V: morning|ˈmɔːnɪŋ|matin|Good morning, everyone.
+V: evening|ˈiːvnɪŋ|soir|Good evening, madam.
+V: please|pliːz|s'il vous plaît|A coffee, please.
+V: thank you|ˈθæŋk juː|merci|Thank you for your help.
+V: sorry|ˈsɒri|désolé|Sorry, I'm late.
+V: goodbye|ɡʊdˈbaɪ|au revoir|Goodbye, see you tomorrow.
+V: friend|frend|ami|This is my friend Sarah.
+V: to meet|tə ˈmiːt|rencontrer|Nice to meet you.
+# 2|Se présenter|Parler de ton pays, de ta ville et de ton métier.
+S: Présente-toi en détail : ta ville, ton métier, ta famille. Pose aussi deux questions au professeur.
+W: Écris un court profil de toi pour un site professionnel (quatre phrases).
+L: Where are you from?
+A: Where are you from, Kofi?
+B: I'm from Ghana, but I live in Leeds now.
+A: And what do you do?
+B: I'm an engineer. My wife is a teacher.
+Q: Where does Kofi live now?|In Leeds|In Ghana|In London
+Q: What is his wife's job?|She is a teacher|She is an engineer|She is a doctor
+V: country|ˈkʌntri|pays|France is a beautiful country.
+V: city|ˈsɪti|ville|I live in a big city.
+V: job|dʒɒb|emploi|I like my job.
+V: engineer|ˌendʒɪˈnɪə|ingénieur|She is an engineer.
+V: teacher|ˈtiːtʃə|professeur|My teacher is British.
+V: wife|waɪf|épouse|His wife is from Ghana.
+V: husband|ˈhʌsbənd|mari|Her husband works in a bank.
+V: language|ˈlæŋɡwɪdʒ|langue|French is my first language.
+V: to live|tə ˈlɪv|habiter|I live near the station.
+V: to speak|tə ˈspiːk|parler|Do you speak English?
+# 3|L'alphabet et épeler|Épeler ton nom et une adresse électronique.
+S: Épelle ton nom et ton adresse électronique. Le professeur te donne aussi des noms à noter.
+W: Écris cinq phrases avec un objet de ton bureau dans chacune (a, an ou the).
+L: Can you spell that?
+A: Can I have your surname, please?
+B: It's Wright.
+A: Can you spell that, please?
+B: Yes. W, R, I, G, H, T.
+A: Thank you. And your email address?
+B: It's tom at wright dot co dot uk.
+Q: How do you spell his surname?|W-R-I-G-H-T|R-I-G-H-T|W-R-I-T-E
+Q: What does she ask for next?|His email address|His phone number|His job
+V: letter|ˈletə|lettre|The first letter is B.
+V: surname|ˈsɜːneɪm|nom de famille|What's your surname?
+V: address|əˈdres|adresse|This is my address.
+V: to spell|tə ˈspel|épeler|Can you spell your name?
+V: word|wɜːd|mot|This word is easy.
+V: question|ˈkwestʃən|question|I have a question.
+V: answer|ˈɑːnsə|réponse|That's the right answer.
+V: book|bʊk|livre|The book is on the desk.
+V: pen|pen|stylo|Can I borrow your pen?
+V: desk|desk|bureau (meuble)|My desk is near the window.
+# 4|Les nombres et l'heure|Comprendre et donner une heure, un prix, un numéro.
+S: Parle des heures de ta journée : à quelle heure tu te lèves, tu pars, tu rentres. Demande l'heure au professeur.
+W: Décris ta journée type avec au moins quatre heures précises.
+L: What time is the train?
+A: Excuse me, what time is the next train to York?
+B: It's at half past nine, from platform four.
+A: How much is a ticket?
+B: It's eighteen pounds fifty.
+Q: What time is the train?|Half past nine|Half past five|Nine o'clock
+Q: How much is the ticket?|£18.50|£80.50|£15.80
+V: time|taɪm|heure, temps|What time is it?
+V: hour|aʊə|heure (durée)|The trip takes one hour.
+V: minute|ˈmɪnɪt|minute|Wait a minute, please.
+V: half|hɑːf|moitié, demi|It's half past six.
+V: quarter|ˈkwɔːtə|quart|It's a quarter to ten.
+V: number|ˈnʌmbə|numéro, nombre|What's your phone number?
+V: ticket|ˈtɪkɪt|billet|I need a return ticket.
+V: train|treɪn|train|The train is late.
+V: price|praɪs|prix|The price is too high.
+V: week|wiːk|semaine|I work five days a week.
+# 5|La famille|Décrire ta famille avec des phrases simples.
+S: Parle de ta famille : qui sont les gens, que font-ils, où habitent-ils ?
+W: Écris cinq phrases sur un membre de ta famille.
+L: A family photo
+A: Who is this in the photo?
+B: That's my sister, Lucy. She lives in Cardiff.
+A: And the little boy?
+B: He's her son, Ben. He's three. He loves trains.
+Q: Who is Lucy?|His sister|His mother|His daughter
+Q: How old is Ben?|Three|Five|Thirteen
+V: mother|ˈmʌðə|mère|My mother lives in Lille.
+V: father|ˈfɑːðə|père|His father is retired.
+V: brother|ˈbrʌðə|frère|I have two brothers.
+V: sister|ˈsɪstə|sœur|My sister is older than me.
+V: son|sʌn|fils|Their son is five.
+V: daughter|ˈdɔːtə|fille (de qqn)|Her daughter plays the piano.
+V: child|tʃaɪld|enfant|The child is asleep.
+V: parents|ˈpeərənts|parents|My parents visit us on Sundays.
+V: young|jʌŋ|jeune|He is very young.
+V: to love|tə ˈlʌv|aimer, adorer|She loves her family.
+# 6|La routine quotidienne|Raconter tes habitudes au présent simple.
+S: Décris une journée de travail normale, du réveil au coucher. Dis ce que tu fais toujours, souvent, jamais.
+W: Écris un paragraphe sur ta routine du matin (cinq phrases).
+L: My morning
+A: What time do you get up, James?
+B: I usually get up at six. I have a shower and make some tea.
+A: Do you have breakfast at home?
+B: No, I never eat before work. I eat at the office.
+Q: What does James drink in the morning?|Tea|Coffee|Juice
+Q: Where does he eat breakfast?|At the office|At home|In a café
+V: to get up|tə ɡet ˈʌp|se lever|I get up at six.
+V: breakfast|ˈbrekfəst|petit-déjeuner|Breakfast is at seven.
+V: lunch|lʌntʃ|déjeuner|We have lunch at one.
+V: dinner|ˈdɪnə|dîner|Dinner is ready.
+V: to work|tə ˈwɜːk|travailler|I work in the city centre.
+V: always|ˈɔːlweɪz|toujours|She is always on time.
+V: often|ˈɒfən|souvent|We often go out.
+V: never|ˈnevə|jamais|He never drinks coffee.
+V: shower|ʃaʊə|douche|I have a shower every morning.
+V: to sleep|tə ˈsliːp|dormir|I sleep seven hours a night.
+# 7|Poser des questions simples|Poser des questions avec do et does.
+S: Interviewe le professeur : pose-lui au moins six questions sur ses habitudes et ses goûts.
+W: Écris six questions que tu aimerais poser à un nouveau collègue.
+L: Do you like it here?
+A: Do you like your new flat?
+B: Yes, I do. It's small, but it's quiet.
+A: Does it have a garden?
+B: No, it doesn't. But there's a park across the road.
+Q: How is the flat?|Small but quiet|Big and noisy|Small and noisy
+Q: What is across the road?|A park|A garden|A school
+V: flat|flæt|appartement|Our flat is on the third floor.
+V: garden|ˈɡɑːdən|jardin|The garden is full of flowers.
+V: park|pɑːk|parc|Let's walk in the park.
+V: road|rəʊd|route, rue|The road is closed.
+V: quiet|kwaɪət|calme|It's a quiet street.
+V: noisy|ˈnɔɪzi|bruyant|The office is very noisy.
+V: to like|tə ˈlaɪk|aimer bien|I like this song.
+V: to want|tə ˈwɒnt|vouloir|Do you want some tea?
+V: to know|tə ˈnəʊ|savoir, connaître|I don't know the answer.
+V: to ask|tʊ ˈɑːsk|demander|Can I ask you something?
+# 8|La maison|Décrire ton logement.
+S: Décris ton logement pièce par pièce, puis dis ce que tu aimerais changer.
+W: Décris la pièce où tu te trouves en cinq phrases.
+L: The new house
+A: How many bedrooms have you got?
+B: We've got three bedrooms and one bathroom.
+A: And what's the kitchen like?
+B: It's bright and modern, but the fridge is broken.
+Q: How many bedrooms are there?|Three|Two|One
+Q: What is the problem?|The fridge is broken|The kitchen is dark|The bathroom is small
+V: house|haʊs|maison|They have a house in Kent.
+V: kitchen|ˈkɪtʃən|cuisine|The kitchen is very modern.
+V: bedroom|ˈbedruːm|chambre|My bedroom is upstairs.
+V: bathroom|ˈbɑːθruːm|salle de bains|The bathroom is on the left.
+V: living room|ˈlɪvɪŋ ruːm|salon|We watch films in the living room.
+V: window|ˈwɪndəʊ|fenêtre|Please open the window.
+V: door|dɔː|porte|Close the door, please.
+V: chair|tʃeə|chaise|This chair is comfortable.
+V: fridge|frɪdʒ|réfrigérateur|The milk is in the fridge.
+V: bright|braɪt|lumineux|It's a bright room.
+# 9|Mes affaires|Parler de ce que tu possèdes.
+S: Parle des objets importants pour toi : ton téléphone, ton ordinateur, ta voiture. Explique pourquoi.
+W: Décris ton objet préféré : à quoi il ressemble, à quoi il te sert.
+L: Lost property
+A: Hello, I've lost my bag.
+B: What colour is it?
+A: It's black, and it's got two pockets.
+B: Is your phone in it?
+A: No, but my keys and my wallet are.
+Q: What colour is the bag?|Black|Blue|Brown
+Q: What is not in the bag?|The phone|The keys|The wallet
+V: bag|bæɡ|sac|My bag is heavy.
+V: key|kiː|clé|Where are my keys?
+V: wallet|ˈwɒlɪt|portefeuille|I left my wallet at home.
+V: phone|fəʊn|téléphone|My phone is charging.
+V: watch|wɒtʃ|montre|He wears an old watch.
+V: pocket|ˈpɒkɪt|poche|It's in my pocket.
+V: colour|ˈkʌlə|couleur|What colour is your car?
+V: black|blæk|noir|She wears a black coat.
+V: to lose|tə ˈluːz|perdre|I often lose my keys.
+V: to find|tə ˈfaɪnd|trouver|I can't find my glasses.
+# 10|Ma ville|Décrire ta ville avec there is et there are.
+S: Décris ta ville à quelqu'un qui ne la connaît pas : les lieux, les transports, ce qu'on peut y faire.
+W: Écris un petit texte pour donner envie de visiter ta ville.
+L: Is there a bank near here?
+A: Is there a bank near here?
+B: Yes, there's one next to the post office.
+A: And are there any good restaurants?
+B: There are two on Market Street. The Italian one is excellent.
+Q: Where is the bank?|Next to the post office|Behind the station|On Market Street
+Q: Which restaurant is excellent?|The Italian one|The Indian one|The French one
+V: bank|bæŋk|banque|The bank opens at nine.
+V: street|striːt|rue|It's a busy street.
+V: shop|ʃɒp|magasin|The shop is closed today.
+V: market|ˈmɑːkɪt|marché|We buy fruit at the market.
+V: restaurant|ˈrestrɒnt|restaurant|This restaurant is expensive.
+V: hospital|ˈhɒspɪtəl|hôpital|The hospital is near the river.
+V: school|skuːl|école|The children walk to school.
+V: bridge|brɪdʒ|pont|Cross the bridge and turn left.
+V: near|nɪə|près de|I live near the sea.
+V: busy|ˈbɪzi|animé, occupé|I'm very busy this week.
+# 11|La nourriture|Dire ce que tu manges et ce que tu aimes.
+S: Parle de tes plats préférés, de ce que tu cuisines et de ce que tu n'aimes pas.
+W: Écris la liste de tes courses, puis explique ce que tu vas cuisiner.
+L: At the café
+A: Hi there, what can I get you?
+B: A white coffee and a cheese sandwich, please.
+A: Would you like anything else?
+B: Is there any soup today?
+A: Yes, tomato soup.
+B: Lovely. I'll have that too.
+Q: What soup is there today?|Tomato|Chicken|Onion
+Q: What is in the sandwich?|Cheese|Ham|Egg
+V: bread|bred|pain|I'd like some bread.
+V: cheese|tʃiːz|fromage|This cheese is from Wales.
+V: water|ˈwɔːtə|eau|A glass of water, please.
+V: milk|mɪlk|lait|Do you take milk in your tea?
+V: egg|eɡ|œuf|I eat an egg every morning.
+V: fruit|fruːt|fruit|Fruit is good for you.
+V: vegetable|ˈvedʒɪtəbəl|légume|I eat vegetables every day.
+V: chicken|ˈtʃɪkɪn|poulet|We're having chicken tonight.
+V: hungry|ˈhʌŋɡri|qui a faim|I'm hungry. Let's eat.
+V: thirsty|ˈθɜːsti|qui a soif|Are you thirsty?
+# 12|Au restaurant|Commander un repas poliment.
+S: Tu es au restaurant. Le professeur joue le serveur : commande, pose une question sur un plat, demande l'addition.
+W: Écris un dialogue de six répliques entre un client et un serveur.
+L: The bill, please
+A: Are you ready to order?
+B: Yes. I'd like the fish and chips, please.
+A: And to drink?
+B: Just a glass of water. Is the fish fresh?
+A: Yes, it came in this morning.
+Q: What does he order?|Fish and chips|Fish soup|Chicken and chips
+Q: What does he drink?|Water|Wine|Beer
+V: menu|ˈmenjuː|carte|Could I see the menu?
+V: waiter|ˈweɪtə|serveur|The waiter is very friendly.
+V: to order|tʊ ˈɔːdə|commander|Are you ready to order?
+V: fish|fɪʃ|poisson|The fish is fresh.
+V: glass|ɡlɑːs|verre|A glass of red wine, please.
+V: fresh|freʃ|frais|I love fresh bread.
+V: meal|miːl|repas|It was a wonderful meal.
+V: bill|bɪl|addition, facture|Could we have the bill, please?
+V: delicious|dɪˈlɪʃəs|délicieux|The soup is delicious.
+V: table|ˈteɪbəl|table|A table for two, please.
+# 13|En ce moment|Décrire une action en cours.
+S: Regarde autour de toi et décris ce qui se passe maintenant : toi, les gens, le temps qu'il fait.
+W: Décris une photo de ton téléphone : que font les gens ?
+L: What are you doing?
+A: Hi, Anna. Are you busy?
+B: A little. I'm cooking dinner and the kids are doing their homework.
+A: Oh, sorry. Is Mark at home?
+B: No, he's still working. Call him on his mobile.
+Q: What is Anna doing?|Cooking dinner|Doing homework|Watching TV
+Q: Where is Mark?|At work|At home|At the shop
+V: to cook|tə ˈkʊk|cuisiner|He cooks very well.
+V: homework|ˈhəʊmwɜːk|devoirs|She's doing her homework.
+V: to wait|tə ˈweɪt|attendre|I'm waiting for the bus.
+V: to read|tə ˈriːd|lire|He's reading the paper.
+V: to write|tə ˈraɪt|écrire|I'm writing an email.
+V: to listen|tə ˈlɪsən|écouter|Listen to this song.
+V: to watch|tə ˈwɒtʃ|regarder|We're watching a film.
+V: now|naʊ|maintenant|I'm leaving now.
+V: still|stɪl|encore, toujours|Are you still working?
+V: to call|tə ˈkɔːl|appeler|I'll call you later.
+# 14|Le temps qu'il fait|Parler de la météo, sujet préféré des Britanniques.
+S: Parle de la météo d'aujourd'hui, de ta saison préférée et de ce que tu fais quand il pleut.
+W: Compare la météo dans ton pays et au Royaume-Uni (cinq phrases).
+L: Lovely weather
+A: Lovely day, isn't it?
+B: Yes, it's nice and sunny. But they say it's going to rain later.
+A: Typical! I haven't got my umbrella.
+B: You can borrow mine.
+Q: What is the weather like now?|Sunny|Rainy|Cloudy
+Q: What can she borrow?|An umbrella|A coat|A car
+V: weather|ˈweðə|temps, météo|The weather is awful today.
+V: rain|reɪn|pluie|I don't like the rain.
+V: sun|sʌn|soleil|The sun is shining.
+V: wind|wɪnd|vent|The wind is very strong.
+V: snow|snəʊ|neige|There's snow on the hills.
+V: cold|kəʊld|froid|It's cold outside.
+V: warm|wɔːm|chaud, doux|It's warm in here.
+V: umbrella|ʌmˈbrelə|parapluie|Take an umbrella.
+V: summer|ˈsʌmə|été|We go to the coast in summer.
+V: winter|ˈwɪntə|hiver|Winter is long here.
+# 15|Habitudes et exceptions|Opposer ce que tu fais d'habitude et aujourd'hui.
+S: Explique ce que tu fais d'habitude, puis ce qui est différent cette semaine.
+W: Écris quatre phrases du type : I usually..., but today I'm...
+L: Working from home
+A: You're not in the office today?
+B: No, I usually work there, but I'm working from home this week.
+A: Is everything all right?
+B: Yes, fine. They're painting our office.
+Q: Where is he working this week?|At home|In the office|In a café
+Q: Why?|The office is being painted|He is ill|The trains are not running
+V: usually|ˈjuːʒuːəli|d'habitude|I usually walk to work.
+V: today|təˈdeɪ|aujourd'hui|Today is a holiday.
+V: office|ˈɒfɪs|bureau (lieu)|The office is on the first floor.
+V: to paint|tə ˈpeɪnt|peindre|They're painting the walls.
+V: wall|wɔːl|mur|There's a map on the wall.
+V: different|ˈdɪfrənt|différent|This week is different.
+V: sometimes|ˈsʌmtaɪmz|parfois|Sometimes I work late.
+V: early|ˈɜːli|tôt, en avance|The bus is early.
+V: late|leɪt|tard, en retard|Sorry, I'm late again.
+V: everything|ˈevrɪθɪŋ|tout|Everything is fine.
+# 16|Les loisirs|Parler de ce que tu fais pendant ton temps libre.
+S: Parle de tes loisirs : ce que tu fais, avec qui, à quelle fréquence. Demande au professeur ses goûts.
+W: Écris un paragraphe sur ton loisir préféré.
+L: At the weekend
+A: What do you do at the weekend?
+B: I play football on Saturdays, and I'm learning the guitar.
+A: Really? Is it difficult?
+B: At first, yes. But I practise every evening.
+Q: What does he play on Saturdays?|Football|Tennis|The guitar
+Q: When does he practise?|Every evening|Every morning|At the weekend
+V: hobby|ˈhɒbi|loisir|Cooking is my main hobby.
+V: to play|tə ˈpleɪ|jouer|They play tennis together.
+V: music|ˈmjuːzɪk|musique|What music do you like?
+V: film|fɪlm|film|It's a French film.
+V: to learn|tə ˈlɜːn|apprendre|I'm learning to drive.
+V: to practise|tə ˈpræktɪs|s'entraîner|You need to practise every day.
+V: difficult|ˈdɪfɪkəlt|difficile|This exercise is difficult.
+V: easy|ˈiːzi|facile|The test was easy.
+V: weekend|ˌwiːkˈend|week-end|Have a nice weekend!
+V: free|friː|libre, gratuit|Are you free on Friday?
+# 17|Savoir faire|Dire ce que tu sais faire et demander de l'aide.
+S: Explique ce que tu sais bien faire, ce que tu ne sais pas faire, et ce que tu aimerais apprendre.
+W: Écris un message pour demander de l'aide à un collègue.
+L: Can you help me?
+A: Can you help me with this box? I can't lift it.
+B: Of course. Where do you want it?
+A: Just there, by the door. Be careful, it's fragile.
+B: No problem.
+Q: What can't she do?|Lift the box|Open the door|Find the box
+Q: Where does she want the box?|By the door|On the table|In the car
+V: to help|tə ˈhelp|aider|Can you help me?
+V: box|bɒks|boîte, carton|This box is empty.
+V: heavy|ˈhevi|lourd|The table is too heavy.
+V: careful|ˈkeəfəl|prudent|Be careful on the stairs.
+V: to drive|tə ˈdraɪv|conduire|Can you drive?
+V: to swim|tə ˈswɪm|nager|I can't swim very well.
+V: to carry|tə ˈkæri|porter|Let me carry your bag.
+V: problem|ˈprɒbləm|problème|There's a small problem.
+V: of course|əv ˈkɔːs|bien sûr|Of course you can.
+V: to open|tʊ ˈəʊpən|ouvrir|Can you open this jar?
+# 18|Demander son chemin|Comprendre et donner une direction.
+S: Explique au professeur comment aller de chez toi à ton travail. Puis demande-lui ton chemin.
+W: Écris les indications pour venir chez toi depuis l'arrêt de bus.
+L: Turn left at the lights
+A: Excuse me, how do I get to the museum?
+B: Go straight on, then turn left at the traffic lights.
+A: Is it far?
+B: No, about five minutes on foot. It's opposite the library.
+Q: Where do you turn left?|At the traffic lights|At the library|At the museum
+Q: What is opposite the museum?|The library|The station|A bank
+V: left|left|gauche|Turn left here.
+V: right|raɪt|droite ; juste|It's on the right.
+V: straight on|ˈstreɪt ˈɒn|tout droit|Go straight on.
+V: to turn|tə ˈtɜːn|tourner|Turn right at the church.
+V: corner|ˈkɔːnə|coin|The shop is on the corner.
+V: traffic lights|ˈtræfɪk laɪts|feux de circulation|Stop at the traffic lights.
+V: far|fɑː|loin|Is it far from here?
+V: opposite|ˈɒpəzɪt|en face de|It's opposite the cinema.
+V: library|ˈlaɪbrəri|bibliothèque|I study at the library.
+V: station|ˈsteɪʃən|gare|The station is next to the park.
+# 19|Hier|Raconter des faits passés simples.
+S: Raconte ta journée d'hier : où tu étais, qui tu as vu, comment ça s'est passé.
+W: Écris cinq phrases sur ta journée d'hier.
+L: How was your weekend?
+A: How was your weekend?
+B: It was great, thanks. We visited my aunt in Brighton.
+A: Was the weather good?
+B: It rained on Saturday, but Sunday was lovely. We walked along the beach.
+Q: Who did they visit?|An aunt|A friend|A brother
+Q: When did it rain?|On Saturday|On Sunday|All weekend
+V: yesterday|ˈjestədeɪ|hier|Yesterday was Monday.
+V: last|lɑːst|dernier|I saw her last week.
+V: to visit|tə ˈvɪzɪt|visiter, rendre visite|We visited the castle.
+V: to walk|tə ˈwɔːk|marcher|We walked for hours.
+V: beach|biːtʃ|plage|The beach was empty.
+V: aunt|ɑːnt|tante|My aunt lives in Brighton.
+V: uncle|ˈʌŋkəl|oncle|My uncle is a farmer.
+V: to stay|tə ˈsteɪ|rester|We stayed at home.
+V: to arrive|tʊ əˈraɪv|arriver|The train arrived at noon.
+V: great|ɡreɪt|super, génial|It was a great day.
+# 20|Un bon souvenir|Décrire un moment passé qui t'a marqué.
+S: Raconte un beau souvenir : où, quand, avec qui, et pourquoi il compte pour toi.
+W: Écris un paragraphe sur un bon souvenir (six phrases au passé).
+L: My first bicycle
+A: I remember my first bicycle. It was red and a bit too big.
+B: Who gave it to you?
+A: My grandfather. I was seven. I was so happy that I cried.
+B: What a lovely story.
+Q: What colour was the bicycle?|Red|Blue|Green
+Q: How old was she?|Seven|Six|Eleven
+V: bicycle|ˈbaɪsɪkəl|vélo|My bicycle is in the garage.
+V: to remember|tə rɪˈmembə|se souvenir|I remember that day.
+V: happy|ˈhæpi|heureux|She looks happy.
+V: sad|sæd|triste|It was a sad story.
+V: to cry|tə ˈkraɪ|pleurer|The baby is crying.
+V: story|ˈstɔːri|histoire|Tell me a story.
+V: grandfather|ˈɡrændfɑːðə|grand-père|My grandfather was a baker.
+V: birthday|ˈbɜːθdeɪ|anniversaire|Happy birthday!
+V: present|ˈprezənt|cadeau|I bought her a present.
+V: together|təˈɡeðə|ensemble|We had dinner together.
+# 21|Les voyages|Raconter un voyage avec des verbes irréguliers.
+S: Raconte ton dernier voyage : le transport, le logement, ce que tu as vu et mangé.
+W: Écris une carte postale depuis un lieu que tu as visité.
+L: A trip to Scotland
+A: Where did you go on holiday?
+B: We went to Scotland. We took the night train.
+A: What did you see?
+B: We saw Edinburgh Castle and ate far too much. I bought a scarf too.
+Q: How did they travel?|By night train|By plane|By car
+Q: What did she buy?|A scarf|A book|A hat
+V: holiday|ˈhɒlɪdeɪ|vacances|I'm on holiday next week.
+V: trip|trɪp|voyage, trajet|Have a good trip!
+V: plane|pleɪn|avion|The plane landed early.
+V: airport|ˈeəpɔːt|aéroport|We drove to the airport.
+V: hotel|həʊˈtel|hôtel|The hotel was full.
+V: suitcase|ˈsuːtkeɪs|valise|My suitcase is too heavy.
+V: passport|ˈpɑːspɔːt|passeport|Don't forget your passport.
+V: to travel|tə ˈtrævəl|voyager|I love to travel.
+V: to buy|tə ˈbaɪ|acheter|She bought a new coat.
+V: castle|ˈkɑːsəl|château|We visited an old castle.
+# 22|Un problème en voyage|Raconter un incident et sa solution.
+S: Raconte un voyage qui s'est mal passé. Qu'est-il arrivé, et qu'as-tu fait ?
+W: Écris un court message à un hôtel : tu as oublié quelque chose dans ta chambre.
+L: A missed flight
+A: You look tired. What happened?
+B: I missed my flight. I left home late and there was a lot of traffic.
+A: Oh no! What did you do?
+B: I slept at the airport and got the first plane this morning.
+Q: Why did he miss the flight?|He left late and there was traffic|He lost his passport|He went to the wrong airport
+Q: Where did he sleep?|At the airport|At a hotel|At home
+V: to miss|tə ˈmɪs|manquer, rater|I missed the last bus.
+V: flight|flaɪt|vol|My flight was cancelled.
+V: traffic|ˈtræfɪk|circulation|There was a lot of traffic.
+V: tired|taɪəd|fatigué|I'm too tired to cook.
+V: to happen|tə ˈhæpən|arriver, se passer|What happened?
+V: to leave|tə ˈliːv|partir, laisser|We left at noon.
+V: to forget|tə fəˈɡet|oublier|I forgot my umbrella.
+V: accident|ˈæksɪdənt|accident|There was an accident on the motorway.
+V: police|pəˈliːs|police|They called the police.
+V: lucky|ˈlʌki|chanceux|You were very lucky.
+# 23|Interroger sur le passé|Poser des questions avec did.
+S: Interroge le professeur sur son week-end. Pose au moins six questions au passé.
+W: Écris six questions pour mieux connaître l'enfance de quelqu'un.
+L: Did you lock the door?
+A: Did you lock the door?
+B: I think so. Did you turn off the oven?
+A: Yes, I did. But I didn't feed the cat.
+B: Let's go back. It won't take long.
+Q: What did she forget?|To feed the cat|To lock the door|To turn off the oven
+Q: What do they decide to do?|Go back|Call a neighbour|Carry on
+V: to lock|tə ˈlɒk|fermer à clé|Please lock the door.
+V: oven|ˈʌvən|four|The cake is in the oven.
+V: cat|kæt|chat|The cat is on the sofa.
+V: dog|dɒɡ|chien|Our dog is very old.
+V: to feed|tə ˈfiːd|nourrir|I feed the dog twice a day.
+V: to think|tə ˈθɪŋk|penser|I think you're right.
+V: to go back|tə ˌɡəʊ ˈbæk|retourner|Let's go back home.
+V: light|laɪt|lumière|Turn off the light.
+V: to begin|tə bɪˈɡɪn|commencer|The film began at eight.
+V: to end|tʊ ˈend|finir, se terminer|The meeting ended late.
+# 24|Faire les courses|Acheter un vêtement, demander une taille, un prix.
+S: Tu achètes un vêtement. Le professeur joue le vendeur : demande une taille, une couleur, un prix, et paie.
+W: Écris un message à un ami pour décrire un vêtement que tu viens d'acheter.
+L: In the clothes shop
+A: Can I help you?
+B: Yes, I'm looking for a blue shirt. Have you got this in a medium?
+A: Let me check. Yes, here you are. The changing room is over there.
+B: Thank you. Can I pay by card?
+A: Of course.
+Q: What is he looking for?|A blue shirt|A blue coat|A white shirt
+Q: How does he want to pay?|By card|In cash|By phone
+V: clothes|kləʊðz|vêtements|I need new clothes.
+V: shirt|ʃɜːt|chemise|He's wearing a white shirt.
+V: shoes|ʃuːz|chaussures|These shoes are too small.
+V: coat|kəʊt|manteau|Put on your coat.
+V: size|saɪz|taille|What size are you?
+V: cheap|tʃiːp|bon marché|This bag was cheap.
+V: expensive|ɪkˈspensɪv|cher|London is expensive.
+V: to pay|tə ˈpeɪ|payer|Can I pay by card?
+V: to try on|tə ˈtraɪ ˈɒn|essayer (vêtement)|Can I try it on?
+V: money|ˈmʌni|argent|I haven't got much money.
+# 25|Les mots interrogatifs|Obtenir une information précise.
+S: Tu organises une fête. Pose des questions au professeur avec who, what, when, where, why, how.
+W: Invite un ami à une fête : donne le lieu, la date, l'heure et ce qu'il doit apporter.
+L: Planning a party
+A: When's the party?
+B: On the twelfth of June, at my brother's house.
+A: How many people are coming?
+B: About twenty. Could you bring some drinks?
+A: Sure. What time does it start?
+B: At seven.
+Q: Where is the party?|At her brother's house|At her house|In a restaurant
+Q: What should he bring?|Some drinks|A cake|Some music
+V: party|ˈpɑːti|fête|The party starts at seven.
+V: to bring|tə ˈbrɪŋ|apporter|Bring a friend if you like.
+V: to invite|tʊ ɪnˈvaɪt|inviter|They invited everyone.
+V: guest|ɡest|invité|The guests are here.
+V: cake|keɪk|gâteau|She made a chocolate cake.
+V: drink|drɪŋk|boisson|Would you like a drink?
+V: date|deɪt|date|What's the date today?
+V: month|mʌnθ|mois|The rent is due this month.
+V: year|jɪə|année|See you next year.
+V: people|ˈpiːpəl|gens|The people here are friendly.
+# 26|La santé|Dire comment tu te sens.
+S: Tu ne te sens pas bien. Le professeur joue le pharmacien : explique tes symptômes et demande conseil.
+W: Écris un message à ton responsable pour dire que tu es malade aujourd'hui.
+L: At the chemist's
+A: Hello. I've got a terrible headache and a sore throat.
+B: How long have you felt like this?
+A: Since yesterday evening.
+B: Take these twice a day, and drink plenty of water.
+Q: What is wrong with her?|A headache and a sore throat|A stomach ache|A broken arm
+Q: How often should she take the medicine?|Twice a day|Once a day|Three times a day
+V: headache|ˈhedeɪk|mal de tête|I've got a headache.
+V: throat|θrəʊt|gorge|My throat hurts.
+V: to hurt|tə ˈhɜːt|faire mal|My back hurts.
+V: doctor|ˈdɒktə|médecin|You should see a doctor.
+V: medicine|ˈmedsən|médicament|Take this medicine after meals.
+V: ill|ɪl|malade|She's been ill all week.
+V: healthy|ˈhelθi|en bonne santé, sain|He eats healthy food.
+V: to feel|tə ˈfiːl|se sentir|I feel much better.
+V: body|ˈbɒdi|corps|Exercise is good for the body.
+V: to rest|tə ˈrest|se reposer|You need to rest.
+# 27|Les projets|Parler de ce que tu vas faire.
+S: Parle de tes projets pour la semaine, le mois et l'année. Explique pourquoi ils comptent.
+W: Écris cinq phrases avec going to sur tes projets.
+L: Plans for the summer
+A: What are you going to do this summer?
+B: I'm going to take an English course in Oxford.
+A: How long for?
+B: Three weeks. Then I'm going to visit my cousin in Bath.
+Q: What is she going to do in Oxford?|Take an English course|Visit her cousin|Look for a job
+Q: How long is the course?|Three weeks|Three months|Two weeks
+V: plan|plæn|projet, plan|What's the plan?
+V: course|kɔːs|cours, formation|The course lasts three weeks.
+V: cousin|ˈkʌzən|cousin|My cousin is a nurse.
+V: next|nekst|prochain|See you next Monday.
+V: tomorrow|təˈmɒrəʊ|demain|Tomorrow is another day.
+V: soon|suːn|bientôt|Get well soon!
+V: to start|tə ˈstɑːt|commencer|I start my new job on Monday.
+V: to study|tə ˈstʌdi|étudier|He's studying law.
+V: to hope|tə ˈhəʊp|espérer|I hope you're well.
+V: idea|aɪˈdɪə|idée|That's a good idea.
+# 28|Prendre rendez-vous|Fixer et déplacer un rendez-vous.
+S: Prends rendez-vous avec le professeur : propose un jour, négocie l'heure, confirme, puis déplace-le.
+W: Écris un message pour reporter un rendez-vous et proposer une autre date.
+L: Changing an appointment
+A: Hello, I've got an appointment on Tuesday at ten, but I can't come.
+B: No problem. Are you free on Thursday?
+A: Is the afternoon possible?
+B: Yes, at a quarter past three.
+A: Perfect. Thank you.
+Q: When was the first appointment?|Tuesday at ten|Thursday at ten|Tuesday at three
+Q: What is the new time?|Thursday at 3.15|Thursday at 2.45|Tuesday at 3.15
+V: appointment|əˈpɔɪntmənt|rendez-vous|I have an appointment at ten.
+V: afternoon|ˌɑːftəˈnuːn|après-midi|See you this afternoon.
+V: to change|tə ˈtʃeɪndʒ|changer|Can we change the date?
+V: to cancel|tə ˈkænsəl|annuler|I need to cancel the meeting.
+V: calendar|ˈkæləndə|calendrier|It's in my calendar.
+V: possible|ˈpɒsɪbəl|possible|Is Friday possible?
+V: perfect|ˈpɜːfekt|parfait|That's perfect, thanks.
+V: later|ˈleɪtə|plus tard|I'll do it later.
+V: to confirm|tə kənˈfɜːm|confirmer|Please confirm by email.
+V: to finish|tə ˈfɪnɪʃ|finir|I finish work at five.
+# 29|Promesses et décisions|Utiliser will au bon moment.
+S: Le professeur te présente de petits problèmes. Propose ton aide avec I'll et fais des prédictions.
+W: Écris cinq prédictions sur ta vie dans dix ans.
+L: I'll get it
+A: The printer's out of paper again.
+B: Don't worry, I'll get some from downstairs.
+A: Thanks. Will you be long?
+B: No, I'll be back in two minutes.
+Q: What is the problem?|There is no paper|The printer is broken|There is no ink
+Q: Where is the paper?|Downstairs|Upstairs|In the car
+V: paper|ˈpeɪpə|papier|We need more paper.
+V: printer|ˈprɪntə|imprimante|The printer isn't working.
+V: to worry|tə ˈwʌri|s'inquiéter|Don't worry about it.
+V: downstairs|ˈdaʊnsteəz|en bas|The kitchen is downstairs.
+V: upstairs|ʌpˈsteəz|à l'étage|He's upstairs in his room.
+V: promise|ˈprɒmɪs|promesse|He kept his promise.
+V: to believe|tə bɪˈliːv|croire|I don't believe it.
+V: maybe|ˈmeɪbi|peut-être|Maybe she's at home.
+V: future|ˈfjuːtʃə|avenir|Nobody knows the future.
+V: to become|tə bɪˈkʌm|devenir|She wants to become a pilot.
+# 30|Premier bilan|Te présenter et parler de ta vie avec aisance.
+S: Fais le bilan : présente-toi pendant une minute, raconte hier, puis tes projets. Le professeur te pose des questions variées.
+W: Écris une présentation complète de toi en dix phrases : présent, passé et futur.
+L: One month later
+A: You've improved a lot since last month.
+B: Thank you! I practised every day. At first I was shy.
+A: And now?
+B: Now I'm more confident. I still make mistakes, but people understand me.
+A: That's what matters.
+Q: How did she feel at first?|Shy|Angry|Confident
+Q: What does she say about mistakes?|She still makes some|She never makes any|She hates them
+V: to improve|tʊ ɪmˈpruːv|progresser, améliorer|Your English has improved.
+V: shy|ʃaɪ|timide|He's shy with new people.
+V: confident|ˈkɒnfɪdənt|sûr de soi|You sound more confident.
+V: mistake|mɪˈsteɪk|erreur|Everyone makes mistakes.
+V: to understand|tʊ ˌʌndəˈstænd|comprendre|I understand the question.
+V: important|ɪmˈpɔːtənt|important|This is an important day.
+V: enough|ɪˈnʌf|assez|We have enough time.
+V: to try|tə ˈtraɪ|essayer|Try again, please.
+V: better|ˈbetə|mieux, meilleur|My English is getting better.
+V: to explain|tʊ ɪkˈspleɪn|expliquer|Can you explain this word?

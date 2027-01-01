@@ -1,0 +1,609 @@
+# 61|Présenter son service|Décrire ton rôle et ton organisation.
+S: Présente ton service à un visiteur : les missions, l'équipe, ton rôle, vos outils.
+W: Écris la présentation de ton service pour un site intranet.
+L: Welcome to the department
+A: So, this is the IT department. There are eight of us.
+B: Who do you report to?
+A: To the head of operations. I'm in charge of user support.
+B: And is the maintenance done in-house?
+A: Most of it. The servers are looked after by a contractor.
+Q: What is he in charge of?|User support|The servers|Operations
+Q: Who looks after the servers?|A contractor|The head of operations|The users
+V: department|dɪˈpɑːtmənt|service, département|She runs the IT department.
+V: team|tiːm|équipe|We're a team of eight.
+V: in charge of|ɪn ˈtʃɑːdʒ əv|responsable de|I'm in charge of support.
+V: to report to|tə rɪˈpɔːt tuː|dépendre de (hiérarchie)|I report to the director.
+V: supervisor|ˈsuːpəvaɪzə|superviseur|Ask your supervisor first.
+V: staff|stɑːf|personnel|The staff are well trained.
+V: contractor|kənˈtræktə|prestataire|A contractor repairs the lifts.
+V: in-house|ɪnˈhaʊs|en interne|We do the training in-house.
+V: role|rəʊl|rôle|What's your role here?
+V: responsible|rɪˈspɒnsɪbəl|responsable|Who is responsible for this?
+# 62|Le matériel informatique|Nommer et décrire des équipements.
+S: Fais l'inventaire de ton matériel informatique et explique à quoi sert chaque élément.
+W: Rédige une fiche d'inventaire de cinq équipements avec leur état.
+L: Setting up a workstation
+A: What does the new starter need?
+B: A laptop, two monitors, a docking station and a headset.
+A: Has the laptop been configured?
+B: Yes, it was set up this morning. The keyboard is missing, though.
+Q: How many monitors are needed?|Two|One|Three
+Q: What is missing?|The keyboard|The headset|The laptop
+V: hardware|ˈhɑːdweə|matériel|The problem is the hardware.
+V: software|ˈsɒftweə|logiciel|We need new software.
+V: keyboard|ˈkiːbɔːd|clavier|The keyboard is missing.
+V: mouse|maʊs|souris|My mouse isn't working.
+V: monitor|ˈmɒnɪtə|moniteur|I use two monitors.
+V: headset|ˈhedset|casque-micro|Wear a headset for calls.
+V: cable|ˈkeɪbəl|câble|Check the cable first.
+V: device|dɪˈvaɪs|appareil|Each device has a label.
+V: to set up|tə ˈset ˈʌp|installer, configurer|I'll set up your computer.
+V: inventory|ˈɪnvəntri|inventaire|We do an inventory every year.
+# 63|Assister un utilisateur|Poser un diagnostic et guider pas à pas.
+S: Le professeur joue un utilisateur bloqué. Pose des questions, puis guide-le étape par étape.
+W: Écris la réponse du support à un utilisateur qui n'arrive plus à se connecter.
+L: Help desk
+A: IT support, Nadia speaking. How can I help?
+B: I can't log in. It says my account is locked.
+A: Could you tell me your username, please? Right, I've unlocked it. Would you try again?
+B: It's asking for a new password.
+A: That's normal. Choose one with at least twelve characters.
+Q: What is the problem?|The account is locked|The screen is black|The network is down
+Q: What must he do?|Choose a new password|Restart the computer|Call back later
+V: user|ˈjuːzə|utilisateur|The user can't log in.
+V: to log in|tə ˈlɒɡ ˈɪn|se connecter|Log in with your email.
+V: password|ˈpɑːswɜːd|mot de passe|Never share your password.
+V: account|əˈkaʊnt|compte|Your account is locked.
+V: username|ˈjuːzəneɪm|identifiant|What's your username?
+V: to restart|tə rɪˈstɑːt|redémarrer|Have you tried restarting it?
+V: support|səˈpɔːt|assistance|Contact IT support.
+V: to click|tə ˈklɪk|cliquer|Click on the icon.
+V: to unlock|tʊ ʌnˈlɒk|déverrouiller|I've unlocked your account.
+V: available|əˈveɪləbəl|disponible|I'm available after lunch.
+# 64|Parler avec courtoisie|Formuler des demandes polies et professionnelles.
+S: Fais cinq demandes délicates au professeur, qui joue ton collègue, puis ton directeur. Adapte ton ton.
+W: Réécris poliment : Send me the file. I want an answer today. You are wrong.
+L: Would you mind?
+A: Would you mind sending me the figures before noon?
+B: Not at all. Would you like the full report as well?
+A: Just the summary, if possible. And could you copy in Mr Shah?
+B: Of course. I'll do it right away.
+Q: What does she need before noon?|The figures|The contract|The invoice
+Q: Who should be copied in?|Mr Shah|The director|Nobody
+V: request|rɪˈkwest|demande|I've received your request.
+V: polite|pəˈlaɪt|poli|It's more polite to ask.
+V: rude|ruːd|impoli|I didn't mean to be rude.
+V: to attach|tʊ əˈtætʃ|joindre|I've attached the report.
+V: file|faɪl|fichier, dossier|The file is too large.
+V: folder|ˈfəʊldə|dossier|Save it in this folder.
+V: figures|ˈfɪɡəz|chiffres|The figures look good.
+V: summary|ˈsʌməri|résumé|Send me a short summary.
+V: right away|ˈraɪt əˈweɪ|tout de suite|I'll do it right away.
+V: to provide|tə prəˈvaɪd|fournir|We provide the equipment.
+# 65|Hypothèses au travail|Imaginer des solutions avec le deuxième conditionnel.
+S: Si tu étais directeur, que changerais-tu dans ton organisation ? Défends trois idées.
+W: Écris un paragraphe : If I had a bigger budget, I would...
+L: If we had the budget
+A: If you had the budget, what would you change first?
+B: I'd replace the old switches. They fail every month.
+A: And if you could hire someone?
+B: I'd hire a technician for the evenings. We'd save a lot on overtime.
+Q: What would he replace first?|The switches|The laptops|The printers
+Q: Why would he hire a technician?|To save on overtime|To replace him|To train users
+V: budget|ˈbʌdʒɪt|budget|The budget is tight.
+V: to hire|tə ˈhaɪə|embaucher|We need to hire a technician.
+V: overtime|ˈəʊvətaɪm|heures supplémentaires|I did overtime last week.
+V: cost|kɒst|coût|The cost is too high.
+V: to afford|tʊ əˈfɔːd|avoir les moyens de|We can't afford it.
+V: equipment|ɪˈkwɪpmənt|équipement|The equipment is outdated.
+V: to invest|tʊ ɪnˈvest|investir|They invested in new servers.
+V: outdated|aʊtˈdeɪtɪd|obsolète|This version is outdated.
+V: priority|praɪˈɒrɪti|priorité|Security is our priority.
+V: to increase|tʊ ɪnˈkriːs|augmenter|Sales have increased.
+# 66|Présenter un projet|Exposer objectifs, étapes et calendrier.
+S: Présente un projet informatique en deux minutes, puis réponds aux questions du comité.
+W: Rédige une note de cadrage d'une demi-page pour ton projet.
+L: The project plan
+A: The aim of the project is to move our files to the cloud.
+B: How long would it take?
+A: About four months, in three stages. We'd start with the finance team.
+B: What's the main risk?
+A: Losing data during the migration. That's why we'd keep a full backup.
+Q: What is the aim?|To move files to the cloud|To buy new servers|To train the finance team
+Q: How do they reduce the risk?|With a full backup|By going faster|By hiring staff
+V: project|ˈprɒdʒekt|projet|The project starts in March.
+V: aim|eɪm|but|The aim is to save time.
+V: stage|steɪdʒ|étape, phase|We're at the final stage.
+V: cloud|klaʊd|cloud, nuage|Your files are in the cloud.
+V: data|ˈdeɪtə|données|The data is safe.
+V: backup|ˈbækʌp|sauvegarde|We make a backup every night.
+V: timeline|ˈtaɪmlaɪn|calendrier (projet)|The timeline is realistic.
+V: stakeholder|ˈsteɪkhəʊldə|partie prenante|All stakeholders were consulted.
+V: to launch|tə ˈlɔːntʃ|lancer|We launch the site on Monday.
+V: requirement|rɪˈkwaɪəmənt|exigence|Speed is a key requirement.
+# 67|Questions indirectes|Demander une information avec diplomatie.
+S: Tu appelles une entreprise inconnue. Obtiens six informations avec des questions indirectes.
+W: Écris un courriel de demande de renseignements à un fournisseur.
+L: I was wondering
+A: Good morning. I was wondering if you could help me.
+B: Certainly. What would you like to know?
+A: Could you tell me how long the delivery takes?
+B: Usually three working days. May I ask where you're based?
+A: In Leeds.
+Q: What does she want to know?|The delivery time|The price|The address
+Q: How long does it usually take?|Three working days|Three weeks|One day
+V: to wonder|tə ˈwʌndə|se demander|I wonder why she left.
+V: delivery|dɪˈlɪvəri|livraison|Delivery takes three days.
+V: supplier|səˈplaɪə|fournisseur|Our supplier is reliable.
+V: to enquire|tʊ ɪnˈkwaɪə|se renseigner|I'm calling to enquire about prices.
+V: details|ˈdiːteɪlz|détails, coordonnées|Could you send me the details?
+V: to be based in|tə bi ˈbeɪst ɪn|être basé à|We're based in Leeds.
+V: certainly|ˈsɜːtənli|certainement|Certainly, sir.
+V: customer|ˈkʌstəmə|client|The customer is satisfied.
+V: working day|ˈwɜːkɪŋ ˈdeɪ|jour ouvré|Allow five working days.
+V: catalogue|ˈkætəlɒɡ|catalogue|It's in the new catalogue.
+# 68|Au téléphone|Gérer un appel professionnel.
+S: Appelle une entreprise : demande à parler à quelqu'un, laisse un message, épelle ton nom, donne ton numéro.
+W: Rédige le message laissé par un appelant pour ton collègue absent.
+L: Could I speak to Mr Ellis?
+A: Good afternoon, Hartley Systems.
+B: Hello, could I speak to Mr Ellis, please?
+A: I'm afraid he's in a meeting. Can I take a message?
+B: Yes, please ask him to call me back before five. It's about the order.
+A: I'll make sure he gets it.
+Q: Where is Mr Ellis?|In a meeting|On holiday|At lunch
+Q: What is the call about?|The order|A complaint|A job
+V: to hang up|tə ˈhæŋ ˈʌp|raccrocher|Don't hang up, please.
+V: to hold on|tə ˈhəʊld ˈɒn|patienter|Hold on a moment, please.
+V: to put through|tə ˌpʊt ˈθruː|mettre en communication|I'll put you through.
+V: extension|ɪkˈstenʃən|poste (téléphone)|Dial extension 204.
+V: to call back|tə ˈkɔːl ˈbæk|rappeler|I'll call you back.
+V: line|laɪn|ligne|The line is engaged.
+V: voicemail|ˈvɔɪsmeɪl|messagerie vocale|I left you a voicemail.
+V: to speak up|tə ˈspiːk ˈʌp|parler plus fort|Could you speak up, please?
+V: reception|rɪˈsepʃən|accueil|Ask at reception.
+V: to take a message|tə ˈteɪk ə ˈmesɪdʒ|prendre un message|Can I take a message?
+# 69|Rapporter des propos|Transmettre ce qui a été dit.
+S: Le professeur te donne trois informations. Rapporte-les ensuite comme si tu parlais à ton chef.
+W: Résume une réunion récente : qui a dit quoi ?
+L: What did she say?
+A: What did the client say?
+B: She said the quote was too high.
+A: Did she ask for a discount?
+B: She asked whether we could do ten per cent. I told her I'd check with you.
+Q: What does the client think of the quote?|It is too high|It is fine|It is too late
+Q: What did she ask for?|Ten per cent off|Free delivery|More time
+V: client|klaɪənt|client|The client is happy.
+V: quote|kwəʊt|devis|We asked for three quotes.
+V: discount|ˈdɪskaʊnt|remise|They gave us a discount.
+V: per cent|pə ˈsent|pour cent|Ten per cent is a lot.
+V: to tell|tə ˈtel|dire à, raconter|She told me the truth.
+V: to mention|tə ˈmenʃən|mentionner|He didn't mention it.
+V: to promise|tə ˈprɒmɪs|promettre|They promised to call.
+V: to deny|tə dɪˈnaɪ|nier|He denied everything.
+V: whether|ˈweðə|si (oui ou non)|I don't know whether it works.
+V: to claim|tə ˈkleɪm|affirmer|They claim it's safe.
+# 70|Animer une réunion|Ouvrir, conduire et conclure une réunion.
+S: Anime une réunion de dix minutes : ordre du jour, tour de table, décision, prochaines étapes.
+W: Écris le compte rendu de cette réunion.
+L: Shall we get started?
+A: Right, shall we get started? There are three items on the agenda.
+B: Could we add the printer issue?
+A: Yes, under any other business. First, the security update. Nadia?
+B: It's been installed on eighty machines. Twenty are left.
+Q: How many items were on the agenda?|Three|Two|Eight
+Q: How many machines are left?|Twenty|Eighty|Two
+V: meeting|ˈmiːtɪŋ|réunion|The meeting is at ten.
+V: agenda|əˈdʒendə|ordre du jour|What's on the agenda?
+V: minutes|ˈmɪnɪts|compte rendu|Who's taking the minutes?
+V: item|ˈaɪtəm|point, article|Let's move on to the next item.
+V: to attend|tʊ əˈtend|assister à|Ten people attended.
+V: to interrupt|tʊ ˌɪntəˈrʌpt|interrompre|Sorry to interrupt.
+V: to summarise|tə ˈsʌməraɪz|résumer|Let me summarise.
+V: to postpone|tə pəʊstˈpəʊn|reporter|The meeting was postponed.
+V: chairperson|ˈtʃeəpəsən|président de séance|The chairperson opened the meeting.
+V: feedback|ˈfiːdbæk|retour, avis|Thanks for your feedback.
+# 71|Expliquer une panne réseau|Décrire un incident technique simplement.
+S: Le réseau est tombé. Explique la situation à un chef de service qui ne connaît rien à la technique.
+W: Écris le message envoyé à tous les utilisateurs pendant la panne.
+L: The network is down
+A: Nobody can get online. What's going on?
+B: The main router has been failing since this morning. We've been working on it for an hour.
+A: How long will it take?
+B: We've ordered a replacement. In the meantime, you can use the guest Wi-Fi.
+Q: What has failed?|The main router|The server|The guest Wi-Fi
+Q: What can people do in the meantime?|Use the guest Wi-Fi|Go home|Use their phones
+V: network|ˈnetwɜːk|réseau|The network is down.
+V: router|ˈruːtə|routeur|Restart the router.
+V: server|ˈsɜːvə|serveur|The server is overloaded.
+V: connection|kəˈnekʃən|connexion|The connection is slow.
+V: to get online|tə ɡet ˈɒnlaɪn|se connecter à Internet|I can't get online.
+V: failure|ˈfeɪliə|défaillance|It was a hardware failure.
+V: replacement|rɪˈpleɪsmənt|remplacement|The replacement arrives today.
+V: in the meantime|ɪn ðə ˈmiːntaɪm|en attendant|In the meantime, use this one.
+V: bandwidth|ˈbændwɪdθ|bande passante|Video uses a lot of bandwidth.
+V: wireless|ˈwaɪələs|sans fil|It's a wireless keyboard.
+# 72|Rapport d'incident|Rendre compte d'un incident et de sa cause.
+S: Fais un rapport oral d'incident : chronologie, cause, impact, actions correctives.
+W: Rédige un rapport d'incident d'une demi-page.
+L: Root cause
+A: Have you found the cause?
+B: Yes. A cable was damaged during the building work.
+A: How many people were affected?
+B: About sixty, for two hours. We've been checking the other cables since then.
+A: How can we prevent it?
+B: By labelling them properly.
+Q: What was the cause?|A damaged cable|A virus|A power cut
+Q: How will they prevent it?|By labelling the cables|By buying a router|By closing the building
+V: incident|ˈɪnsɪdənt|incident|We reported the incident.
+V: cause|kɔːz|cause|The cause is still unknown.
+V: damaged|ˈdæmɪdʒd|endommagé|The cable was damaged.
+V: to affect|tʊ əˈfekt|toucher, affecter|Sixty users were affected.
+V: to prevent|tə prɪˈvent|empêcher, prévenir|How can we prevent this?
+V: to label|tə ˈleɪbəl|étiqueter|Please label every cable.
+V: impact|ˈɪmpækt|impact|The impact was limited.
+V: to fix|tə ˈfɪks|réparer|We fixed it in an hour.
+V: outage|ˈaʊtɪdʒ|interruption de service|The outage lasted two hours.
+V: to monitor|tə ˈmɒnɪtə|surveiller|We monitor the system closely.
+# 73|Expliquer une intervention|Raconter des travaux dans le bon ordre.
+S: Tu passes le relais à un collègue : explique ce que tu as fait, ce qui a été testé, ce qui reste à faire.
+W: Écris une fiche d'intervention claire : avant, pendant, après.
+L: Handing over
+A: What had happened before you arrived?
+B: Someone had unplugged the server by mistake.
+A: So what did you do?
+B: I plugged it back in, checked the logs and ran a test. Everything's working.
+A: Anything left to do?
+B: Just fit a new lock on the door.
+Q: Why had the server stopped?|Someone had unplugged it|It was too hot|It was very old
+Q: What is left to do?|Fit a new lock|Run a test|Check the logs
+V: to unplug|tʊ ʌnˈplʌɡ|débrancher|Unplug the machine first.
+V: to plug in|tə ˈplʌɡ ˈɪn|brancher|Plug in the charger.
+V: log|lɒɡ|journal (informatique)|Check the error log.
+V: to run a test|tə ˈrʌn ə ˈtest|lancer un test|We ran a test last night.
+V: to fit|tə ˈfɪt|poser, installer|They fitted a new lock.
+V: maintenance|ˈmeɪntənəns|maintenance|The lift is under maintenance.
+V: technician|tekˈnɪʃən|technicien|The technician is on his way.
+V: to check|tə ˈtʃek|vérifier|Check the settings.
+V: by mistake|baɪ mɪˈsteɪk|par erreur|I deleted it by mistake.
+V: to hand over|tə ˈhænd ˈəʊvə|passer le relais, remettre|I'll hand over to Sam.
+# 74|Services généraux|Gérer des demandes de maintenance et de logistique.
+S: Le professeur signale des problèmes de climatisation, d'éclairage et de salles. Pose des questions et planifie.
+W: Réponds à une demande de maintenance : délai, intervenant, solution provisoire.
+L: The air conditioning
+A: The air conditioning in room twelve has stopped again.
+B: Had anyone reported it before?
+A: Yes, twice. People had complained last week.
+B: I'll send someone this afternoon. Can you move the meeting to room nine?
+Q: What is the problem?|The air conditioning|The lighting|The door
+Q: What does he suggest?|Using room nine|Opening the windows|Cancelling the meeting
+V: air conditioning|ˈeə kənˌdɪʃənɪŋ|climatisation|The air conditioning is too cold.
+V: to repair|tə rɪˈpeə|réparer|The lift is being repaired.
+V: plumber|ˈplʌmə|plombier|Call the plumber.
+V: electrician|ɪlekˈtrɪʃən|électricien|The electrician comes at ten.
+V: leak|liːk|fuite|There's a leak in the ceiling.
+V: light bulb|ˈlaɪt bʌlb|ampoule|Change the light bulb.
+V: vehicle|ˈviəkəl|véhicule|The vehicle is in the garage.
+V: supplies|səˈplaɪz|fournitures|Order more office supplies.
+V: cleaning|ˈkliːnɪŋ|nettoyage|The cleaning is done at night.
+V: to deliver|tə dɪˈlɪvə|livrer|They deliver on Tuesdays.
+# 75|Convaincre|Obtenir l'adhésion de ton interlocuteur.
+S: Convaincs ton directeur d'acheter du nouveau matériel. Il est sceptique, pas hostile.
+W: Écris un courriel de trois paragraphes pour défendre ton idée.
+L: You're not convinced, are you?
+A: You're not convinced, are you?
+B: Not entirely. It's a lot of money, isn't it?
+A: It is, but we spend more on repairs every year.
+B: Fair enough. Could you put that in writing, with the figures?
+Q: What is the man's objection?|The price|The deadline|The quality
+Q: What does he ask for?|A written case with figures|A demonstration|More time
+V: to convince|tə kənˈvɪns|convaincre|You've convinced me.
+V: evidence|ˈevɪdəns|preuves|We need more evidence.
+V: benefit|ˈbenɪfɪt|bénéfice, avantage|What are the benefits?
+V: to argue|tʊ ˈɑːɡjuː|argumenter, se disputer|She argued her case well.
+V: to approve|tʊ əˈpruːv|approuver|The director approved the plan.
+V: proposal|prəˈpəʊzəl|proposition|Send me your proposal.
+V: investment|ɪnˈvestmənt|investissement|It's a good investment.
+V: reliable|rɪˈlaɪəbəl|fiable|We need a reliable system.
+V: efficient|ɪˈfɪʃənt|efficace|The new system is more efficient.
+V: long-term|ˌlɒŋ ˈtɜːm|à long terme|It's a long-term solution.
+# 76|Négocier|Discuter prix et délais avec un fournisseur.
+S: Négocie l'achat de dix ordinateurs : prix, livraison, garantie. Ne cède pas trop vite.
+W: Écris un courriel au fournisseur pour demander une remise.
+L: Our best price
+A: Six hundred pounds each is our best price.
+B: If we order ten, could you go down to five fifty?
+A: I could do five seventy, with free delivery.
+B: Add a three-year warranty and we've got a deal.
+Q: What is the final price?|£570 each|£550 each|£600 each
+Q: What does the buyer want as well?|A three-year warranty|Free delivery|A later payment
+V: to negotiate|tə nɪˈɡəʊʃieɪt|négocier|We negotiated a better price.
+V: deal|diːl|accord, affaire|It's a good deal.
+V: warranty|ˈwɒrənti|garantie|The warranty lasts three years.
+V: purchase|ˈpɜːtʃɪs|achat|Keep the proof of purchase.
+V: invoice|ˈɪnvɔɪs|facture|The invoice is due in May.
+V: contract|ˈkɒntrækt|contrat|We signed the contract.
+V: to sign|tə ˈsaɪn|signer|Please sign here.
+V: terms|tɜːmz|conditions|What are your terms?
+V: bulk order|ˈbʌlk ˌɔːdə|commande en gros|We offer discounts on bulk orders.
+V: compromise|ˈkɒmprəmaɪz|compromis|We reached a compromise.
+# 77|Cybersécurité : les bases|Expliquer les risques et les bons réflexes.
+S: Un collègue a reçu un message suspect et a peut-être cliqué. Interroge-le, puis explique quoi faire.
+W: Rédige cinq consignes de sécurité pour les employés.
+L: A suspicious email
+A: I've had an email from the bank asking for my password.
+B: Don't click on anything. It must be a scam.
+A: It can't be fake, it's got their logo.
+B: Look at the address. That's not the bank. Forward it to us and delete it.
+Q: What did the email ask for?|A password|Money|A phone number
+Q: How can you see that it is fake?|By the sender's address|By the logo|By the date
+V: security|sɪˈkjʊərəti|sécurité|Security is everyone's job.
+V: scam|skæm|arnaque|It's a scam, don't reply.
+V: threat|θret|menace|Ransomware is a serious threat.
+V: fake|feɪk|faux|The website was fake.
+V: to forward|tə ˈfɔːwəd|transférer (courriel)|Forward it to IT.
+V: link|lɪŋk|lien|Don't click on the link.
+V: attachment|əˈtætʃmənt|pièce jointe|I can't open the attachment.
+V: suspicious|səˈspɪʃəs|suspect|Report suspicious emails.
+V: to hack|tə ˈhæk|pirater|Someone hacked his account.
+V: virus|ˈvaɪrəs|virus|The virus spread quickly.
+# 78|Incident de sécurité|Réagir à une attaque et rendre compte.
+S: Simule une cellule de crise : un poste est infecté. Explique les mesures au directeur.
+W: Écris un message interne après une attaque : faits, mesures, consignes.
+L: We may have been hacked
+A: Several files have been renamed. We may have been hacked.
+B: Disconnect the machine from the network, but don't switch it off.
+A: Someone must have opened that attachment.
+B: Probably. Change the passwords and let's check the backups.
+Q: What should they do first?|Disconnect the machine from the network|Switch it off|Call the police
+Q: What do they think caused it?|An attachment|A USB stick|A weak password
+V: attack|əˈtæk|attaque|The attack happened at night.
+V: to disconnect|tə dɪskəˈnekt|déconnecter|Disconnect it from the network.
+V: to switch off|tə ˈswɪtʃ ˈɒf|éteindre|Switch off your computer.
+V: breach|briːtʃ|violation, faille|We had a data breach.
+V: to encrypt|tʊ ɪnˈkrɪpt|chiffrer|All the data is encrypted.
+V: firewall|ˈfaɪəwɔːl|pare-feu|The firewall blocked it.
+V: access|ˈækses|accès|You don't have access.
+V: weak|wiːk|faible|The password is too weak.
+V: strong|strɒŋ|fort|Use a strong password.
+V: to restore|tə rɪˈstɔː|restaurer|We restored the files.
+# 79|Regrets et leçons|Analyser ce qui aurait pu être fait.
+S: Analyse un projet qui s'est mal passé. Qu'aurais-tu fait autrement ? Qu'as-tu appris ?
+W: Écris un retour d'expérience : ce qui a marché, ce qui aurait dû être fait.
+L: With hindsight
+A: With hindsight, what would you have done differently?
+B: If we'd tested it earlier, we would have found the bug.
+A: And the delay?
+B: We should have warned the client sooner. They would have understood.
+Q: What should they have done earlier?|Tested the system|Hired more staff|Signed the contract
+Q: What does he say about the client?|They should have been warned sooner|They were angry|They cancelled
+V: bug|bʌɡ|bogue|We fixed the bug.
+V: to warn|tə ˈwɔːn|avertir|I warned you.
+V: lesson|ˈlesən|leçon|We learnt our lesson.
+V: to regret|tə rɪˈɡret|regretter|I don't regret it.
+V: to blame|tə ˈbleɪm|reprocher, accuser|Don't blame the team.
+V: to rethink|tə rɪˈθɪŋk|repenser|We need to rethink the plan.
+V: hindsight|ˈhaɪndsaɪt|recul (après coup)|With hindsight, it was wrong.
+V: improvement|ɪmˈpruːvmənt|amélioration|There's room for improvement.
+V: poor|pɔː|médiocre, pauvre|The planning was poor.
+V: properly|ˈprɒpəli|correctement|It wasn't tested properly.
+# 80|Rapport d'activité|Présenter des résultats et des tendances.
+S: Présente ton rapport d'activité du mois : chiffres, tendances, problèmes, priorités.
+W: Rédige le résumé d'un rapport mensuel (dix phrases).
+L: The monthly report
+A: How did we do in October?
+B: The number of requests rose by fifteen per cent.
+A: Why was that?
+B: If we hadn't moved offices, it would have stayed stable. On the positive side, response time fell to two hours.
+Q: What happened to the number of requests?|It rose by 15%|It fell by 15%|It stayed stable
+Q: What is the good news?|Response time fell|Requests fell|They moved offices
+V: report|rɪˈpɔːt|rapport|The report is ready.
+V: to rise|tə ˈraɪz|augmenter, monter|Prices rose sharply.
+V: to fall|tə ˈfɔːl|baisser, tomber|Costs fell last year.
+V: average|ˈævrɪdʒ|moyenne|The average is two hours.
+V: trend|trend|tendance|The trend is positive.
+V: chart|tʃɑːt|graphique|Look at this chart.
+V: monthly|ˈmʌnθli|mensuel|It's a monthly report.
+V: target|ˈtɑːɡɪt|objectif chiffré|We reached our target.
+V: stable|ˈsteɪbəl|stable|The system is stable.
+V: response time|rɪˈspɒns taɪm|temps de réponse|Response time has improved.
+# 81|Quantités et stocks|Exprimer des quantités avec précision.
+S: Fais le point sur les stocks : ce qui manque, ce qu'il y a en trop, ce qu'il faut commander.
+W: Rédige une demande d'achat justifiée pour ton service.
+L: Running low
+A: How much toner have we got left?
+B: Very little. And there are only a few boxes of paper.
+A: How come? We had plenty last month.
+B: There's been a lot of printing for the audit. I'll order some today.
+Q: What is running low?|Toner and paper|Coffee and sugar|Laptops
+Q: Why?|There was a lot of printing|The supplier is late|Someone took it
+V: stock|stɒk|stock|It's out of stock.
+V: plenty of|ˈplenti əv|beaucoup de|We have plenty of time.
+V: a few|ə ˈfjuː|quelques|I have a few questions.
+V: a little|ə ˈlɪtəl|un peu de|Add a little milk.
+V: shortage|ˈʃɔːtɪdʒ|pénurie|There's a shortage of chips.
+V: order|ˈɔːdə|commande|Your order has arrived.
+V: amount|əˈmaʊnt|montant, quantité|The amount is correct.
+V: to count|tə ˈkaʊnt|compter|Count the boxes, please.
+V: audit|ˈɔːdɪt|audit|The audit is next week.
+V: warehouse|ˈweəhaʊs|entrepôt|It's in the warehouse.
+# 82|Gérer les accès|Expliquer comptes, droits et procédures.
+S: Accueille un nouvel employé : explique ses comptes, ses droits, les règles et qui contacter.
+W: Écris la procédure de création d'un compte utilisateur en six étapes.
+L: Access rights
+A: I can't open the finance folder.
+B: You haven't got the rights yet. Your manager needs to approve it.
+A: How long does that take?
+B: Not much time, usually a few hours. Few people have full access, for security reasons.
+Q: Why can't she open the folder?|She doesn't have the rights|The folder is empty|Her computer is slow
+Q: Who must approve the access?|Her manager|The IT director|Nobody
+V: rights|raɪts|droits|You don't have the rights.
+V: permission|pəˈmɪʃən|autorisation|You need permission.
+V: to grant|tə ˈɡrɑːnt|accorder|Access was granted.
+V: procedure|prəˈsiːdʒə|procédure|Follow the procedure.
+V: policy|ˈpɒlɪsi|politique, règlement|It's company policy.
+V: confidential|ˌkɒnfɪˈdenʃəl|confidentiel|This file is confidential.
+V: employee|ɪmˈplɔɪiː|employé|All employees have a badge.
+V: to share|tə ˈʃeə|partager|Share the folder with me.
+V: settings|ˈsetɪŋz|paramètres|Open the settings menu.
+V: to upload|tʊ ˈʌpləʊd|téléverser|Upload the document here.
+# 83|Le courriel professionnel|Structurer un courriel clair et courtois.
+S: Dicte au professeur un courriel de relance, puis un courriel d'excuses. Améliorez-les ensemble.
+W: Écris un courriel de relance à un fournisseur en retard.
+L: A follow-up email
+A: How does this sound? I am writing to follow up on our order of the third of March.
+B: Good. Then say what the problem is.
+A: Unfortunately, we have not yet received the equipment.
+B: Perfect. Finish with: I look forward to hearing from you.
+Q: What is the email about?|A late order|A job offer|A meeting
+Q: How should it finish?|I look forward to hearing from you|See you soon|Bye for now
+V: to follow up|tə ˈfɒləʊ ˈʌp|relancer, donner suite|I'm following up on my email.
+V: unfortunately|ʌnˈfɔːtʃənətli|malheureusement|Unfortunately, we're closed.
+V: regarding|rɪˈɡɑːdɪŋ|concernant|I'm writing regarding your order.
+V: to apologise|tʊ əˈpɒlədʒaɪz|s'excuser|We apologise for the delay.
+V: inconvenience|ˌɪnkənˈviːniəns|désagrément|Sorry for the inconvenience.
+V: enquiry|ɪnˈkwaɪəri|demande de renseignements|Thank you for your enquiry.
+V: to receive|tə rɪˈsiːv|recevoir|Have you received my email?
+V: sincerely|sɪnˈsɪəli|sincèrement|Yours sincerely, Anna Bell.
+V: draft|drɑːft|brouillon|Here's a first draft.
+V: as soon as possible|əz ˌsuːn əz ˈpɒsəbəl|dès que possible|Reply as soon as possible.
+# 84|Écrire avec nuance|Adapter le ton et l'organisation d'un écrit.
+S: Discute d'un désaccord avec un client : explique, nuance, propose une solution.
+W: Réponds à une réclamation : reconnais, explique, propose, conclus.
+L: A complaint
+A: The customer is furious. The delivery was incomplete.
+B: Whose fault was it?
+A: Ours, I'm afraid. Nevertheless, we did warn them about delays.
+B: Apologise first. Then offer to send the missing items at no extra charge.
+Q: Why is the customer angry?|The delivery was incomplete|The price was wrong|The staff were rude
+Q: What should they offer?|To send the missing items free|A full refund|A discount
+V: complaint|kəmˈpleɪnt|réclamation|We received a complaint.
+V: nevertheless|ˌnevəðəˈles|néanmoins|It was hard; nevertheless, we finished.
+V: furthermore|ˌfɜːðəˈmɔː|de plus|Furthermore, it's cheaper.
+V: fault|fɒlt|faute|It's not your fault.
+V: refund|ˈriːfʌnd|remboursement|I'd like a refund.
+V: satisfied|ˈsætɪsfaɪd|satisfait|Are you satisfied with it?
+V: missing|ˈmɪsɪŋ|manquant|Two items are missing.
+V: charge|tʃɑːdʒ|frais|There's no extra charge.
+V: tone|təʊn|ton|The tone is too direct.
+V: to handle|tə ˈhændəl|gérer, traiter|She handled it well.
+# 85|Faire une présentation|Capter l'attention et structurer ton propos.
+S: Fais une présentation de trois minutes sur un sujet de ton choix, puis réponds aux questions.
+W: Écris l'introduction et la conclusion de ta présentation.
+L: Opening a presentation
+A: Good morning, everyone, and thank you for coming. Today I'm going to talk about cybersecurity at work.
+A: I've divided my talk into three parts. First, the threats. Then, good habits. Finally, what to do in an emergency.
+A: Feel free to ask questions at the end.
+Q: What is the topic?|Cybersecurity at work|A new product|Company history
+Q: When can people ask questions?|At the end|At any time|By email
+V: presentation|ˌprezənˈteɪʃən|présentation|The presentation lasts ten minutes.
+V: slide|slaɪd|diapositive|Next slide, please.
+V: topic|ˈtɒpɪk|sujet|It's an interesting topic.
+V: to divide|tə dɪˈvaɪd|diviser|Divide the class into groups.
+V: to point out|tə ˈpɔɪnt ˈaʊt|faire remarquer|I'd like to point out one thing.
+V: to highlight|tə ˈhaɪlaɪt|mettre en avant|This slide highlights the risks.
+V: conclusion|kənˈkluːʒən|conclusion|In conclusion, we must act.
+V: speech|spiːtʃ|discours|He gave a short speech.
+V: nervous|ˈnɜːvəs|nerveux|I get nervous before a talk.
+V: clear|klɪə|clair|Is that clear?
+# 86|Répondre aux questions|Gérer les questions difficiles avec calme.
+S: Après ta présentation, le public pose des questions pièges. Gagne du temps, clarifie, réponds.
+W: Prépare cinq questions difficiles et tes réponses.
+L: That's a good question
+A: How do you know it will work?
+B: That's a good question. In the pilot, errors fell by half.
+A: But that was only ten users.
+B: You're right, and that's why we'll extend it gradually. Does that answer your question?
+Q: What was the result of the pilot?|Errors fell by half|Errors doubled|Nothing changed
+Q: What is the objection?|The pilot was small|The pilot was expensive|The pilot was late
+V: pilot|ˈpaɪlət|projet pilote|The pilot was a success.
+V: gradually|ˈɡrædʒuːəli|progressivement|We'll extend it gradually.
+V: to clarify|tə ˈklærɪfaɪ|clarifier|Could you clarify that?
+V: to extend|tʊ ɪkˈstend|prolonger, étendre|They extended the deadline.
+V: to assume|tʊ əˈsjuːm|supposer, présumer|I assumed you knew.
+V: accurate|ˈækjʊrət|exact, précis|The figures are accurate.
+V: doubt|daʊt|doute|There's no doubt about it.
+V: to concern|tə kənˈsɜːn|concerner, inquiéter|This concerns everyone.
+V: to focus on|tə ˈfəʊkəs ˈɒn|se concentrer sur|Let's focus on the facts.
+V: relevant|ˈreləvənt|pertinent|That's not relevant.
+# 87|Entretien d'embauche : le parcours|Parler de toi en entretien.
+S: Entretien d'embauche, première partie : présente-toi, explique ton parcours et ta motivation.
+W: Écris ta réponse à : Tell me about yourself.
+L: Tell me about yourself
+A: So, tell me about yourself.
+B: I've worked in IT support for eight years, and for the last three I've supervised a team of five.
+A: Why do you want to leave?
+B: I enjoy my job, but I'm ready for more responsibility.
+Q: How many people does he supervise?|Five|Three|Eight
+Q: Why does he want to leave?|He wants more responsibility|He dislikes his job|He wants to move house
+V: job interview|ˈdʒɒb ˌɪntəvjuː|entretien d'embauche|I have a job interview tomorrow.
+V: candidate|ˈkændɪdeɪt|candidat|She's the best candidate.
+V: to apply for|tʊ əˈplaɪ fɔː|postuler à|I applied for the job.
+V: CV|ˌsiːˈviː|CV|Send us your CV.
+V: strength|streŋθ|point fort, force|Patience is my strength.
+V: weakness|ˈwiːknəs|point faible|What's your main weakness?
+V: to supervise|tə ˈsuːpəvaɪz|superviser|I supervise a small team.
+V: responsibility|rɪˌspɒnsəˈbɪlɪti|responsabilité|It's a big responsibility.
+V: position|pəˈzɪʃən|poste|The position is still open.
+V: qualified|ˈkwɒlɪfaɪd|qualifié|He's highly qualified.
+# 88|Entretien d'embauche : les exemples|Illustrer tes compétences par des faits.
+S: Entretien, deuxième partie : raconte une situation difficile, ton action et le résultat. Pose tes propres questions.
+W: Rédige une lettre de motivation courte pour un poste qui t'intéresse.
+L: A difficult situation
+A: Can you describe a difficult situation you've dealt with?
+B: Last year our main server failed during the payroll run.
+A: What did you do?
+B: I kept the team calm, switched to the backup and informed management. Everyone was paid on time.
+Q: When did the server fail?|During the payroll run|At the weekend|During a meeting
+Q: What was the result?|Everyone was paid on time|The data was lost|He lost his job
+V: to deal with|tə ˈdiːl wɪð|gérer, s'occuper de|I'll deal with it.
+V: payroll|ˈpeɪrəʊl|paie|Payroll runs on the 25th.
+V: management|ˈmænɪdʒmənt|direction|Management has decided.
+V: to inform|tʊ ɪnˈfɔːm|informer|Please inform your manager.
+V: achievement|əˈtʃiːvmənt|réussite|It's a great achievement.
+V: to lead|tə ˈliːd|diriger|She leads the project.
+V: teamwork|ˈtiːmwɜːk|travail d'équipe|Teamwork is essential.
+V: flexible|ˈfleksɪbəl|flexible|My hours are flexible.
+V: to develop|tə dɪˈveləp|développer|I want to develop my skills.
+V: notice period|ˈnəʊtɪs ˈpɪəriəd|préavis|My notice period is one month.
+# 89|Parler avec assurance|Insister, nuancer et réagir spontanément.
+S: Discussion spontanée : le professeur change souvent de sujet. Réagis vite, relance, donne ton avis.
+W: Écris un texte libre sur ce que l'anglais a changé pour toi.
+L: What matters most
+A: What do you find hardest about managing people?
+B: What I find hardest is giving bad news.
+A: How do you go about it?
+B: I do try to be direct. It's honesty that people respect, not long speeches.
+Q: What does she find hardest?|Giving bad news|Making speeches|Hiring people
+Q: What do people respect, in her view?|Honesty|Long speeches|Silence
+V: honesty|ˈɒnɪsti|honnêteté|I appreciate your honesty.
+V: to appreciate|tʊ əˈpriːʃieɪt|apprécier, être reconnaissant|I really appreciate your help.
+V: actually|ˈæktʃuːəli|en fait|Actually, I disagree.
+V: eventually|ɪˈventʃuːəli|finalement, à la longue|He eventually agreed.
+V: definitely|ˈdefɪnətli|absolument|I'll definitely come.
+V: obviously|ˈɒbviəsli|évidemment|Obviously, we need more time.
+V: to get used to|tə ɡet ˈjuːzd tuː|s'habituer à|I'm getting used to it.
+V: to deserve|tə dɪˈzɜːv|mériter|You deserve a holiday.
+V: thoroughly|ˈθʌrəli|à fond, minutieusement|We tested it thoroughly.
+V: opportunity|ˌɒpəˈtjuːnəti|occasion, opportunité|It's a great opportunity.
+# 90|Le grand bilan|Mesurer le chemin parcouru et préparer la suite.
+S: Conversation finale : parle de tes 90 jours, de ta plus grande réussite et de tes prochains objectifs.
+W: Écris une lettre à toi-même, datée d'il y a 90 jours.
+L: Ninety days later
+A: So, ninety days. Was it worth it?
+B: Absolutely. By next spring, I'll be running meetings in English.
+A: What would you tell a beginner?
+B: Don't wait until you're perfect. Speak badly, then speak better.
+A: I couldn't have put it better myself.
+Q: What will he be doing by next spring?|Running meetings in English|Teaching English|Living in London
+Q: What is his advice?|Speak before you are perfect|Learn all the rules first|Read every day
+V: absolutely|ˌæbsəˈluːtli|absolument|You're absolutely right.
+V: beginner|bɪˈɡɪnə|débutant|This class is for beginners.
+V: to stay motivated|tə ˌsteɪ ˈməʊtɪveɪtɪd|rester motivé|It is hard to stay motivated.
+V: to look back|tə ˈlʊk ˈbæk|regarder en arrière|I look back with pride.
+V: milestone|ˈmaɪlstəʊn|étape clé|It's an important milestone.
+V: ambition|æmˈbɪʃən|ambition|My ambition is to run a team.
+V: to maintain|tə meɪnˈteɪn|maintenir, entretenir|You must maintain your level.
+V: regularly|ˈreɡjʊləli|régulièrement|Practise regularly.
+V: beyond|bɪˈjɒnd|au-delà de|Look beyond the exam.
+V: success|səkˈses|succès|Success takes time.

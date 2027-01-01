@@ -1,0 +1,18 @@
+name = "my-english-coach"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Région de ta ressource Azure Speech. Laisse vide si tu n'utilises pas l'analyse phonétique.
+AZURE_REGION = ""
+# Nombre maximal de requêtes par jour. Actif seulement si l'espace KV ci-dessous est créé.
+DAILY_LIMIT = "300"
+
+# Secrets, à enregistrer avec « npx wrangler secret put NOM », jamais ici :
+#   ANTHROPIC_API_KEY, APP_TOKEN, AZURE_SPEECH_KEY (facultatif)
+
+# Limite quotidienne : crée l'espace avec « npx wrangler kv namespace create USAGE »,
+# puis décommente ces lignes en y mettant l'identifiant affiché.
+# [[kv_namespaces]]
+# binding = "USAGE"
+# id = "identifiant"

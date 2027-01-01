@@ -1,0 +1,36 @@
+A1|G|She ___ from Scotland.|is|are|have
+A1|G|___ you like tea?|Do|Are|Does
+A1|G|There ___ two chairs in the kitchen.|are|is|have
+A1|Hello, my name is Peter. I live in Leeds and I work in a bank.|Where does Peter work?|In a bank|In a school|In Scotland
+A1|G|My parents have a house. ___ house is big.|Their|They|His
+A1|G|I go to work ___ bus.|by|in|with
+A2|G|We ___ to the cinema last night.|went|go|have gone
+A2|G|This phone is ___ than mine.|cheaper|more cheap|cheapest
+A2|G|What ___ you do yesterday?|did|were|have
+A2|The train to York is twenty minutes late. It will now leave at ten past six from platform three.|When does the train leave now?|At 6.10|At 5.50|At 6.20
+A2|G|Be quiet! The children ___.|are sleeping|sleep|sleeps
+A2|G|There isn't ___ milk in the fridge.|any|some|no
+B1|G|I ___ here since 2019.|have worked|work|am working
+B1|G|If it rains tomorrow, we ___ at home.|will stay|stayed|would stay
+B1|G|I'm looking forward to ___ you.|seeing|see|have seen
+B1|I was going to take the bus, but it was so sunny that I decided to walk. I got here just in time.|How did the speaker travel?|On foot|By bus|By car
+B1|G|You ___ pay. It's free.|don't have to|mustn't|can't
+B1|G|The bridge ___ in 1890.|was built|built|has built
+B2|G|If I ___ about the meeting, I would have come.|had known|knew|would know
+B2|G|She asked me where ___.|I lived|did I live|do I live
+B2|G|He must ___ his keys at the office.|have left|leave|had left
+B2|The manager wasn't exactly thrilled with the results, but she admitted they could have been a lot worse.|How did the manager feel?|Rather disappointed|Delighted|Furious
+B2|G|___ the traffic, we arrived on time.|Despite|Although|However
+B2|G|I'd rather you ___ anyone about this.|didn't tell|don't tell|not tell
+C1|G|Hardly ___ sat down when the phone rang.|had I|I had|did I
+C1|G|The report calls ___ question the whole strategy.|into|in|for
+C1|G|It's high time we ___ the system.|replaced|replace|will replace
+C1|He said he'd see what he could do, which in my experience means we shouldn't hold our breath.|What does the speaker expect?|That nothing much will happen|That help will come soon|That he will call back
+C1|G|She is ___ to be one of the best engineers in the field.|widely regarded|highly looked|said widely
+C1|G|Had it not been for your help, we ___.|would have failed|will fail|had failed
+C2|G|The minister's remarks were, to put it ___, unhelpful.|mildly|softly|lightly
+C2|G|He's prone to ___ over minor details.|agonising|agonise|having agonised
+C2|G|Try ___ she might, she couldn't open it.|as|though|how
+C2|I wouldn't say he was economical with the truth, but his account left a good deal to the imagination.|What does the speaker imply?|He did not tell the whole story|He was very creative|He told the exact truth
+C2|G|The plan fell ___ of everyone's expectations.|short|low|down
+C2|G|Far be it ___ me to criticise, but this won't work.|from|for|to

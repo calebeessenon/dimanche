@@ -1,0 +1,296 @@
+# alphabet|Bases|A-Z|L'alphabet anglais
+E: Les lettres qui piègent un francophone : A se dit /eɪ/, E /iː/, I /aɪ/, G /dʒiː/, J /dʒeɪ/, H /eɪtʃ/, R /ɑː/, W « double U ». Z se dit /zed/ au Royaume-Uni, /ziː/ aux États-Unis.
+P: Épelle lentement, en séparant bien E /iː/ de I /aɪ/, et G /dʒiː/ de J /dʒeɪ/.
+M: A|eɪ;E|iː;I|aɪ;G|dʒiː;J|dʒeɪ;H|eɪtʃ;R|ɑː;Z|zed
+F: My name is Emma. That's E, double M, A.
+F: G for garden, J for January.
+C: Épelle ton nom, puis ton adresse électronique, trois fois de suite. Le signe @ se dit at et le point se dit dot.
+# lettersound|Bases|c ≠ /siː/|Nom et son d'une lettre
+E: Le nom d'une lettre n'est pas son son. La lettre C s'appelle /siː/ mais se prononce /k/ dans cat et /s/ dans city. Une même lettre peut avoir plusieurs sons : a dans cat, cake, car, ball.
+P: Fie-toi à l'IPA, pas à l'orthographe : un symbole égale toujours un seul son.
+M: cat|kæt;city|ˈsɪti;cake|keɪk;car|kɑː;ball|bɔːl;gem|dʒem;get|ɡet
+F: The cat is in the car.
+F: I got the ball in the city.
+C: Lis les mots en regardant seulement l'IPA, puis seulement l'orthographe. Compare.
+# silent|Bases|(k)now|Les lettres muettes
+E: Beaucoup de lettres s'écrivent sans se prononcer : k devant n (know), w devant r (write), b après m (climb), l dans talk et half, t dans listen et castle, p dans receipt.
+P: Ne fais aucun effort sur la lettre muette : know commence directement par /n/.
+M: know|nəʊ;write|raɪt;climb|klaɪm;talk|tɔːk;listen|ˈlɪsn;half|hɑːf;receipt|rɪˈsiːt;island|ˈaɪlənd
+F: I know how to write.
+F: Listen, half the island is closed.
+C: Barre la lettre muette dans chaque mot, puis relis-le à voix haute.
+# stress|Bases|ˈ|Syllabes et accent tonique
+E: Dans chaque mot de plusieurs syllabes, une syllabe est plus forte, plus longue et plus haute. En français, toutes les syllabes se ressemblent : c'est ce qui rend l'accent français si reconnaissable. Le signe ˈ précède la syllabe forte.
+P: Exagère : allonge la syllabe forte et avale les autres.
+M: computer|kəmˈpjuːtə;photograph|ˈfəʊtəɡrɑːf;photography|fəˈtɒɡrəfi;important|ɪmˈpɔːtnt;comfortable|ˈkʌmftəbl;development|dɪˈveləpmənt;record|ˈrekɔːd
+F: The development of photography was important.
+F: My computer isn't very comfortable.
+C: Frappe dans tes mains sur la syllabe forte en répétant le mot cinq fois.
+# ii|Monophtongues|/iː/|Le i long de sheep
+E: Plus long et plus tendu que le i français. Il s'écrit souvent ee, ea ou ie.
+P: Lèvres étirées comme pour sourire, langue haute et en avant. Tiens le son.
+M: sheep|ʃiːp;see|siː;team|tiːm;meet|miːt;key|kiː;please|pliːz;leave|liːv
+F: Please meet the team.
+F: I need to leave at three.
+C: Alterne sheep /iː/ et ship /ɪ/ dix fois, en doublant la durée du premier.
+# i|Monophtongues|/ɪ/|Le i court de ship
+E: Ce son n'existe pas en français. Il est entre i et é, court et relâché. Si tu dis « i », ship devient sheep.
+P: Langue un peu plus basse que pour i, lèvres détendues, son très bref.
+M: ship|ʃɪp;sit|sɪt;big|bɪɡ;live|lɪv;system|ˈsɪstəm;fix|fɪks;build|bɪld
+F: This is a big ship.
+F: I live in the city.
+C: Dis « é » très court, puis ferme un peu la bouche. Oppose live /lɪv/ et leave /liːv/.
+# e|Monophtongues|/e/|Le e de bed
+E: Proche du è français, mais plus bref. Il s'écrit e, parfois ea (bread) ou ai (said).
+P: Bouche moyennement ouverte, langue en avant, son court.
+M: bed|bed;ten|ten;red|red;bread|bred;said|sed;friend|frend;network|ˈnetwɜːk
+F: My friend said yes.
+F: Ten red pens on the desk.
+C: Oppose bed /e/ et bad /æ/ : la bouche s'ouvre davantage pour bad.
+# ae|Monophtongues|/æ/|Le a de cat
+E: Entre a et è. Chez beaucoup de Britanniques d'aujourd'hui, il se rapproche du a français.
+P: Ouvre grand la bouche, langue basse et en avant.
+M: cat|kæt;bad|bæd;man|mæn;back|bæk;map|mæp;laptop|ˈlæptɒp;happen|ˈhæpən
+F: The man has a black bag.
+F: What happened to the laptop?
+C: Oppose cat /æ/, cut /ʌ/ et cart /ɑː/. Seule la position de la langue change.
+# aa|Monophtongues|/ɑː/|Le a long de car
+E: Un a profond et long. C'est la marque du sud de l'Angleterre dans bath, dance, ask et can't.
+P: Bouche ouverte, langue basse et reculée, comme chez le médecin. Ne prononce pas le r.
+M: car|kɑː;father|ˈfɑːðə;bath|bɑːθ;dance|dɑːns;can't|kɑːnt;ask|ɑːsk;start|stɑːt
+F: I can't park the car.
+F: Ask your father to start.
+C: Tiens le son deux secondes dans car, sans r à la fin.
+# o|Monophtongues|/ɒ/|Le o court de hot
+E: Un o bref et ouvert, typiquement britannique. Les Américains disent plutôt /ɑː/.
+P: Lèvres légèrement arrondies, mâchoire basse, son très court.
+M: hot|hɒt;dog|dɒɡ;job|dʒɒb;stop|stɒp;want|wɒnt;coffee|ˈkɒfi;problem|ˈprɒbləm
+F: Stop the hot coffee!
+F: The job is not a problem.
+C: Oppose not /nɒt/ et note /nəʊt/.
+# oo|Monophtongues|/ɔː/|Le o long de door
+E: Un o long et fermé. Il s'écrit or, aw, al, ou our. Le r ne se prononce pas.
+P: Arrondis et avance les lèvres, puis tiens le son.
+M: door|dɔː;four|fɔː;law|lɔː;call|kɔːl;report|rɪˈpɔːt;water|ˈwɔːtə;walk|wɔːk
+F: Call me before four.
+F: I saw the report on the door.
+C: Oppose shot /ɒ/ et short /ɔː/ : le second est long et plus fermé.
+# u|Monophtongues|/ʊ/|Le ou court de book
+E: Un « ou » bref et relâché. Full et fool ne se confondent pas : le premier est court.
+P: Lèvres à peine arrondies, langue détendue, son bref.
+M: book|bʊk;good|ɡʊd;put|pʊt;full|fʊl;look|lʊk;could|kʊd;woman|ˈwʊmən
+F: Put the book back.
+F: The woman could cook.
+C: Dis « eu » et « ou » à mi-chemin, très court.
+# uu|Monophtongues|/uː/|Le ou long de food
+E: Un « ou » long. Chez les jeunes Britanniques, il est prononcé plus en avant et se rapproche un peu de u.
+P: Lèvres arrondies, son tenu.
+M: food|fuːd;blue|bluː;two|tuː;move|muːv;school|skuːl;router|ˈruːtə;through|θruː
+F: Two blue shoes.
+F: Move the router to the school.
+C: Oppose pull /pʊl/ et pool /puːl/.
+# v|Monophtongues|/ʌ/|Le u de cup
+E: Un son bref, proche d'un a central. On le trouve dans cup, mais aussi dans money, love et blood.
+P: Mâchoire à demi ouverte, langue au centre, lèvres neutres.
+M: cup|kʌp;bus|bʌs;love|lʌv;money|ˈmʌni;run|rʌn;number|ˈnʌmbə;update|ˈʌpdeɪt
+F: My mother loves the bus.
+F: Run the update on Monday.
+C: Ne dis pas « eu » : ouvre un peu plus. Oppose cup /ʌ/ et cap /æ/.
+# er|Monophtongues|/ɜː/|Le son de work
+E: Proche du « eu » de « peur », mais long et sans r. Il s'écrit er, ir, ur, or ou ear.
+P: Langue au centre, lèvres détendues et non arrondies. Tiens le son et n'ajoute aucun r.
+M: work|wɜːk;girl|ɡɜːl;first|fɜːst;learn|lɜːn;word|wɜːd;server|ˈsɜːvə;thirty|ˈθɜːti
+F: The first word is hard to learn.
+F: The server works on Thursdays.
+C: Oppose work /wɜːk/ et walk /wɔːk/ : lèvres neutres pour le premier, rondes pour le second.
+# schwa|Monophtongues|/ə/|Le schwa
+E: Le son le plus fréquent de l'anglais : un « e » très faible, toujours dans une syllabe non accentuée. Le maîtriser transforme ton rythme.
+P: Aucun effort : bouche à peine ouverte, langue au repos.
+M: about|əˈbaʊt;teacher|ˈtiːtʃə;computer|kəmˈpjuːtə;problem|ˈprɒbləm;support|səˈpɔːt;system|ˈsɪstəm;manager|ˈmænɪdʒə
+F: The manager is at a computer.
+F: I want to talk about a problem.
+C: Répète a cup of tea /ə ˈkʌp əv ˈtiː/ : seuls cup et tea sont forts.
+# ei|Diphtongues|/eɪ/|Le son de day
+E: Un é qui glisse vers un i court. Le francophone s'arrête souvent trop tôt.
+P: Commence sur è, puis referme la bouche vers /ɪ/.
+M: day|deɪ;name|neɪm;make|meɪk;late|leɪt;eight|eɪt;email|ˈiːmeɪl;table|ˈteɪbl
+F: They came late today.
+F: Save the date and the name.
+C: Étire la glissade : da-ay. Oppose late /leɪt/ et let /let/.
+# ai|Diphtongues|/aɪ/|Le son de time
+E: Proche de « aille », en plus bref à la fin.
+P: Ouvre grand sur a, puis glisse vers /ɪ/ sans appuyer la fin.
+M: time|taɪm;my|maɪ;price|praɪs;night|naɪt;buy|baɪ;file|faɪl;wireless|ˈwaɪələs
+F: I might buy it tonight.
+F: The price is fine.
+C: La première partie dure deux fois plus que la seconde.
+# oi|Diphtongues|/ɔɪ/|Le son de boy
+E: Proche de « oille » dans « cow-boy ».
+P: Lèvres rondes sur /ɔ/, puis étirées vers /ɪ/.
+M: boy|bɔɪ;choice|tʃɔɪs;point|pɔɪnt;voice|vɔɪs;join|dʒɔɪn;noise|nɔɪz;employee|ɪmˈplɔɪiː
+F: Join us, you have a choice.
+F: What's that noise?
+C: Exagère le passage des lèvres rondes aux lèvres étirées.
+# ou|Diphtongues|/əʊ/|Le son de go
+E: La diphtongue la plus britannique : elle part du schwa, pas d'un o français. Les Américains disent /oʊ/.
+P: Commence sur « e » neutre, puis arrondis les lèvres vers /ʊ/.
+M: go|ɡəʊ;home|həʊm;phone|fəʊn;know|nəʊ;open|ˈəʊpən;don't|dəʊnt;remote|rɪˈməʊt
+F: I don't know his phone number.
+F: Go home and open the window.
+C: Dis « eu » puis « ou », de plus en plus vite. N'attaque jamais sur « o ».
+# au|Diphtongues|/aʊ/|Le son de now
+E: De a vers « ou ». Il s'écrit ou ou ow.
+P: Bouche grande ouverte, puis lèvres qui s'arrondissent.
+M: now|naʊ;house|haʊs;about|əˈbaʊt;down|daʊn;out|aʊt;cloud|klaʊd;account|əˈkaʊnt
+F: The network is down now.
+F: How about going out?
+C: Oppose now /naʊ/ et know /nəʊ/.
+# ia|Diphtongues|/ɪə/|Le son de here
+E: De /ɪ/ vers le schwa. Beaucoup de Britanniques disent aujourd'hui un seul son long, /ɪː/ : les deux sont corrects.
+P: Commence sur un i court, puis relâche. Pas de r.
+M: here|hɪə;near|nɪə;year|jɪə;beer|bɪə;clear|klɪə;idea|aɪˈdɪə;engineer|ˌendʒɪˈnɪə
+F: The engineer is here.
+F: It's a clear idea.
+C: Oppose here /hɪə/ et hair /heə/.
+# ea|Diphtongues|/eə/|Le son de hair
+E: De è vers le schwa. En anglais contemporain, on entend presque toujours un è long, /ɛː/ : c'est la forme à adopter.
+P: Dis un è, tiens-le, sans r.
+M: hair|heə;where|weə;care|keə;there|ðeə;share|ʃeə;repair|rɪˈpeə;chair|tʃeə
+F: Where's the chair?
+F: We share the repair costs.
+C: Tiens le son une seconde, sans bouger la mâchoire.
+# ua|Diphtongues|/ʊə/|Le son de tour
+E: En voie de disparition : sure, poor et your se prononcent le plus souvent avec /ɔː/. Apprends à reconnaître /ʊə/, mais utilise /ɔː/ dans les mots courants.
+P: Pour /ʊə/ : « ou » bref puis schwa. Pour la forme moderne : o long.
+M: tour|tʊə;sure|ʃɔː;poor|pɔː;Europe|ˈjʊərəp;secure|sɪˈkjʊə;plural|ˈplʊərəl;during|ˈdjʊərɪŋ
+F: I'm not sure about the tour.
+F: Is the network secure?
+C: Écoute plusieurs fois sure et secure, puis choisis une forme et garde-la.
+# th|Consonnes|/θ/|Le th sourd de think
+E: Ni s, ni f, ni t. Dire « sink » pour think change le sens (couler, évier).
+P: Place le bout de la langue entre les dents et souffle doucement. Pas de vibration.
+M: think|θɪŋk;three|θriː;thank|θæŋk;month|mʌnθ;both|bəʊθ;health|helθ;authentication|ɔːˌθentɪˈkeɪʃn
+F: I think it's the third month.
+F: Thank you both for everything.
+C: Devant un miroir, tu dois voir le bout de ta langue. Alterne sink et think dix fois.
+# dh|Consonnes|/ð/|Le th sonore de this
+E: Même position que /θ/, mais la gorge vibre. Ni z, ni d. Il est partout : the, this, they, with.
+P: Langue entre les dents, fais vibrer la voix.
+M: this|ðɪs;the|ðə;they|ðeɪ;mother|ˈmʌðə;with|wɪð;other|ˈʌðə;weather|ˈweðə
+F: This is the other one.
+F: They go there with their mother.
+C: Pose la main sur ta gorge : elle doit vibrer. Alterne zen et then.
+# sh|Consonnes|/ʃ/|Le sh de ship
+E: Le « ch » français de « chat ». Il s'écrit sh, mais aussi ti (station), ci (special) et ch dans machine.
+P: Lèvres légèrement avancées, souffle continu.
+M: ship|ʃɪp;shop|ʃɒp;station|ˈsteɪʃn;special|ˈspeʃl;machine|məˈʃiːn;wash|wɒʃ;connection|kəˈnekʃn
+F: She shops near the station.
+F: Check the machine's connection.
+C: La terminaison -tion se dit /ʃn/, jamais « sion ». Répète station, connection, solution.
+# zh|Consonnes|/ʒ/|Le son de vision
+E: Le « j » français de « je ». Rare en anglais, jamais au début des mots courants.
+P: Comme /ʃ/, avec la voix.
+M: vision|ˈvɪʒn;usually|ˈjuːʒuəli;measure|ˈmeʒə;television|ˈtelɪvɪʒn;decision|dɪˈsɪʒn;pleasure|ˈpleʒə
+F: I usually watch television.
+F: It was a difficult decision.
+C: Attention : job commence par /dʒ/ et non par /ʒ/.
+# ch|Consonnes|/tʃ/|Le ch de chair
+E: Un t suivi de « ch ». Le francophone oublie souvent le t et dit share au lieu de chair.
+P: Bloque l'air avec la langue, puis relâche en « ch ».
+M: chair|tʃeə;cheap|tʃiːp;watch|wɒtʃ;question|ˈkwestʃən;future|ˈfjuːtʃə;switch|swɪtʃ;check|tʃek
+F: Which chair is cheaper?
+F: Check the switch.
+C: Alterne share /ʃ/ et chair /tʃ/ dix fois. Le second claque.
+# j|Consonnes|/dʒ/|Le j de job
+E: Un d suivi de « j ». Il s'écrit j, g ou dge.
+P: Bloque l'air, puis relâche en « j », avec la voix.
+M: job|dʒɒb;just|dʒʌst;manager|ˈmænɪdʒə;bridge|brɪdʒ;project|ˈprɒdʒekt;message|ˈmesɪdʒ;engine|ˈendʒɪn
+F: The manager has a big project.
+F: I just got a message.
+C: Dis « djob » et non « job » à la française.
+# ng|Consonnes|/ŋ/|Le ng de sing
+E: Comme la fin de « parking » en français. On n'entend pas de g à la fin : singing se dit /ˈsɪŋɪŋ/.
+P: L'arrière de la langue touche le palais, l'air sort par le nez.
+M: sing|sɪŋ;long|lɒŋ;working|ˈwɜːkɪŋ;thing|θɪŋ;thinking|ˈθɪŋkɪŋ;meeting|ˈmiːtɪŋ;bank|bæŋk
+F: I'm working all morning.
+F: We're having a long meeting.
+C: Tiens le son deux secondes : working... sans laisser échapper de g.
+# r|Consonnes|/r/|Le r de red
+E: Rien à voir avec le r français, qui racle la gorge. Ici, la langue ne touche rien. À la fin d'un mot ou devant une consonne, le r est muet.
+P: Recule le bout de la langue vers le palais sans le toucher, et arrondis un peu les lèvres.
+M: red|red;right|raɪt;really|ˈrɪəli;around|əˈraʊnd;problem|ˈprɒbləm;try|traɪ;restart|ˌriːˈstɑːt
+F: The red car is really fast.
+F: Try to restart the router.
+C: Commence par « ou » puis glisse : ou-red, ou-right. Garde la gorge détendue.
+# h|Consonnes|/h/|Le h de house
+E: Le h s'entend. L'oublier change le sens : hair devient air. Il est muet dans hour, honest, honour et heir. N'en ajoute pas devant une voyelle.
+P: Souffle doucement, comme pour faire de la buée sur une vitre.
+M: house|haʊs;happy|ˈhæpi;help|help;here|hɪə;behind|bɪˈhaɪnd;hour|ˈaʊə;honest|ˈɒnɪst
+F: He's happy to help.
+F: I had half an hour at home.
+C: Place ta main devant ta bouche : tu dois sentir l'air sur he, his, home, mais pas sur hour.
+# w|Consonnes|/w/|Le w de water
+E: Comme le « ou » de « oui ». Ce n'est jamais un v.
+P: Lèvres bien rondes, puis ouverture rapide. Les dents ne touchent pas la lèvre.
+M: water|ˈwɔːtə;we|wiː;work|wɜːk;where|weə;one|wʌn;quick|kwɪk;software|ˈsɒftweə
+F: We were at work on Wednesday.
+F: Where is the water?
+C: Alterne vest et west, vine et wine.
+# vv|Consonnes|/v/|Le v de very
+E: Comme le v français, avec une vraie vibration. À la fin d'un mot, garde-le : live, save, have.
+P: Dents du haut sur la lèvre du bas, avec la voix.
+M: very|ˈveri;video|ˈvɪdiəʊ;have|hæv;save|seɪv;never|ˈnevə;server|ˈsɜːvə;device|dɪˈvaɪs
+F: I have never saved the video.
+F: It's a very old device.
+C: Oppose save /seɪv/ et safe /seɪf/ : allonge la voyelle de save.
+# f|Consonnes|/f/|Le f de phone
+E: Comme le f français. Il s'écrit aussi ph, et gh dans enough, laugh et cough.
+P: Dents du haut sur la lèvre du bas, souffle sans voix.
+M: phone|fəʊn;file|faɪl;enough|ɪˈnʌf;laugh|lɑːf;coffee|ˈkɒfi;off|ɒf;firewall|ˈfaɪəwɔːl
+F: I've had enough coffee.
+F: Turn off the phone first.
+C: Oppose off /ɒf/ et of /əv/ : deux sons différents.
+# nonrhotic|Accent britannique|ca(r)|Le r non rhotique
+E: En anglais britannique standard, le r ne se prononce que devant une voyelle. Car, work, server et computer finissent sans r.
+P: Allonge la voyelle à la place du r.
+M: car|kɑː;work|wɜːk;server|ˈsɜːvə;four|fɔː;hard|hɑːd;number|ˈnʌmbə;Thursday|ˈθɜːzdeɪ
+F: The server is under the board.
+F: Park your car over there.
+C: Lis la phrase en remplaçant chaque r muet par un allongement.
+# linkingr|Accent britannique|ca(r)‿is|Le linking r
+E: Si le mot suivant commence par une voyelle, le r final revient pour lier : far away /fɑːr əˈweɪ/, the car is /kɑːr ɪz/.
+P: Enchaîne sans pause. Le r appartient au mot suivant : fa-raway.
+M: far away|fɑːr əˈweɪ;four eggs|fɔːr eɡz;here is|hɪər ɪz;for example|fər ɪɡˈzɑːmpl;after all|ˌɑːftər ˈɔːl
+F: The car is far away.
+F: Here are four apples.
+C: Compare four books (sans r) et four eggs (avec r).
+# intonation|Accent britannique|↘ ↗|L'intonation
+E: La voix descend dans une affirmation et dans une question en wh-. Elle monte dans une question fermée (oui ou non) et dans une énumération, sauf le dernier élément.
+P: Fais varier ta voix plus qu'en français, surtout sur le dernier mot important.
+M: really|ˈrɪəli;ready|ˈredi;coffee|ˈkɒfi;tomorrow|təˈmɒrəʊ;please|pliːz
+F: Where do you work?
+F: Are you ready?
+F: I'd like tea, toast and jam.
+C: Dis really d'abord en montant (surprise), puis en descendant (confirmation).
+# rhythm|Accent britannique|● · ●|Le rythme de la phrase
+E: L'anglais est rythmé par les mots importants (noms, verbes, adjectifs). Les petits mots (to, of, and, for, can) sont réduits avec un schwa.
+P: Tape un battement régulier sur les mots forts et glisse les autres entre deux.
+M: and|ən;of|əv;to|tə;for|fə;can|kən;was|wəz;them|ðəm
+F: I want to go to the bank.
+F: She can come for a cup of tea.
+F: He was at work from nine to five.
+C: Dis seulement want, go, bank en rythme. Ajoute ensuite les petits mots sans ralentir.
+# contractions|Accent britannique|I'm|Les contractions
+E: À l'oral, ne pas contracter sonne raide ou insistant. I'm, you're, it's, don't, I've, she'll, wouldn't sont la norme.
+P: Une seule syllabe pour I'm, you're et they've.
+M: I'm|aɪm;you're|jɔː;they've|ðeɪv;don't|dəʊnt;won't|wəʊnt;I'll|aɪl;couldn't|ˈkʊdnt
+F: I'm sure they've finished.
+F: We'd like it, but we can't.
+C: Lis une phrase non contractée, puis contracte tout ce qui peut l'être.
+# connected|Accent britannique|an‿apple|L'enchaînement des mots
+E: La consonne finale se lie à la voyelle suivante : turn it off se dit « tur-ni-toff ». Entre deux consonnes, t et d disparaissent souvent : next day, first time.
+P: Ne laisse aucun silence entre les mots d'un même groupe.
+M: turn it off|ˌtɜːn ɪt ˈɒf;an apple|ən ˈæpl;next day|neks ˈdeɪ;first of all|ˌfɜːst əv ˈɔːl;pick it up|ˌpɪk ɪt ˈʌp
+F: Turn it off and pick it up.
+F: First of all, have a look at it.
+C: Lis le groupe à l'envers : off, it off, turn it off.

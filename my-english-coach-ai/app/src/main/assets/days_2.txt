@@ -1,0 +1,602 @@
+# 31|Organiser son temps|Situer précisément des événements dans le temps.
+S: Décris ton emploi du temps idéal. Explique quand tu es le plus efficace et pourquoi.
+W: Écris un paragraphe sur la façon dont tu organises ta semaine.
+L: A busy diary
+A: Shall we meet on Monday morning?
+B: I'm afraid I'm busy until noon. What about in the afternoon?
+A: I finish at four, and I have to pick up the children by half past.
+B: Then let's say two o'clock.
+Q: Until when is he busy?|Noon|Two o'clock|Four o'clock
+Q: When will they meet?|At two|At four|In the morning
+V: schedule|ˈʃedjuːl|planning|My schedule is full this week.
+V: until|ʌnˈtɪl|jusqu'à|The shop is open until eight.
+V: during|ˈdjʊərɪŋ|pendant|Don't speak during the film.
+V: to pick up|tə ˈpɪk ˈʌp|aller chercher, ramasser|I'll pick you up at six.
+V: to spend|tə ˈspend|passer (temps), dépenser|I spend an hour a day on English.
+V: to waste|tə ˈweɪst|gaspiller|Don't waste your time.
+V: to save|tə ˈseɪv|économiser, enregistrer|This trick saves time.
+V: on time|ˌɒn ˈtaɪm|à l'heure|The train was on time.
+V: deadline|ˈdedlaɪn|date limite|The deadline is Friday.
+V: to plan|tə ˈplæn|planifier|We need to plan the week.
+# 32|Une journée chargée|Raconter une journée difficile avec des détails.
+S: Raconte la journée la plus chargée de ton mois. Donne l'ordre des événements.
+W: Décris une journée stressante et ce que tu as fait pour te détendre.
+L: What a day
+A: You won't believe my day. First, the alarm didn't go off.
+B: Oh dear. Were you late?
+A: By an hour. Then I spilt coffee on my laptop.
+B: Is it still working?
+A: Just about. I need a holiday.
+Q: What happened first?|The alarm didn't go off|He spilt coffee|He missed the bus
+Q: What about the laptop?|It still works|It is completely broken|It was stolen
+V: alarm|əˈlɑːm|réveil, alarme|I set my alarm for six.
+V: to go off|tə ˌɡəʊ ˈɒf|sonner, se déclencher|The alarm went off at six.
+V: to spill|tə ˈspɪl|renverser|I spilt my tea.
+V: laptop|ˈlæptɒp|ordinateur portable|My laptop is very slow.
+V: stressful|ˈstresfəl|stressant|It was a stressful day.
+V: to relax|tə rɪˈlæks|se détendre|I relax by listening to music.
+V: suddenly|ˈsʌdənli|soudain|Suddenly, the lights went out.
+V: finally|ˈfaɪnəli|enfin, finalement|We finally got home.
+V: to need|tə ˈniːd|avoir besoin de|I need a break.
+V: break|breɪk|pause|Let's take a break.
+# 33|Se déplacer|Parler des trajets et des transports.
+S: Compare deux façons d'aller au travail. Parle des problèmes de transport dans ta ville.
+W: Écris à la mairie pour proposer une amélioration des transports.
+L: The Underground
+A: How do I get to Camden from here?
+B: Take the Northern line from Bank. It's about six stops.
+A: Do I need to change?
+B: No, it's direct. But check the front of the train, because the line splits.
+Q: Which line should she take?|The Northern line|The Central line|The Victoria line
+Q: Does she have to change?|No, it is direct|Yes, once|Yes, twice
+V: underground|ˌʌndəˈɡraʊnd|métro|I take the Underground to work.
+V: journey|ˈdʒɜːni|trajet|The journey takes an hour.
+V: to commute|tə kəˈmjuːt|faire la navette|She commutes from Reading.
+V: platform|ˈplætfɔːm|quai|The train leaves from platform two.
+V: passenger|ˈpæsɪndʒə|passager|Passengers must wait here.
+V: to cross|tə ˈkrɒs|traverser|Look before you cross.
+V: through|θruː|à travers|We drove through the tunnel.
+V: towards|təˈwɔːdz|vers|He walked towards me.
+V: fare|feə|tarif (transport)|Bus fares have gone up.
+V: delay|dɪˈleɪ|retard|There's a delay of ten minutes.
+# 34|Décrire un lieu|Situer les choses avec précision.
+S: Décris ton bureau ou une pièce en détail, pour que le professeur puisse la dessiner.
+W: Décris un lieu que tu aimes, de l'entrée jusqu'au fond.
+L: Where's the meeting room?
+A: I'm looking for the meeting room.
+B: Go along the corridor, past the lift, and it's the second door on your right.
+A: Is it the one next to the kitchen?
+B: No, that's the store room. It's between the kitchen and the stairs.
+Q: Which door is it?|The second on the right|The first on the left|The second on the left
+Q: What is next to the kitchen, according to the man?|The store room|The lift|The office
+V: corridor|ˈkɒrɪdɔː|couloir|The lift is at the end of the corridor.
+V: lift|lɪft|ascenseur|The lift is out of order.
+V: stairs|steəz|escaliers|Take the stairs, it's healthier.
+V: floor|flɔː|étage, sol|We're on the second floor.
+V: ceiling|ˈsiːlɪŋ|plafond|The ceiling is very high.
+V: shelf|ʃelf|étagère|The folder is on the top shelf.
+V: between|bɪˈtwiːn|entre|It's between the bank and the café.
+V: behind|bɪˈhaɪnd|derrière|The car park is behind the building.
+V: above|əˈbʌv|au-dessus de|The clock is above the door.
+V: building|ˈbɪldɪŋ|bâtiment|It's a modern building.
+# 35|Comparer|Comparer deux choses ou deux lieux.
+S: Compare la vie en ville et la vie à la campagne. Laquelle préfères-tu ?
+W: Compare deux téléphones ou deux ordinateurs que tu connais.
+L: City or country?
+A: Do you prefer living in the country?
+B: Yes, it's much quieter, and the air is cleaner.
+A: But isn't it more boring?
+B: A bit, but houses are cheaper and people are friendlier.
+Q: What does she say about the air?|It is cleaner|It is colder|It is worse
+Q: What does she admit?|The country is a bit boring|Houses are expensive|People are unfriendly
+V: countryside|ˈkʌntrɪsaɪd|campagne|The countryside is beautiful in spring.
+V: village|ˈvɪlɪdʒ|village|They live in a small village.
+V: boring|ˈbɔːrɪŋ|ennuyeux|The film was boring.
+V: exciting|ɪkˈsaɪtɪŋ|passionnant|It's an exciting project.
+V: clean|kliːn|propre|The streets are clean.
+V: dirty|ˈdɜːti|sale|My shoes are dirty.
+V: crowded|ˈkraʊdɪd|bondé|The Tube was crowded.
+V: to prefer|tə prɪˈfɜː|préférer|I prefer tea to coffee.
+V: farm|fɑːm|ferme|We bought eggs at the farm.
+V: neighbour|ˈneɪbə|voisin|Our neighbours are noisy.
+# 36|Les gens|Décrire le physique et le caractère.
+S: Décris une personne que tu admires : son apparence, son caractère, ce qu'elle a fait.
+W: Fais le portrait d'un collègue ou d'un ami.
+L: The new manager
+A: Have you met the new manager?
+B: Yes, this morning. She's tall, with short grey hair.
+A: What's she like?
+B: She's quite strict, but fair. And she's got a good sense of humour.
+Q: What does she look like?|Tall with short grey hair|Small with long hair|Tall with long black hair
+Q: What is her character?|Strict but fair|Lazy but kind|Shy and quiet
+V: tall|tɔːl|grand (taille)|He's taller than his father.
+V: hair|heə|cheveux|She has long hair.
+V: kind|kaɪnd|gentil|That's very kind of you.
+V: strict|strɪkt|strict|My parents were strict.
+V: fair|feə|juste, équitable|That's a fair price.
+V: lazy|ˈleɪzi|paresseux|I feel lazy today.
+V: honest|ˈɒnɪst|honnête|To be honest, I don't like it.
+V: hard-working|ˌhɑːd ˈwɜːkɪŋ|travailleur|She's a hard-working student.
+V: to look like|tə ˈlʊk ˈlaɪk|ressembler à|You look like your sister.
+V: funny|ˈfʌni|drôle|He told a funny story.
+# 37|Le meilleur et le pire|Donner des superlatifs et des recommandations.
+S: Recommande au professeur le meilleur restaurant, le plus bel endroit et la pire chose à faire dans ta région.
+W: Écris un avis en ligne sur un restaurant ou un hôtel.
+L: The best curry in town
+A: Where can I get a good curry?
+B: The Spice Garden. It's the best in town.
+A: Is it expensive?
+B: It's not the cheapest, but it's worth it. Book a table, though. It's the busiest place on a Friday.
+Q: What does he say about the price?|It isn't the cheapest, but it's worth it|It is very cheap|It is too expensive
+Q: What should she do?|Book a table|Go on Friday|Order a takeaway
+V: to recommend|tə ˌrekəˈmend|recommander|Can you recommend a hotel?
+V: worth|wɜːθ|qui vaut (la peine)|The museum is worth a visit.
+V: to book|tə ˈbʊk|réserver|I'd like to book a room.
+V: review|rɪˈvjuː|avis, critique|I read the reviews first.
+V: quality|ˈkwɒlɪti|qualité|The quality is excellent.
+V: service|ˈsɜːvɪs|service|The service was slow.
+V: terrible|ˈterɪbəl|affreux|The food was terrible.
+V: popular|ˈpɒpjʊlə|populaire|It's a popular place.
+V: spicy|ˈspaɪsi|épicé|This curry is very spicy.
+V: taste|teɪst|goût|I like the taste of ginger.
+# 38|Faire un choix|Peser le pour et le contre.
+S: Tu hésites entre deux offres d'emploi. Explique les avantages et les inconvénients de chacune.
+W: Écris un paragraphe : vaut-il mieux louer ou acheter son logement ?
+L: Which one?
+A: So, which flat do you prefer?
+B: The first one is as big as the second, but it isn't as bright.
+A: The second is more expensive, though.
+B: True. But it's closer to work, so we'll save on transport.
+Q: What is the advantage of the second flat?|It is brighter and closer to work|It is cheaper|It is bigger
+Q: How will they save money?|On transport|On heating|On food
+V: choice|tʃɔɪs|choix|It was a difficult choice.
+V: to choose|tə ˈtʃuːz|choisir|I can't choose between them.
+V: advantage|ədˈvɑːntɪdʒ|avantage|The main advantage is the price.
+V: drawback|ˈdrɔːbæk|inconvénient|The only drawback is the noise.
+V: rent|rent|loyer|The rent is due on Monday.
+V: to rent|tə ˈrent|louer|We rent a small flat.
+V: salary|ˈsæləri|salaire|The salary is good.
+V: although|ɔːlˈðəʊ|bien que|Although it's small, I like it.
+V: decision|dɪˈsɪʒən|décision|We have to make a decision.
+V: to agree|tʊ əˈɡriː|être d'accord|I agree with you.
+# 39|Raconter une scène|Planter le décor au passé.
+S: Raconte ce que tu faisais quand un événement surprenant s'est produit.
+W: Écris le début d'une histoire : où, quand, que faisaient les gens ?
+L: When the lights went out
+A: What were you doing when the lights went out?
+B: I was having a shower! It was pitch black.
+A: I was cooking. I burnt the rice looking for a torch.
+B: It lasted two hours in our street.
+Q: What was she doing?|Having a shower|Cooking|Sleeping
+Q: What was the man looking for?|A torch|The rice|His phone
+V: torch|tɔːtʃ|lampe de poche|Have you got a torch?
+V: dark|dɑːk|sombre, obscurité|It gets dark early in winter.
+V: to burn|tə ˈbɜːn|brûler|I burnt the toast.
+V: power cut|ˈpaʊə kʌt|panne de courant|We had a power cut last night.
+V: to last|tə ˈlɑːst|durer|The film lasts two hours.
+V: noise|nɔɪz|bruit|What was that noise?
+V: to shout|tə ˈʃaʊt|crier|There's no need to shout.
+V: afraid|əˈfreɪd|qui a peur|I'm afraid of spiders.
+V: candle|ˈkændəl|bougie|Light a candle.
+V: while|waɪl|pendant que|I read while she cooked.
+# 40|Une anecdote|Raconter une histoire courte et vivante.
+S: Raconte une anecdote drôle ou gênante. Mets du rythme et une chute.
+W: Écris ton anecdote en huit phrases environ.
+L: The wrong wedding
+A: I once went to the wrong wedding.
+B: You're joking! How?
+A: There were two in the same hotel. I was talking to people for half an hour before I noticed.
+B: What did you do?
+A: I finished my champagne and left quietly.
+Q: Why did he make the mistake?|There were two weddings in the hotel|He had the wrong date|He was in the wrong town
+Q: What did he do in the end?|He left quietly|He stayed all night|He made a speech
+V: wedding|ˈwedɪŋ|mariage (fête)|Their wedding is in June.
+V: to joke|tə ˈdʒəʊk|plaisanter|I'm only joking.
+V: to notice|tə ˈnəʊtɪs|remarquer|I didn't notice the sign.
+V: embarrassing|ɪmˈbærəsɪŋ|gênant|It was so embarrassing.
+V: to laugh|tə ˈlɑːf|rire|Everybody laughed.
+V: once|wʌns|une fois|I once met a famous actor.
+V: strange|streɪndʒ|étrange|I heard a strange noise.
+V: to realise|tə ˈrɪəlaɪz|se rendre compte|I realised it was late.
+V: surprised|səˈpraɪzd|surpris|I was surprised to see him.
+V: to pretend|tə prɪˈtend|faire semblant|He pretended to be asleep.
+# 41|Les expériences|Parler de ce que tu as déjà fait.
+S: Parle des expériences de ta vie : as-tu déjà..., n'as-tu jamais... ? Interroge aussi le professeur.
+W: Écris huit phrases avec I have... ou I have never...
+L: Have you ever...?
+A: Have you ever been to Ireland?
+B: Yes, twice. Have you?
+A: No, never. But I've always wanted to go.
+B: You should. I've never seen such green hills.
+Q: How many times has he been to Ireland?|Twice|Once|Never
+Q: What does he say about the hills?|They are very green|They are too high|They are far away
+V: ever|ˈevə|déjà, jamais (question)|Have you ever tried sushi?
+V: already|ɔːlˈredi|déjà|I've already eaten.
+V: yet|jet|encore (négation), déjà|I haven't finished yet.
+V: just|dʒʌst|juste, venir de|She has just left.
+V: experience|ɪkˈspɪəriəns|expérience|It was a great experience.
+V: abroad|əˈbrɔːd|à l'étranger|He works abroad.
+V: hill|hɪl|colline|The house is on a hill.
+V: to climb|tə ˈklaɪm|grimper|We climbed to the top.
+V: adventure|ədˈventʃə|aventure|Life is an adventure.
+V: foreign|ˈfɒrən|étranger|She speaks two foreign languages.
+# 42|Parcours de vie|Présenter ton parcours et tes réussites.
+S: Présente ton parcours : études, emplois, moments clés. Dis ce dont tu es fier.
+W: Écris un résumé de ton parcours professionnel (huit phrases).
+L: A change of career
+A: So you've worked in IT for ten years?
+B: Yes, but I started out as a chef.
+A: Really? Why did you change?
+B: I wanted regular hours. I did an evening course and got my first IT job in 2015.
+Q: What was his first job?|A chef|A teacher|A driver
+Q: Why did he change?|He wanted regular hours|He wanted more money|He was ill
+V: career|kəˈrɪə|carrière|She has had a brilliant career.
+V: degree|dɪˈɡriː|diplôme universitaire|He has a degree in physics.
+V: skill|skɪl|compétence|Listening is a useful skill.
+V: to achieve|tʊ əˈtʃiːv|accomplir|We achieved our goal.
+V: proud|praʊd|fier|I'm proud of my team.
+V: to succeed|tə səkˈsiːd|réussir|She succeeded at last.
+V: to fail|tə ˈfeɪl|échouer|He failed his driving test.
+V: training|ˈtreɪnɪŋ|formation|I'm doing some training this week.
+V: goal|ɡəʊl|but, objectif|My goal is to speak fluently.
+V: background|ˈbækɡraʊnd|parcours, origine|What's your background?
+# 43|Nouvelles récentes|Annoncer et commenter une nouvelle.
+S: Annonce trois nouvelles récentes te concernant. Réagis à celles du professeur.
+W: Écris un message à un ami pour lui donner de tes nouvelles.
+L: Good news
+A: Guess what! I've passed my driving test.
+B: Congratulations! When did you take it?
+A: This morning. I failed twice before, so I can't believe it.
+B: Well done. You can drive me to work now.
+Q: When did she take the test?|This morning|Yesterday|Last week
+Q: How many times had she failed?|Twice|Once|Never
+V: news|njuːz|nouvelles|I've got some good news.
+V: congratulations|kənˌɡrætʃuˈleɪʃənz|félicitations|Congratulations on your new job!
+V: to guess|tə ˈɡes|deviner|Guess who I saw today.
+V: to pass|tə ˈpɑːs|réussir (examen)|I passed the exam.
+V: recently|ˈriːsəntli|récemment|Have you seen her recently?
+V: to move house|tə ˈmuːv ˈhaʊs|déménager|We're moving house in May.
+V: baby|ˈbeɪbi|bébé|They've had a baby.
+V: to hear|tə ˈhɪə|entendre|Did you hear that?
+V: wonderful|ˈwʌndəfəl|merveilleux|What wonderful news!
+V: to celebrate|tə ˈseləbreɪt|fêter|Let's celebrate tonight.
+# 44|Garder le contact|Entretenir une relation à distance.
+S: Tu retrouves un ancien ami au téléphone. Demande de ses nouvelles et raconte ce qui a changé.
+W: Écris à un ancien collègue perdu de vue pour reprendre contact.
+L: Long time no see
+A: Sam! I haven't seen you for ages.
+B: I know! It must be five years. How have you been?
+A: Very well. I've moved to Bristol and I've started my own business.
+B: That's brilliant. We must have a proper chat.
+Q: How long is it since they met?|About five years|About five months|Ten years
+Q: What has she started?|Her own business|A new course|A family
+V: to keep in touch|tə ˈkiːp ɪn ˈtʌtʃ|garder le contact|Let's keep in touch.
+V: ages|ˈeɪdʒɪz|une éternité|I haven't eaten there for ages.
+V: business|ˈbɪznəs|entreprise, affaires|He runs a small business.
+V: brilliant|ˈbrɪliənt|génial|That's a brilliant idea.
+V: proper|ˈprɒpə|vrai, convenable|I need a proper meal.
+V: chat|tʃæt|discussion|We had a nice chat.
+V: to reply|tə rɪˈplaɪ|répondre|She replied immediately.
+V: message|ˈmesɪdʒ|message|I got your message.
+V: since|sɪns|depuis (point de départ)|I've lived here since May.
+V: relationship|rɪˈleɪʃənʃɪp|relation|They have a good relationship.
+# 45|Depuis longtemps|Parler de durées avec for et since.
+S: Parle de choses que tu fais depuis longtemps : ton métier, ton logement, tes amitiés, l'anglais.
+W: Écris six phrases avec for et since sur ta vie.
+L: How long have you been here?
+A: How long have you lived in Manchester?
+B: Since 2018. So for quite a few years now.
+A: And how long have you known Peter?
+B: Since university. He was my flatmate.
+Q: When did she move to Manchester?|In 2018|In 2008|Last year
+Q: How did she meet Peter?|They shared a flat|They worked together|They are cousins
+V: flatmate|ˈflætmeɪt|colocataire|My flatmate is from Spain.
+V: university|ˌjuːnɪˈvɜːsɪti|université|I studied at university.
+V: several|ˈsevrəl|plusieurs|I've been there several times.
+V: to belong|tə bɪˈlɒŋ|appartenir|This pen belongs to me.
+V: to own|tʊ ˈəʊn|posséder|They own two houses.
+V: to trust|tə ˈtrʌst|faire confiance à|I trust my doctor.
+V: lifetime|ˈlaɪftaɪm|vie entière|It's the trip of a lifetime.
+V: century|ˈsentʃəri|siècle|The church is from the twelfth century.
+V: to grow up|tə ˈɡrəʊ ˈʌp|grandir|I grew up in Lyon.
+V: childhood|ˈtʃaɪldhʊd|enfance|I had a happy childhood.
+# 46|Santé et forme|Parler de tes habitudes de vie et donner des conseils.
+S: Parle de ton mode de vie : sommeil, sport, alimentation. Donne trois conseils au professeur.
+W: Écris un article court : trois habitudes pour rester en forme.
+L: Getting fit
+A: You look well. What have you changed?
+B: I've been going to the gym, and I've given up sugar.
+A: Isn't that hard?
+B: The first week was awful. But I sleep much better now.
+Q: What has he given up?|Sugar|Coffee|Meat
+Q: What is the result?|He sleeps better|He is hungry|He is tired
+V: gym|dʒɪm|salle de sport|I go to the gym twice a week.
+V: fit|fɪt|en forme|She's very fit for her age.
+V: to give up|tə ˈɡɪv ˈʌp|abandonner, arrêter|He gave up smoking.
+V: sugar|ˈʃʊɡə|sucre|No sugar for me, thanks.
+V: diet|daɪət|alimentation, régime|I need a balanced diet.
+V: to lose weight|tə ˈluːz ˈweɪt|perdre du poids|He's trying to lose weight.
+V: to avoid|tʊ əˈvɔɪd|éviter|Avoid fatty food.
+V: advice|ədˈvaɪs|conseils|Can I give you some advice?
+V: habit|ˈhæbɪt|habitude|It's a bad habit.
+V: awful|ˈɔːfəl|horrible|The smell is awful.
+# 47|Relier ses idées|Enchaîner les phrases avec des connecteurs.
+S: Donne ton avis sur le télétravail en reliant tes idées : because, so, however, although.
+W: Écris un paragraphe argumenté de huit phrases avec au moins cinq connecteurs.
+L: Working from home
+A: Do you think working from home is a good thing?
+B: On the whole, yes, because you save time. However, it can be lonely.
+A: So what's the ideal solution?
+B: Perhaps two days at home. That way, you still see your colleagues.
+Q: What problem does she mention?|It can be lonely|It is expensive|It is slow
+Q: What is her ideal solution?|Two days at home|Five days at home|No days at home
+V: because|bɪˈkɒz|parce que|I stayed because of the rain.
+V: however|haʊˈevə|cependant|It's old. However, it works.
+V: therefore|ˈðeəfɔː|par conséquent|It was late; therefore, we left.
+V: instead|ɪnˈsted|à la place|Let's walk instead.
+V: for example|fər ɪɡˈzɑːmpəl|par exemple|Try something new, for example yoga.
+V: lonely|ˈləʊnli|seul, isolé|He felt lonely in London.
+V: solution|səˈluːʃən|solution|There's a simple solution.
+V: perhaps|pəˈhæps|peut-être|Perhaps you're right.
+V: reason|ˈriːzən|raison|There are two reasons for this.
+V: colleague|ˈkɒliːɡ|collègue|My colleagues are great.
+# 48|Donner son avis|Exprimer une opinion nuancée.
+S: Débat : les réseaux sociaux font-ils plus de mal que de bien ? Donne ton avis et réponds aux objections.
+W: Rédige ton opinion sur les réseaux sociaux : thèse, deux arguments, conclusion.
+L: I see your point
+A: In my opinion, children shouldn't have smartphones.
+B: I see your point, but they're useful in an emergency.
+A: A simple phone would be enough for that.
+B: That's true. I suppose it depends on the age.
+Q: What does the woman think?|Children shouldn't have smartphones|All children need smartphones|Phones are too expensive
+Q: How does the man answer?|He partly agrees|He strongly disagrees|He gets angry
+V: opinion|əˈpɪniən|opinion|In my opinion, it's a mistake.
+V: point|pɔɪnt|argument, point|That's a good point.
+V: to suppose|tə səˈpəʊz|supposer|I suppose so.
+V: to depend on|tə dɪˈpend ˈɒn|dépendre de|It depends on the weather.
+V: useful|ˈjuːsfəl|utile|This app is useful.
+V: useless|ˈjuːsləs|inutile|This map is useless.
+V: emergency|ɪˈmɜːdʒənsi|urgence|Call this number in an emergency.
+V: to disagree|tə ˌdɪsəˈɡriː|ne pas être d'accord|I'm afraid I disagree.
+V: society|səˈsaɪəti|société|Society is changing fast.
+V: issue|ˈɪʃuː|problème, question|It's a sensitive issue.
+# 49|Règles et obligations|Dire ce qui est obligatoire, interdit ou conseillé.
+S: Explique les règles de ton lieu de travail à un nouveau collègue.
+W: Écris les cinq règles d'or de ton bureau.
+L: House rules
+A: Are there any rules I should know about?
+B: You mustn't smoke inside, and you have to lock the front door at night.
+A: Do I have to pay for the washing machine?
+B: No, you don't have to. It's included.
+Q: What is forbidden?|Smoking inside|Having guests|Cooking at night
+Q: What about the washing machine?|It is free to use|It costs extra|It is broken
+V: rule|ruːl|règle|It's against the rules.
+V: to allow|tʊ əˈlaʊ|autoriser|Dogs are not allowed.
+V: forbidden|fəˈbɪdən|interdit|Smoking is forbidden here.
+V: to smoke|tə ˈsməʊk|fumer|He doesn't smoke.
+V: law|lɔː|loi|It's against the law.
+V: included|ɪnˈkluːdɪd|inclus|Breakfast is included.
+V: to follow|tə ˈfɒləʊ|suivre|Please follow the instructions.
+V: to respect|tə rɪˈspekt|respecter|We respect each other.
+V: fine|faɪn|amende|I got a parking fine.
+V: sign|saɪn|panneau, signe|Read the sign on the door.
+# 50|Conseils utiles|Donner un conseil avec tact.
+S: Le professeur te confie des problèmes. Donne-lui des conseils avec should, could et why don't you.
+W: Un ami n'arrive pas à dormir. Écris-lui un message avec quatre conseils.
+L: You should talk to her
+A: My boss keeps giving me extra work.
+B: Have you told her how you feel?
+A: No, I don't want to seem lazy.
+B: You should talk to her. Why don't you make a list of your tasks first?
+Q: What is the man's problem?|He has too much work|He has no work|He is lazy
+Q: What does she suggest first?|Making a list of tasks|Looking for another job|Writing an email
+V: boss|bɒs|chef, patron|My boss is on leave.
+V: to suggest|tə səˈdʒest|suggérer|I suggest a short break.
+V: list|lɪst|liste|Make a list before you go.
+V: task|tɑːsk|tâche|This task takes an hour.
+V: to solve|tə ˈsɒlv|résoudre|We solved the problem.
+V: to seem|tə ˈsiːm|sembler|You seem worried.
+V: extra|ˈekstrə|supplémentaire|I did two extra hours.
+V: pressure|ˈpreʃə|pression|She works well under pressure.
+V: to complain|tə kəmˈpleɪn|se plaindre|He never complains.
+V: calm|kɑːm|calme, serein|Try to stay calm.
+# 51|Si...|Parler de conditions réelles.
+S: Parle de ce que tu feras si certaines choses arrivent : s'il pleut, si tu réussis, si tu perds ton téléphone.
+W: Écris six phrases avec if et will sur ton avenir proche.
+L: If it rains
+A: What'll we do if it rains on Saturday?
+B: If it rains, we'll have the barbecue in the garage.
+A: And if nobody comes?
+B: Then we'll eat all the sausages ourselves!
+Q: Where will they eat if it rains?|In the garage|In the kitchen|In a restaurant
+Q: What will they do if nobody comes?|Eat everything themselves|Cancel the party|Call a friend
+V: if|ɪf|si|If you're tired, go to bed.
+V: unless|ʌnˈles|à moins que|I'll go unless it rains.
+V: to win|tə ˈwɪn|gagner|They won the match.
+V: chance|tʃɑːns|chance, occasion|Give me one more chance.
+V: risk|rɪsk|risque|It's too big a risk.
+V: result|rɪˈzʌlt|résultat|The results are good.
+V: outside|aʊtˈsaɪd|dehors|The children are outside.
+V: otherwise|ˈʌðəwaɪz|sinon|Hurry up, otherwise we'll be late.
+V: to hurry|tə ˈhʌri|se dépêcher|There's no need to hurry.
+V: weather forecast|ˈweðə ˌfɔːkɑːst|prévisions météo|The weather forecast is good.
+# 52|L'environnement|Discuter d'un sujet de société.
+S: Discute des gestes pour l'environnement : ce que tu fais, ce que les gouvernements devraient faire.
+W: Écris un texte sur une habitude écologique que tu recommandes.
+L: Cutting down on plastic
+A: We're trying to use less plastic at home.
+B: Is it difficult?
+A: Not really. We take our own bags and we don't buy bottled water.
+B: If everyone did that, it would make a difference.
+Q: What are they trying to do?|Use less plastic|Use less water|Eat less meat
+Q: What do they take shopping?|Their own bags|Bottles|A list
+V: environment|enˈvaɪrənmənt|environnement|We must protect the environment.
+V: to recycle|tə rɪˈsaɪkəl|recycler|We recycle paper and glass.
+V: rubbish|ˈrʌbɪʃ|ordures, déchets|Put the rubbish outside.
+V: plastic|ˈplæstɪk|plastique|This bag is made of plastic.
+V: to reduce|tə rɪˈdjuːs|réduire|We need to reduce costs.
+V: pollution|pəˈluːʃən|pollution|Pollution is worse in summer.
+V: energy|ˈenədʒi|énergie|LED lights save energy.
+V: to protect|tə prəˈtekt|protéger|The case protects my phone.
+V: planet|ˈplænɪt|planète|We only have one planet.
+V: waste|weɪst|déchets, gaspillage|It's a waste of energy.
+# 53|Donner des précisions|Ajouter des détails avec who, which, that.
+S: Décris des personnes et des objets sans dire leur nom. Le professeur devine, puis inversez.
+W: Définis six objets de ton travail avec who, which ou that.
+L: The man who lives upstairs
+A: Who's that man?
+B: He's the one who lives upstairs. He's got the dog that barks all night.
+A: Oh, the musician?
+B: No, that's his brother, who moved out last year.
+Q: What does the dog do?|It barks all night|It bites|It sleeps all day
+Q: What about the musician?|He has moved out|He lives upstairs|He has a cat
+V: to bark|tə ˈbɑːk|aboyer|The dog barks at strangers.
+V: stranger|ˈstreɪndʒə|inconnu|Don't talk to strangers.
+V: tool|tuːl|outil|A hammer is a tool.
+V: machine|məˈʃiːn|machine|This machine makes coffee.
+V: object|ˈɒbdʒekt|objet|What is this object for?
+V: to describe|tə dɪˈskraɪb|décrire|Describe the man you saw.
+V: to mean|tə ˈmiːn|signifier|What does this word mean?
+V: part|pɑːt|partie, pièce|This part is broken.
+V: owner|ˈəʊnə|propriétaire|Who is the owner of this car?
+V: to contain|tə kənˈteɪn|contenir|The box contains old photos.
+# 54|Films et livres|Résumer et critiquer une œuvre.
+S: Parle d'un film, d'une série ou d'un livre : l'histoire, les personnages, ton avis.
+W: Écris une critique de film en dix phrases.
+L: A good series
+A: Have you seen anything good lately?
+B: Yes, a series about a detective who can't remember his past.
+A: Is it scary?
+B: Not really. The plot is slow, but the acting is superb.
+Q: What is the series about?|A detective who has lost his memory|A doctor in London|A family of musicians
+Q: What is her criticism?|The plot is slow|The acting is bad|It is too scary
+V: series|ˈsɪəriːz|série|I watched the whole series.
+V: plot|plɒt|intrigue|The plot is hard to follow.
+V: character|ˈkærɪktə|personnage, caractère|The main character is a nurse.
+V: actor|ˈæktə|acteur|He's a famous actor.
+V: scary|ˈskeəri|effrayant|The film was really scary.
+V: novel|ˈnɒvəl|roman|She's writing a novel.
+V: ending|ˈendɪŋ|fin (histoire)|I didn't like the ending.
+V: audience|ˈɔːdiəns|public|The audience clapped.
+V: to enjoy|tʊ ɪnˈdʒɔɪ|apprécier|I enjoyed the concert.
+V: lately|ˈleɪtli|ces derniers temps|I've been tired lately.
+# 55|Goûts et envies|Choisir entre -ing et to.
+S: Parle de ce que tu aimes faire, de ce que tu détestes et de ce que tu espères faire.
+W: Écris huit phrases avec enjoy, avoid, hope, decide, want, mind.
+L: Do you fancy going out?
+A: Do you fancy going out tonight?
+B: I'd love to, but I promised to help my sister move.
+A: That's a shame. I hate going to the cinema on my own.
+B: How about Sunday? I don't mind seeing an old film.
+Q: Why can't he go out tonight?|He is helping his sister|He is working|He is tired
+Q: What does he suggest?|Going on Sunday|Going alone|Staying at home
+V: to fancy|tə ˈfænsi|avoir envie de|Do you fancy a cup of tea?
+V: to mind|tə ˈmaɪnd|être dérangé par|Do you mind if I sit here?
+V: to hate|tə ˈheɪt|détester|I hate getting up early.
+V: shame|ʃeɪm|dommage ; honte|What a shame!
+V: to decide|tə dɪˈsaɪd|décider|We decided to stay.
+V: to refuse|tə rɪˈfjuːz|refuser|He refused to answer.
+V: to offer|tʊ ˈɒfə|proposer, offrir|She offered to help.
+V: cinema|ˈsɪnəmə|cinéma|Let's go to the cinema.
+V: alone|əˈləʊn|seul|He lives alone.
+V: to manage|tə ˈmænɪdʒ|réussir à, gérer|I managed to open it.
+# 56|La technologie au quotidien|Parler des outils numériques que tu utilises.
+S: Explique comment la technologie a changé ta vie. Quelle application te serait indispensable ?
+W: Présente une application que tu utilises : but, points forts, défauts.
+L: My phone is dead
+A: Can I borrow your charger? My battery's dead.
+B: Sure. Is it an old phone?
+A: Only two years old, but it keeps crashing since the last update.
+B: Try deleting some apps. You're probably short of storage.
+Q: What does she need?|A charger|A new phone|A cable for her laptop
+Q: What does he advise?|Deleting some apps|Buying a new phone|Waiting for an update
+V: battery|ˈbætəri|batterie, pile|The battery is flat.
+V: charger|ˈtʃɑːdʒə|chargeur|I forgot my charger.
+V: app|æp|application|This app is free.
+V: update|ˈʌpdeɪt|mise à jour|Install the latest update.
+V: to crash|tə ˈkræʃ|planter (informatique)|My computer crashed again.
+V: to delete|tə dɪˈliːt|supprimer|Don't delete this file.
+V: storage|ˈstɔːrɪdʒ|stockage|I've run out of storage.
+V: screen|skriːn|écran|The screen is cracked.
+V: to borrow|tə ˈbɒrəʊ|emprunter|Can I borrow your pen?
+V: to lend|tə ˈlend|prêter|Can you lend me ten pounds?
+# 57|Avant et maintenant|Comparer le passé et le présent avec used to.
+S: Compare ta vie d'il y a dix ans et ta vie actuelle : travail, loisirs, opinions.
+W: Écris un paragraphe : This town used to be...
+L: It used to be a factory
+A: This is a nice building.
+B: It used to be a factory. My grandmother used to work here.
+A: What did they make?
+B: Shoes. There used to be six factories in this street. Now it's all flats.
+Q: What did the factory make?|Shoes|Cars|Bread
+Q: What is in the street now?|Flats|Factories|Shops
+V: factory|ˈfæktəri|usine|The factory closed in 1995.
+V: ago|əˈɡəʊ|il y a|I arrived two years ago.
+V: to disappear|tə ˌdɪsəˈpɪə|disparaître|The old shops have disappeared.
+V: to replace|tə rɪˈpleɪs|remplacer|We replaced the old boiler.
+V: modern|ˈmɒdən|moderne|I like modern art.
+V: tradition|trəˈdɪʃən|tradition|It's a family tradition.
+V: generation|ˌdʒenəˈreɪʃən|génération|It's different for each generation.
+V: to miss someone|tə ˈmɪs ˌsʌmwʌn|manquer (sentiment)|I miss my old friends.
+V: nowadays|ˈnaʊədeɪz|de nos jours|Nowadays everyone has a phone.
+V: memory|ˈmeməri|souvenir, mémoire|I have happy memories of that time.
+# 58|Expressions idiomatiques|Comprendre et placer des expressions courantes.
+S: Utilise au moins cinq expressions du jour dans une conversation sur ta semaine.
+W: Écris un court récit avec cinq expressions idiomatiques du jour.
+L: A piece of cake
+A: How was the exam?
+B: A piece of cake! I was worried for nothing.
+A: Good for you. I'm a bit under the weather, so I stayed in.
+B: Poor you. Keep me posted, and get some rest.
+Q: How was the exam?|Very easy|Very hard|Cancelled
+Q: How is the man feeling?|A little ill|Very happy|Angry
+V: a piece of cake|ə ˌpiːs əv ˈkeɪk|un jeu d'enfant|The test was a piece of cake.
+V: under the weather|ˌʌndə ðə ˈweðə|patraque|I'm a bit under the weather.
+V: to keep someone posted|tə ˌkiːp ˌsʌmwʌn ˈpəʊstɪd|tenir au courant|I'll keep you posted.
+V: once in a while|ˌwʌns ɪn ə ˈwaɪl|de temps en temps|We eat out once in a while.
+V: to cost a fortune|tə ˈkɒst ə ˈfɔːtʃuːn|coûter une fortune|The repair cost a fortune.
+V: to get on with|tə ɡet ˈɒn wɪð|bien s'entendre avec|I get on with my boss.
+V: fed up|ˈfed ˈʌp|qui en a assez|I'm fed up with this rain.
+V: to make up your mind|tə ˌmeɪk ˌʌp jɔː ˈmaɪnd|se décider|Make up your mind!
+V: in the long run|ɪn ðə ˌlɒŋ ˈrʌn|à long terme|It's cheaper in the long run.
+V: no wonder|ˈnəʊ ˈwʌndə|pas étonnant|No wonder you're tired.
+# 59|Les verbes à particule|Utiliser des phrasal verbs fréquents.
+S: Raconte ta semaine en utilisant des verbes à particule. Le professeur t'aide à en placer de nouveaux.
+W: Écris huit phrases avec huit verbes à particule du jour.
+L: Sort it out
+A: The heating has broken down again.
+B: Have you looked into it?
+A: Yes, and I've rung up the engineer. He can't come until Friday.
+B: We can't put up with this cold until Friday! I'll sort it out.
+Q: What is the problem?|The heating doesn't work|The car has broken down|The phone is dead
+Q: When can the engineer come?|On Friday|Today|Next week
+V: to break down|tə ˈbreɪk ˈdaʊn|tomber en panne|The car broke down.
+V: to look into|tə ˈlʊk ˌɪntʊ|examiner, enquêter sur|We're looking into the problem.
+V: to put up with|tə ˌpʊt ˈʌp wɪð|supporter|I can't put up with the noise.
+V: to sort out|tə ˈsɔːt ˈaʊt|régler, arranger|I'll sort it out.
+V: to run out of|tə ˌrʌn ˈaʊt əv|être à court de|We've run out of milk.
+V: to look forward to|tə ˈlʊk ˈfɔːwəd tuː|attendre avec impatience|I look forward to meeting you.
+V: to carry on|tə ˈkæri ˈɒn|continuer|Carry on, you're doing well.
+V: to turn up|tə ˈtɜːn ˈʌp|arriver, se présenter|He turned up late.
+V: to put off|tə ˌpʊt ˈɒf|reporter|Don't put it off until tomorrow.
+V: heating|ˈhiːtɪŋ|chauffage|Turn on the heating.
+# 60|Deuxième bilan|Tenir une conversation plus longue et nuancée.
+S: Conversation de bilan : raconte tes deux mois d'apprentissage, donne ton avis sur un sujet d'actualité, parle de tes projets.
+W: Écris un texte de douze phrases : ce que tu savais faire, ce que tu sais faire, ce que tu veux faire.
+L: Halfway and beyond
+A: How do you feel about your English now?
+B: I can follow most conversations, unless people speak really fast.
+A: What has helped you most?
+B: Speaking every day, even when I didn't feel like it. I've stopped translating in my head.
+Q: When does he have difficulty?|When people speak very fast|When he reads|When he writes emails
+Q: What has he stopped doing?|Translating in his head|Speaking every day|Watching films
+V: fluent|ˈfluːənt|qui parle couramment|She's fluent in three languages.
+V: progress|ˈprəʊɡres|progrès|You're making good progress.
+V: to translate|tə trænˈsleɪt|traduire|Can you translate this?
+V: meaning|ˈmiːnɪŋ|sens|I don't know the meaning.
+V: most|məʊst|la plupart|Most people agree.
+V: effort|ˈefət|effort|It's worth the effort.
+V: to keep|tə ˈkiːp|garder, continuer à|Keep trying!
+V: challenge|ˈtʃælɪndʒ|défi|It's a real challenge.
+V: step|step|étape, pas|It's a step forward.
+V: knowledge|ˈnɒlɪdʒ|connaissances|Her knowledge of history is amazing.

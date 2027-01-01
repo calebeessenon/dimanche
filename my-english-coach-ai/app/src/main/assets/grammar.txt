@@ -1,0 +1,445 @@
+# 1|Be et les pronoms personnels|A1
+E: Be se conjugue : I am, you are, he/she/it is, we are, they are. À l'oral, on contracte presque toujours : I'm, you're, he's.
+E: En français on dit « j'ai 30 ans », « j'ai faim ». En anglais on utilise be : I'm 30, I'm hungry.
+X: I'm a technician.|Je suis technicien.
+X: She isn't at home.|Elle n'est pas à la maison.
+X: Are you ready?|Es-tu prêt ?
+Q: My brother ___ 25 years old.|is|has|are|L'âge s'exprime avec be, jamais avec have.
+Q: ___ they at work today?|Are|Is|Do|À la question, be passe devant le sujet : Are they...?
+Q: I ___ hungry. Let's eat.|am|have|is|La faim s'exprime avec be : I am hungry.
+Q: Paul and I ___ friends.|are|is|am|Paul and I équivaut à we, donc are.
+T: J'ai froid.|I'm cold|I am cold
+# 2|Les articles et le pluriel|A1
+E: A devant un son consonne, an devant un son voyelle : a user (son /j/), an hour (h muet). The désigne quelque chose de précis.
+E: On met un article devant un métier : I'm a teacher. Pluriel : -s, ou -es après s, sh, ch, x. Irréguliers : child/children, man/men, person/people.
+X: She's an engineer.|Elle est ingénieure.
+X: The keys are on the desk.|Les clés sont sur le bureau.
+Q: He is ___ electrician.|an|a|(rien)|Electrician commence par un son voyelle, et un métier prend un article.
+Q: It takes ___ hour.|an|a|the|Le h de hour est muet, on entend une voyelle.
+Q: There are three ___ in the room.|women|womans|womens|Woman a un pluriel irrégulier : women.
+Q: This is ___ university.|a|an|(rien)|University commence par le son /j/, une consonne.
+T: Je suis ingénieur.|I'm an engineer|I am an engineer
+# 3|Le présent simple|A1
+E: Il exprime une habitude ou un fait général. La base verbale ne change qu'à la 3e personne du singulier, qui prend -s : I work, she works.
+E: Les adverbes de fréquence (always, often, never) se placent avant le verbe, mais après be : He often walks. He is often late.
+X: The train leaves at nine.|Le train part à neuf heures.
+X: She never drinks coffee.|Elle ne boit jamais de café.
+Q: My sister ___ in a hospital.|works|work|is work|She prend un -s au présent simple.
+Q: He ___ late.|is always|always is|are always|L'adverbe se place après be.
+Q: We ___ to work by bus.|go|goes|going|We ne prend pas de -s.
+Q: Water ___ at 100 degrees.|boils|boil|is boil|Un fait général est au présent simple, avec -s à la 3e personne.
+T: Il habite à Londres.|He lives in London
+# 4|Questions et négations avec do|A1
+E: Au présent simple, on ajoute do ou does : Do you like tea? She doesn't smoke.
+E: C'est does qui porte le -s, le verbe reste à la base verbale : Does he work? (et non Does he works?)
+X: Do you speak French?|Parles-tu français ?
+X: It doesn't work.|Ça ne marche pas.
+Q: ___ your manager speak English?|Does|Do|Is|Your manager équivaut à he ou she, donc does.
+Q: She doesn't ___ coffee.|like|likes|liking|Après doesn't, le verbe reste à la base verbale.
+Q: Where ___ you live?|do|are|does|Avec you, l'auxiliaire est do.
+Q: They ___ work on Sundays.|don't|doesn't|aren't|Avec they, la négation est don't.
+T: Est-ce qu'elle travaille ici ?|Does she work here
+# 5|Have got et la possession|A1
+E: Pour posséder, les Britanniques disent souvent have got : I've got a car. Has she got a pen? We haven't got time.
+E: Le possesseur prend 's : my brother's house. His et her dépendent du possesseur, pas de l'objet : her father = son père (à elle).
+X: I've got two sisters.|J'ai deux sœurs.
+X: This is Anna's desk.|C'est le bureau d'Anna.
+Q: Sarah is here with ___ husband.|her|his|she|Le possesseur est Sarah, une femme, donc her.
+Q: ___ he got a car?|Has|Have|Does|Avec he : Has he got...?
+Q: This is my ___ office.|boss's|boss|of boss|Le possesseur porte 's : my boss's office.
+Q: The company changed ___ name.|its|it's|his|Its marque la possession ; it's veut dire it is.
+T: La voiture de mon frère est rouge.|My brother's car is red
+# 6|There is, there are, some, any|A1
+E: There is + singulier, there are + pluriel : « il y a ». On utilise some dans une phrase affirmative, any dans une question ou une négation.
+E: Pour offrir ou demander poliment quelque chose, on garde some : Would you like some tea?
+X: There are some chairs upstairs.|Il y a des chaises à l'étage.
+X: Is there any milk?|Y a-t-il du lait ?
+Q: ___ two banks in this street.|There are|There is|They are|Two banks est au pluriel : there are.
+Q: There isn't ___ bread.|any|some|a|Après une négation, on utilise any.
+Q: Would you like ___ coffee?|some|any|a few|C'est une offre, donc some.
+Q: ___ a problem with the printer.|There's|It has|There are|« Il y a un problème » : there is a problem.
+T: Il y a une gare près d'ici.|There is a station near here|There's a station near here
+# 7|Le présent continu|A1
+E: Be + verbe en -ing : l'action est en cours, ou temporaire. I'm working now. She's staying with us this week.
+E: Il sert aussi à un rendez-vous déjà fixé : I'm seeing the doctor tomorrow.
+X: They're having lunch.|Ils sont en train de déjeuner.
+X: What are you doing?|Que fais-tu ?
+Q: Be quiet, the baby ___.|is sleeping|sleeps|sleep|L'action est en cours maintenant.
+Q: What ___ you doing?|are|do|is|Le présent continu se forme avec be.
+Q: I ___ Anna tomorrow at ten.|am meeting|meet to|meeting|Un rendez-vous fixé se dit au présent continu.
+Q: She's ___ a letter.|writing|writeing|writting|Write perd son e et garde un seul t : writing.
+T: Il travaille en ce moment.|He's working now|He is working now|He's working at the moment|He is working at the moment
+# 8|Présent simple ou continu ?|A2
+E: Simple : habitude ou vérité générale. Continu : en ce moment ou temporaire. I usually walk, but today I'm driving.
+E: Les verbes d'état (know, want, like, need, believe, understand) ne se mettent normalement pas au continu.
+X: I know the answer.|Je connais la réponse.
+X: He's living with us this month.|Il habite chez nous ce mois-ci.
+Q: I ___ what you mean.|understand|am understanding|understanding|Understand est un verbe d'état.
+Q: She usually ___ the bus, but today she's walking.|takes|is taking|take|Usually annonce une habitude.
+Q: Look! It ___.|is snowing|snows|snow|L'action se passe sous tes yeux.
+Q: I ___ some help, please.|need|am needing|needing|Need ne se met pas au continu.
+T: Je veux un café.|I want a coffee|I want coffee
+# 9|Can et l'impératif|A1
+E: Can exprime la capacité, la permission ou la demande. Il ne prend ni -s, ni do, ni to : She can swim. Can I come in? I can't see.
+E: L'impératif est la base verbale seule : Open the door. Don't touch that. Let's go.
+X: Can you help me?|Peux-tu m'aider ?
+X: Don't forget your keys.|N'oublie pas tes clés.
+Q: He can ___ three languages.|speak|speaks|to speak|Après can, base verbale sans to.
+Q: ___ worry, it's fine.|Don't|Not|Doesn't|L'impératif négatif se forme avec don't.
+Q: ___ I use your phone?|Can|Do|Am|On demande la permission avec can.
+Q: ___ have lunch.|Let's|Let|We|Let's sert à proposer.
+T: Elle ne sait pas nager.|She can't swim|She cannot swim
+# 10|Le passé : be et verbes réguliers|A1
+E: Be : I/he/she/it was, you/we/they were. Verbes réguliers : on ajoute -ed à toutes les personnes.
+E: La terminaison -ed se prononce /t/ (worked), /d/ (lived) ou /ɪd/ (wanted), et seulement /ɪd/ après t ou d.
+X: We were tired.|Nous étions fatigués.
+X: I worked late yesterday.|J'ai travaillé tard hier.
+Q: They ___ at home last night.|were|was|are|They prend were au passé.
+Q: She ___ her aunt last week.|visited|visits|visit|Last week situe l'action dans le passé terminé.
+Q: I ___ born in Paris.|was|am|were|On dit I was born.
+Q: It ___ all day yesterday.|rained|rains|has rained|Yesterday impose le passé simple.
+T: J'étais malade hier.|I was ill yesterday|Yesterday I was ill|I was sick yesterday
+# 11|Les verbes irréguliers|A2
+E: Les verbes les plus courants ont une forme à mémoriser : go/went, have/had, see/saw, take/took, buy/bought, eat/ate, meet/met, make/made, get/got.
+E: La forme est la même à toutes les personnes : I went, she went.
+X: We took the train.|Nous avons pris le train.
+X: I met her in Leeds.|Je l'ai rencontrée à Leeds.
+Q: Yesterday I ___ to work.|went|go|goed|Go devient went au passé.
+Q: She ___ a new car last month.|bought|buyed|brought|Buy donne bought ; brought vient de bring.
+Q: We ___ a great film on Sunday.|saw|seen|see|See donne saw au passé simple.
+Q: He ___ me his address.|gave|gived|given|Give donne gave.
+T: J'ai rencontré mon ami hier.|I met my friend yesterday|Yesterday I met my friend
+# 12|Questions et négations au passé|A2
+E: On utilise did pour toutes les personnes. Did porte le passé, le verbe revient à la base verbale : Did you see it? I didn't go.
+E: Avec be, pas de did : Was he there? They weren't ready.
+X: Did you sleep well?|As-tu bien dormi ?
+X: I didn't know.|Je ne savais pas.
+Q: Did you ___ the film?|like|liked|likes|Après did, base verbale.
+Q: She ___ call me.|didn't|wasn't|doesn't have|La négation au passé est didn't.
+Q: ___ you at the meeting yesterday?|Were|Did|Was|Avec be, on n'utilise pas did.
+Q: What time ___ he arrive?|did|was|does he|La question au passé se forme avec did.
+T: Je n'ai pas compris.|I didn't understand|I did not understand
+# 13|Les mots interrogatifs|A2
+E: Ordre : mot interrogatif + auxiliaire + sujet + verbe. Where do you live? When did she leave?
+E: Quand who ou what est le sujet, pas d'auxiliaire : Who called? How long demande une durée, how often une fréquence, how far une distance.
+X: How often do you travel?|À quelle fréquence voyages-tu ?
+X: Who told you?|Qui te l'a dit ?
+Q: ___ bag is this?|Whose|Who's|Who|Whose demande à qui appartient l'objet.
+Q: Who ___ the window?|broke|did break|did broke|Who est sujet, donc pas de did.
+Q: How ___ does it take?|long|much time|often|How long demande une durée.
+Q: Why ___ late?|are you|you are|do you|Dans une question, be passe devant le sujet.
+T: Où habites-tu ?|Where do you live
+# 14|Going to|A2
+E: Be going to + base verbale : une intention déjà décidée, ou une prédiction fondée sur un indice visible.
+X: I'm going to learn Spanish.|Je vais apprendre l'espagnol.
+X: Look at those clouds. It's going to rain.|Regarde ces nuages. Il va pleuvoir.
+Q: We ___ move house in June.|are going to|going to|will going to|Il faut be devant going to.
+Q: She's going to ___ a doctor.|be|is|being|Après to, base verbale : be.
+Q: Careful! You ___ fall!|'re going to|will to|go to|Le danger est visible : be going to.
+Q: ___ you going to apply?|Are|Do|Will|La question inverse be et le sujet.
+T: Je vais appeler mon frère.|I'm going to call my brother|I am going to call my brother
+# 15|Will|A2
+E: Will + base verbale : décision prise sur le moment, promesse, offre, prédiction. I'll help you. I think it'll work.
+E: Le français utilise souvent le présent : « Je t'appelle demain » se dit I'll call you tomorrow. Négation : won't.
+X: The phone's ringing. I'll get it.|Le téléphone sonne. J'y vais.
+X: I won't be late.|Je ne serai pas en retard.
+Q: It's hot in here. I ___ open the window.|'ll|am going|do|Décision immédiate : will.
+Q: I promise I ___ tell anyone.|won't|don't|'m not|Une promesse se fait avec will ou won't.
+Q: I think she ___ the job.|will get|gets|will gets|Après will, base verbale.
+Q: When I ___ home, I'll call you.|get|will get|got|Après when, on met le présent, pas will.
+T: Je t'aiderai.|I'll help you|I will help you
+# 16|Prépositions de temps|A2
+E: At + heure précise, at the weekend, at night. On + jour ou date. In + mois, année, saison, partie de la journée.
+E: By = au plus tard. Until = jusqu'à. During + nom, while + phrase.
+X: The meeting is on Monday at ten.|La réunion est lundi à dix heures.
+X: Finish it by Friday.|Termine-le pour vendredi.
+Q: I was born ___ 1990.|in|on|at|Une année prend in.
+Q: See you ___ Friday.|on|in|at|Un jour prend on.
+Q: I need your answer ___ noon, not later.|by|until|since|By fixe une limite.
+Q: What do you do ___ the weekend?|at|in|by|En anglais britannique : at the weekend.
+T: La réunion commence à neuf heures.|The meeting starts at nine|The meeting starts at nine o'clock|The meeting begins at nine
+# 17|Prépositions de lieu et de mouvement|A2
+E: In = à l'intérieur, on = sur une surface, at = à un point. To indique un mouvement vers un lieu, mais on dit go home sans to.
+E: Arrive in + ville ou pays, arrive at + lieu précis. Jamais arrive to.
+X: She's at the station.|Elle est à la gare.
+X: We arrived in London at six.|Nous sommes arrivés à Londres à six heures.
+Q: We arrived ___ the airport early.|at|to|in the|Arrive se construit avec at ou in, jamais to.
+Q: I'm going ___ home.|(rien)|to|at|On dit go home, sans préposition.
+Q: The picture is ___ the wall.|on|in|at|Un mur est une surface : on.
+Q: He walked ___ the room and sat down.|into|in to the|at|Into indique l'entrée dans un lieu.
+T: Je suis à la maison.|I'm at home|I am at home
+# 18|Le comparatif|A2
+E: Adjectif court : -er than (cheaper than). Adjectif long : more ... than (more expensive than). Irréguliers : good/better, bad/worse, far/further.
+E: Pour renforcer : much cheaper, a bit better.
+X: This one is cheaper than that one.|Celui-ci est moins cher que celui-là.
+X: It's much better now.|C'est bien mieux maintenant.
+Q: My new phone is ___ than the old one.|better|more good|gooder|Good a un comparatif irrégulier : better.
+Q: English is ___ than I thought.|easier|more easy|easyer|Easy est court et finit par y : easier.
+Q: London is ___ expensive than Leeds.|more|much|most|Adjectif long : more ... than.
+Q: The traffic is ___ worse today.|much|very|more|On renforce un comparatif avec much.
+T: Il est plus grand que moi.|He's taller than me|He is taller than me
+# 19|Superlatif et égalité|A2
+E: The + adjectif court en -est, ou the most + adjectif long. The best, the worst. « Du monde » se dit in the world.
+E: Égalité : as + adjectif + as. It's not as easy as it looks.
+X: It's the best café in town.|C'est le meilleur café de la ville.
+X: She's as tall as her mother.|Elle est aussi grande que sa mère.
+Q: This is the ___ room in the building.|biggest|most big|bigger|Big double son g : the biggest.
+Q: It isn't as cold ___ yesterday.|as|than|like|L'égalité se construit avec as ... as.
+Q: It's the most beautiful city ___ the world.|in|of|from|On dit in the world.
+Q: That was the ___ meal of my life.|worst|baddest|worse|Bad donne the worst.
+T: C'est le meilleur hôtel de la ville.|It's the best hotel in the city|It's the best hotel in town|It is the best hotel in the city
+# 20|Le passé continu|B1
+E: Was ou were + -ing : une action en cours dans le passé. Elle est souvent interrompue par un passé simple.
+X: I was cooking when he called.|Je cuisinais quand il a appelé.
+X: While we were talking, the lights went out.|Pendant que nous parlions, la lumière s'est éteinte.
+Q: I ___ TV when the phone rang.|was watching|watched|am watching|L'action était en cours quand le téléphone a sonné.
+Q: What ___ you doing at eight last night?|were|was|did|You prend were.
+Q: While she was driving, she ___ an accident.|saw|was seeing|sees|L'événement bref est au passé simple.
+Q: They ___ listening.|weren't|didn't|wasn't|La négation se fait avec were not.
+T: Il dormait quand je suis arrivé.|He was sleeping when I arrived|He was asleep when I arrived
+# 21|Le present perfect|B1
+E: Have ou has + participe passé : un passé lié au présent. Expérience (ever, never), résultat visible, nouvelle récente (just, already, yet).
+E: Yet se met à la fin des négations et des questions. Been = allé et revenu, gone = parti.
+X: Have you ever been to Wales?|Es-tu déjà allé au pays de Galles ?
+X: I haven't finished yet.|Je n'ai pas encore fini.
+Q: I ___ my keys. I can't get in.|have lost|lost have|am lost|Le résultat compte maintenant : present perfect.
+Q: She has never ___ snow.|seen|saw|see|Après have, on met le participe passé : seen.
+Q: Have you finished ___?|yet|already not|ever|Yet se place à la fin d'une question.
+Q: He's not here. He's ___ to the bank.|gone|been|went|Gone : il est parti et n'est pas revenu.
+T: Je n'ai jamais mangé de sushi.|I've never eaten sushi|I have never eaten sushi
+# 22|Present perfect ou passé simple ?|B1
+E: Passé simple : moment terminé et précisé (yesterday, last week, in 2020, ago). Present perfect : moment non précisé ou période non terminée (this week, so far).
+E: C'est le piège du passé composé français, qui couvre les deux.
+X: I saw him yesterday.|Je l'ai vu hier.
+X: I've seen him twice this week.|Je l'ai vu deux fois cette semaine.
+Q: I ___ her two days ago.|saw|have seen|see|Ago impose le passé simple.
+Q: We ___ three meetings so far today.|have had|had had|are having|La journée n'est pas finie : present perfect.
+Q: When ___ you arrive?|did|have|are|When interroge sur un moment précis : passé simple.
+Q: He ___ in Paris in 2019.|lived|has lived|lives|2019 est une période terminée.
+T: Je l'ai vu hier.|I saw him yesterday|I saw it yesterday
+# 23|For et since|B1
+E: For + durée (for two years). Since + point de départ (since 2020). Avec une situation qui continue, on utilise le present perfect.
+E: « J'habite ici depuis 2020 » : I have lived here since 2020, jamais I live here since.
+X: I've known her for ten years.|Je la connais depuis dix ans.
+X: He's been ill since Monday.|Il est malade depuis lundi.
+Q: I ___ here for five years.|have worked|work|am working|La situation continue : present perfect.
+Q: We've been married ___ 2015.|since|for|from|2015 est un point de départ.
+Q: She's had that car ___ ages.|for|since|during|Ages est une durée.
+Q: How long ___ him?|have you known|do you know|are you knowing|How long + situation actuelle : present perfect.
+T: J'habite ici depuis deux ans.|I've lived here for two years|I have lived here for two years|I've been living here for two years
+# 24|Les mots de liaison|B1
+E: Cause : because, as. Conséquence : so, therefore. Opposition : but, however, although. But : to, so that.
+E: Although relie deux phrases et n'est pas suivi de but. However commence souvent une phrase, suivi d'une virgule.
+X: Although it was late, we carried on.|Bien qu'il fût tard, nous avons continué.
+X: I called to check the time.|J'ai appelé pour vérifier l'heure.
+Q: ___ it was raining, we went out.|Although|However|Despite|Although est suivi d'une phrase complète.
+Q: I came early ___ help you.|to|for|for to|Le but s'exprime avec to + verbe.
+Q: We stayed in ___ the rain.|because of|because|although|Because of est suivi d'un nom.
+Q: It's expensive. ___, it's very good.|However|Although|So|However oppose deux phrases séparées.
+T: Je suis resté parce que j'étais fatigué.|I stayed because I was tired
+# 25|Must, have to, should|B1
+E: Must et have to : obligation. Mustn't : interdiction. Don't have to : ce n'est pas nécessaire. Should : conseil.
+E: Attention : you mustn't come = tu n'as pas le droit ; you don't have to come = tu n'es pas obligé.
+X: You should see a doctor.|Tu devrais voir un médecin.
+X: We don't have to pay.|Nous n'avons pas besoin de payer.
+Q: You ___ smoke here. It's forbidden.|mustn't|don't have to|shouldn't to|Mustn't exprime l'interdiction.
+Q: It's free. You ___ pay.|don't have to|mustn't|haven't|Ce n'est pas nécessaire : don't have to.
+Q: You ___ more water.|should drink|should to drink|should drinking|Should est suivi de la base verbale, sans to.
+Q: I ___ work late yesterday.|had to|must|must have|Le passé de must (obligation) est had to.
+T: Tu devrais te reposer.|You should rest|You should get some rest
+# 26|Le premier conditionnel|B1
+E: If + présent simple, will + base verbale : une condition réelle. On ne met pas will après if.
+E: Unless = if not. Unless you hurry, we'll be late.
+X: If it rains, we'll stay in.|S'il pleut, nous resterons à la maison.
+X: I'll call you if I need help.|Je t'appellerai si j'ai besoin d'aide.
+Q: If you ___ now, you'll catch the train.|leave|will leave|left|Après if, présent simple.
+Q: If she asks, I ___ her.|'ll tell|tell to|told|Le résultat futur prend will.
+Q: We'll be late ___ we hurry.|unless|if|when|Unless signifie « sauf si ».
+Q: What will you do if you ___ the job?|don't get|won't get|didn't got|Pas de will après if.
+T: S'il pleut, je resterai à la maison.|If it rains, I'll stay at home|If it rains, I will stay at home|If it rains, I'll stay home|I'll stay at home if it rains
+# 27|Les relatives : who, which, that|B1
+E: Who pour une personne, which pour une chose, that pour les deux, where pour un lieu, whose pour la possession.
+E: On peut omettre who, which ou that quand ils sont compléments : the book (that) I bought.
+X: The man who lives next door is a pilot.|L'homme qui habite à côté est pilote.
+X: This is the laptop I bought.|C'est l'ordinateur que j'ai acheté.
+Q: The woman ___ called is my boss.|who|which|whose|Une personne sujet : who.
+Q: That's the shop ___ I bought it.|where|which|who|Un lieu : where.
+Q: The phone I ___ is broken.|bought|bought it|bought that|On ne répète pas le complément avec it.
+Q: The user ___ account is locked is waiting.|whose|who|which|La possession : whose.
+T: C'est l'homme qui habite ici.|This is the man who lives here|That's the man who lives here|He's the man who lives here|It's the man who lives here
+# 28|-ing ou to ?|B1
+E: -ing après enjoy, avoid, finish, mind, suggest, et après une préposition. To après want, decide, hope, agree, refuse, promise, would like.
+E: Want + personne + to : I want you to come (je veux que tu viennes).
+X: I enjoy cooking.|J'aime cuisiner.
+X: She decided to leave.|Elle a décidé de partir.
+Q: I enjoy ___ to music.|listening|to listen|listen|Enjoy est suivi de -ing.
+Q: He agreed ___ us.|to help|helping|help|Agree est suivi de to.
+Q: Thank you for ___.|coming|come|to come|Après une préposition, -ing.
+Q: I want you ___ the report.|to read|read|that you read|Want + personne + to + verbe.
+T: Je veux que tu viennes.|I want you to come
+# 29|Used to|B1
+E: Used to + base verbale : une habitude ou un état passé qui n'existe plus. Question : Did you use to...?
+E: À ne pas confondre avec be used to + -ing : être habitué à.
+X: I used to smoke.|Avant, je fumais.
+X: I'm used to getting up early.|J'ai l'habitude de me lever tôt.
+Q: We ___ live in Lyon.|used to|use to|are used to|Ancienne situation : used to.
+Q: Did you ___ play football?|use to|used to|using to|Après did, use perd son d.
+Q: I'm used to ___ nights.|working|work|worked|Be used to est suivi de -ing.
+Q: There ___ be a cinema here.|used to|was used to|would used|There used to be : il y avait autrefois.
+T: Avant, j'habitais à Paris.|I used to live in Paris
+# 30|Les verbes à particule|B1
+E: La particule change le sens : look (regarder), look for (chercher), look after (s'occuper de), look into (examiner).
+E: Avec un pronom, il se place au milieu si le verbe est séparable : turn it off, et non turn off it.
+X: Turn the light off, please.|Éteins la lumière, s'il te plaît.
+X: I'm looking for my keys.|Je cherche mes clés.
+Q: The printer is noisy. Turn ___.|it off|off it|off|Le pronom se place entre le verbe et la particule.
+Q: Who looks ___ the children?|after|for|into|Look after : s'occuper de.
+Q: We've run ___ of paper.|out|off|up|Run out of : être à court de.
+Q: The car broke ___ on the motorway.|down|up|out|Break down : tomber en panne.
+T: Je cherche mes clés.|I'm looking for my keys|I am looking for my keys
+# 31|La voix passive|B1
+E: Be + participe passé : l'action compte plus que son auteur. Be porte le temps : is repaired, was repaired, has been repaired.
+E: L'anglais l'utilise souvent là où le français dit « on » : I was told that... = on m'a dit que...
+X: The server was repaired yesterday.|Le serveur a été réparé hier.
+X: The lift is being checked.|On est en train de vérifier l'ascenseur.
+Q: The cable ___ damaged last week.|was|is|has|Last week : passé, donc was + participe.
+Q: The files have ___ deleted.|been|be|being|Present perfect passif : have been + participe.
+Q: English ___ here.|is spoken|speaks|is speaking|La langue subit l'action : passif.
+Q: I ___ that the office is closed.|was told|told|have tell|« On m'a dit » : I was told.
+T: Le rapport a été envoyé hier.|The report was sent yesterday
+# 32|Demander poliment|B1
+E: Du plus simple au plus poli : Can you...? Could you...? Would you mind + -ing? I'd like..., jamais I want avec un client.
+E: À Do you mind...?, un accord se dit No, not at all.
+X: Could you send me the file?|Pourriez-vous m'envoyer le fichier ?
+X: Would you mind waiting?|Cela vous dérangerait-il d'attendre ?
+Q: Would you mind ___ the door?|closing|to close|close|Mind est suivi de -ing.
+Q: ___ to speak to the manager, please.|I'd like|I want|I like|I'd like est la forme polie.
+Q: Could you ___ me a hand?|give|to give|giving|Après could, base verbale.
+Q: « Would you mind helping me? » Tu acceptes :|No, not at all|Yes, I would|Yes, I mind|Mind veut dire « être dérangé », donc on accepte avec no.
+T: Pourriez-vous m'aider ?|Could you help me|Could you help me, please
+# 33|Le deuxième conditionnel|B2
+E: If + passé simple, would + base verbale : une situation imaginaire ou peu probable. If I were you... pour conseiller.
+X: If I had more time, I'd learn Italian.|Si j'avais plus de temps, j'apprendrais l'italien.
+X: If I were you, I'd accept.|À ta place, j'accepterais.
+Q: If I ___ the budget, I'd buy new servers.|had|have|would have|Après if, passé simple pour l'imaginaire.
+Q: What ___ you do if you lost your job?|would|will|did|Le résultat imaginaire prend would.
+Q: If I ___ you, I'd call her.|were|am|would be|Expression figée : if I were you.
+Q: We ___ faster if we had more staff.|would work|will work|worked|Le résultat imaginaire prend would.
+T: Si j'étais riche, je voyagerais.|If I were rich, I would travel|If I was rich, I would travel|If I were rich, I'd travel|If I was rich, I'd travel
+# 34|Les questions indirectes|B2
+E: Après Could you tell me, Do you know, I wonder, l'ordre redevient celui d'une phrase : sujet + verbe, sans do.
+E: Sans mot interrogatif, on ajoute if ou whether.
+X: Could you tell me where the lift is?|Pourriez-vous me dire où est l'ascenseur ?
+X: Do you know if he's in?|Savez-vous s'il est là ?
+Q: Could you tell me where ___?|the office is|is the office|does the office|Ordre affirmatif après la formule polie.
+Q: Do you know what time ___?|it opens|does it open|opens it|Pas de do dans la question indirecte.
+Q: I wonder ___ she's coming.|whether|that|what|Question oui ou non : if ou whether.
+Q: Can you explain how ___?|it works|does it work|works it|Sujet puis verbe.
+T: Savez-vous où est la gare ?|Do you know where the station is
+# 35|Le discours rapporté|B2
+E: On recule d'un temps : « I'm tired » devient He said he was tired. Will devient would, can devient could.
+E: Say something, tell somebody something : She told me..., She said... Jamais she said me.
+X: She said she would call back.|Elle a dit qu'elle rappellerait.
+X: He asked if I was free.|Il a demandé si j'étais libre.
+Q: She ___ me the meeting was cancelled.|told|said|spoke|Avec une personne directe, on utilise tell.
+Q: He said he ___ come.|couldn't|can't to|couldn't to|Can't recule en couldn't.
+Q: They asked me where I ___.|lived|did live|do live|Question rapportée : ordre affirmatif.
+Q: He told us ___ touch anything.|not to|to not|don't|Ordre négatif rapporté : not to + verbe.
+T: Elle m'a dit qu'elle était malade.|She told me she was ill|She told me that she was ill|She told me she was sick|She told me that she was sick
+# 36|Le present perfect continu|B2
+E: Have been + -ing : une action commencée dans le passé, qui dure encore ou vient de finir. Il insiste sur la durée ou l'activité.
+E: La forme simple insiste sur le résultat : I've been writing all day, I've written three reports.
+X: I've been waiting for an hour.|J'attends depuis une heure.
+X: It's been raining.|Il a plu (on le voit encore).
+Q: How long ___ English?|have you been learning|are you learning|do you learn|Une activité qui continue depuis un moment.
+Q: I ___ three emails this morning.|have written|have been writing|am writing|Un nombre : on insiste sur le résultat.
+Q: We've been ___ on it since nine.|working|worked|work|Have been + -ing.
+Q: I ___ her for years.|have known|have been knowing|know|Know est un verbe d'état, sans -ing.
+T: J'attends depuis une heure.|I've been waiting for an hour|I have been waiting for an hour
+# 37|Le past perfect|B2
+E: Had + participe passé : le passé d'avant le passé. Il clarifie l'ordre des événements.
+X: The train had left when we arrived.|Le train était parti quand nous sommes arrivés.
+X: I'd never seen it before.|Je ne l'avais jamais vu.
+Q: When I got there, the meeting ___.|had finished|has finished|finishes|La fin de la réunion précède l'arrivée.
+Q: He was tired because he ___ well.|hadn't slept|hasn't slept|didn't slept|La cause est antérieure : had not slept.
+Q: Had you ___ there before?|been|be|went|Had + participe passé.
+Q: After she ___ the files, she left.|had saved|has saved|saves|Première action : past perfect.
+T: J'avais oublié mes clés.|I had forgotten my keys|I'd forgotten my keys
+# 38|Les question tags|B2
+E: On reprend l'auxiliaire, à l'inverse : phrase positive, tag négatif. It's cold, isn't it? You don't smoke, do you?
+E: Voix descendante : on cherche l'accord. Voix montante : on pose une vraie question.
+X: She works here, doesn't she?|Elle travaille ici, n'est-ce pas ?
+X: You haven't seen it, have you?|Tu ne l'as pas vu, si ?
+Q: It's a good idea, ___?|isn't it|is it|doesn't it|Phrase positive avec is : isn't it.
+Q: You sent the email, ___?|didn't you|haven't you|don't you|Passé simple : didn't you.
+Q: He can't come, ___?|can he|can't he|does he|Phrase négative : tag positif.
+Q: Let's start, ___?|shall we|will we|don't we|Let's se reprend avec shall we.
+T: Il fait froid, n'est-ce pas ?|It's cold, isn't it|It is cold, isn't it
+# 39|Déductions : must, might, can't|B2
+E: Must be = c'est sûrement. Might, may ou could be = c'est peut-être. Can't be = c'est impossible.
+E: Au passé : must have + participe passé. He must have forgotten.
+X: She must be tired.|Elle doit être fatiguée.
+X: It can't be true.|Ce n'est pas possible.
+Q: He's not answering. He ___ be in a meeting.|might|can|must to|Une possibilité : might.
+Q: You've worked all night. You ___ be exhausted.|must|can't|should to|Une quasi-certitude : must.
+Q: That ___ be Tom. He's in Spain.|can't|mustn't|doesn't|Une impossibilité logique : can't.
+Q: Someone must ___ opened it.|have|has|had|Au passé : must have + participe.
+T: Elle doit être fatiguée.|She must be tired
+# 40|Le troisième conditionnel|B2
+E: If + past perfect, would have + participe passé : on imagine un autre passé. Should have + participe : un reproche ou un regret.
+X: If I'd known, I would have called.|Si j'avais su, j'aurais appelé.
+X: We should have tested it.|Nous aurions dû le tester.
+Q: If you ___ me, I would have helped.|had asked|asked|would have asked|Après if, past perfect.
+Q: We ___ the train if we had left earlier.|would have caught|would catch|had caught|Résultat passé imaginaire : would have + participe.
+Q: You should ___ told me.|have|had|of|Should have + participe ; « should of » est une faute.
+Q: If it hadn't rained, we ___ gone out.|would have|had|will have|Would have + participe passé.
+T: Si j'avais su, je serais venu.|If I had known, I would have come|If I'd known, I would have come|If I'd known, I'd have come
+# 41|Dénombrables et quantités|B1
+E: Indénombrables, sans pluriel ni a : information, advice, equipment, furniture, news, work, software. On dit a piece of advice.
+E: Many et few + pluriel, much et little + indénombrable. A few = quelques, few = trop peu.
+X: We need more information.|Il nous faut plus d'informations.
+X: There's too much noise.|Il y a trop de bruit.
+Q: Can you give me some ___?|advice|advices|an advice|Advice est indénombrable.
+Q: How ___ computers do we need?|many|much|lot|Computers est dénombrable : many.
+Q: The news ___ good.|is|are|were|News est singulier malgré son s.
+Q: We have very ___ time left.|little|few|a few|Time est indénombrable : little.
+T: J'ai besoin d'informations.|I need some information|I need information
+# 42|L'article zéro|B1
+E: Pas d'article pour parler en général : Life is short. Computers are useful. Ni devant les repas, les langues, les pays au singulier, go to work, go to school.
+E: L'article the revient si l'on précise : the life of an engineer, et devant the UK, the United States.
+X: I like coffee.|J'aime le café.
+X: She lives in France.|Elle habite en France.
+Q: ___ people need friends.|(rien)|The|Some of|Une généralité ne prend pas d'article.
+Q: She speaks ___ English very well.|(rien)|the|an|Pas d'article devant une langue.
+Q: He works in ___ UK.|the|(rien)|an|UK prend the, car Kingdom est un nom commun.
+Q: I have ___ breakfast at seven.|(rien)|the|a|Pas d'article devant les repas.
+T: J'aime la musique.|I like music|I love music
+# 43|Structurer une présentation|B2
+E: Pour annoncer : I'd like to start by + -ing. First of all... Moving on to... To sum up...
+E: Pour illustrer et opposer : such as, on the one hand, on the other hand, whereas, despite + nom ou -ing.
+X: I'd like to start by thanking you.|Je voudrais commencer par vous remercier.
+X: Despite the delay, we finished on time.|Malgré le retard, nous avons fini à temps.
+Q: I'd like to start by ___ the problem.|explaining|explain|to explain|By est une préposition, donc -ing.
+Q: ___ the cost, it's a good solution.|Despite|Although|However|Despite est suivi d'un nom.
+Q: We need tools ___ a ticketing system.|such as|as such|so as|Such as introduit un exemple.
+Q: Sales rose, ___ costs fell.|whereas|despite|such as|Whereas oppose deux faits.
+T: Malgré la pluie, nous sommes sortis.|Despite the rain, we went out|We went out despite the rain
+# 44|Mettre en relief|B2
+E: What I need is time. It's the router that failed. Ces tournures attirent l'attention sur une information.
+E: Do, does ou did peuvent renforcer un verbe : I do understand. She did call.
+X: What matters is the result.|Ce qui compte, c'est le résultat.
+X: I do agree with you.|Je suis vraiment d'accord avec toi.
+Q: ___ I like is the design.|What|That|Which|« Ce que » se dit what.
+Q: It was Anna ___ found the bug.|who|which|what|Une personne mise en relief : who ou that.
+Q: I ___ lock the door, I promise!|did|do locked|was|Did + base verbale renforce le passé.
+Q: What we need ___ a clear plan.|is|are|be|Le groupe what we need est singulier.
+T: Ce dont j'ai besoin, c'est de temps.|What I need is time
+# 45|Les futurs avancés|B2
+E: Will be + -ing : une action en cours à un moment futur. Will have + participe passé : une action terminée avant un moment futur.
+X: This time tomorrow, I'll be flying.|Demain à cette heure, je serai en vol.
+X: By June, we'll have finished.|D'ici juin, nous aurons terminé.
+Q: At ten tomorrow, I ___ a class.|will be teaching|will have taught|teach|Action en cours à un moment futur.
+Q: By Friday, we ___ the work.|will have finished|will be finished to|are finishing|Terminé avant vendredi : will have + participe.
+Q: Don't call at eight. We'll be ___ dinner.|having|have|had|Will be + -ing.
+Q: By next year, she will have ___ here for ten years.|worked|working|work|Will have + participe passé.
+T: D'ici lundi, j'aurai fini.|By Monday, I will have finished|By Monday, I'll have finished|I will have finished by Monday|I'll have finished by Monday
