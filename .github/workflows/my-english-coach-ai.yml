@@ -2,6 +2,8 @@ name: My English Coach AI
 
 on:
   push:
+    branches: ["**"]
+    tags: ["v*"]
     paths: ["my-english-coach-ai/**", ".github/workflows/my-english-coach-ai.yml"]
   workflow_dispatch:
 
@@ -32,10 +34,19 @@ jobs:
           distribution: temurin
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
+      - name: Le tag correspond à la version de l'application
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          version=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Le tag $GITHUB_REF_NAME ne correspond pas à la version $version."
+            exit 1
+          fi
       - name: Tests et APK de débogage
         run: ./gradlew :app:testDebugUnitTest :app:assembleDebug
       - name: APK Release signée, si la clé est configurée
         env:
+          CERT_SHA256: 985198f7200bf31e1189efbf898c73504ff5df35901706343e1f75c9aca03e1c
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
@@ -49,6 +60,9 @@ jobs:
           printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$KEYSTORE_FILE"
           ./gradlew :app:assembleRelease
           rm -f "$KEYSTORE_FILE"
+          # Une autre clé empêcherait la mise à jour par-dessus l'application installée.
+          signer=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner
+          "$signer" verify --print-certs app/build/outputs/apk/release/app-release.apk | tee /dev/stderr | grep -q "$CERT_SHA256"
       - uses: actions/upload-artifact@v4
         with:
           name: my-english-coach-ai-apk
@@ -59,3 +73,34 @@ jobs:
         with:
           name: rapports-de-tests
           path: my-english-coach-ai/app/build/reports
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [backend, android]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: my-english-coach-ai-apk
+          path: apk
+      - name: Publier l'APK signée
+        run: |
+          if gh release view "$GITHUB_REF_NAME" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx MyEnglishCoachAI.apk; then
+            echo "::notice::L'APK de $GITHUB_REF_NAME est déjà publiée."
+            exit 0
+          fi
+          found=$(find apk -name app-release.apk)
+          if [ -z "$found" ]; then
+            echo "::error::Pas d'APK signée : ajoute les secrets de signature (voir docs/COMPILATION.md)."
+            exit 1
+          fi
+          cp "$found" MyEnglishCoachAI.apk
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="## $version" '$0==v{on=1;next} /^## /{on=0} on' my-english-coach-ai/CHANGELOG.md > notes.md
+          gh release create "$GITHUB_REF_NAME" MyEnglishCoachAI.apk --verify-tag --title "My English Coach AI $version" --notes-file notes.md

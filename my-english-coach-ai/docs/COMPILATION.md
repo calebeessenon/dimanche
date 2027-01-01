@@ -51,4 +51,18 @@ L'APK se télécharge en bas de la page de l'exécution, rubrique **Artifacts**.
 
 ## Publier une nouvelle version
 
-Augmente `versionCode` et `versionName` dans `app/build.gradle.kts`, puis recompile avec la même clé.
+1. Décris les changements dans `CHANGELOG.md`, sous une rubrique `## 1.1.0`.
+2. Lance `tools/version.sh 1.1.0` : il met à jour le nom et le numéro interne de version.
+3. Enregistre, crée le tag et envoie :
+
+```bash
+git commit -am "Version 1.1.0"
+git tag -a v1.1.0 -m "Version 1.1.0"
+git push origin HEAD v1.1.0
+```
+
+GitHub Actions lance les tests, signe l'APK et la publie dans **Releases**. Les secrets de signature ci-dessus sont nécessaires. L'APK la plus récente est toujours à cette adresse :
+
+https://github.com/calebeessenon/dimanche/releases/latest/download/MyEnglishCoachAI.apk
+
+Numérotation : `1.0.1` pour une correction, `1.1.0` pour une nouveauté, `2.0.0` pour un grand changement.

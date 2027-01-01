@@ -1,6 +1,6 @@
 # Installer sur un Samsung Galaxy A05
 
-1. Copie `MyEnglishCoachAI-1.0.0.apk` sur le téléphone (téléchargement, câble USB ou message à toi-même).
+1. Sur le téléphone, ouvre [le lien de la dernière version](https://github.com/calebeessenon/dimanche/releases/latest/download/MyEnglishCoachAI.apk). Le téléchargement démarre tout de suite.
 2. Ouvre **Mes fichiers**, puis **Téléchargements**, et touche le fichier.
 3. Si Samsung bloque l'installation, touche **Paramètres** et active **Autoriser depuis cette source** pour l'application utilisée, puis reviens en arrière.
 4. Si l'installation reste impossible, ouvre **Paramètres > Sécurité et confidentialité > Blocage auto** et désactive-le le temps de l'installation. Réactive-le ensuite.
@@ -22,7 +22,7 @@ Les libellés changent un peu selon la version de One UI.
 
 ## Mettre à jour
 
-Installe la nouvelle APK par-dessus l'ancienne : ta progression est conservée, à condition que les deux soient signées avec la même clé. Désinstaller l'application efface la progression.
+Ouvre le même lien et installe la nouvelle APK par-dessus l'ancienne : ta progression est conservée, à condition que les deux soient signées avec la même clé. Désinstaller l'application efface la progression.
 
 ## En cas de problème
 
